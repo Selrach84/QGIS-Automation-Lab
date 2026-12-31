@@ -1,0 +1,293 @@
+rank,pipe_id,street,material,diameter_mm,install_year,age_yr,length_m,breaks_5yr,breaks_per_km_5yr,dist_critical_m,in_critical_zone,age_pts,break_pts,material_pts,diameter_pts,criticality_pts,risk_score,priority,priority_label,recommended_action,cost_per_m_usd,est_cost_usd
+1,WM-0212,7th Ave,Cast Iron,100,1969,57.0,273.8,2,7.3,97.7,Yes,18.5,30.0,15.0,10.0,7.0,80.5,P1,P1 Critical - Renew 0-5 yr,P1 Critical - renew within 0-5 years,470.0,128686.0
+2,WM-0090,Willow St,Cast Iron,150,1970,56.0,351.1,4,11.39,92.6,Yes,18.0,30.0,15.0,8.0,7.7,78.7,P1,P1 Critical - Renew 0-5 yr,P1 Critical - renew within 0-5 years,580.0,203638.0
+3,WM-0193,5th Ave,Cast Iron,100,1979,47.0,336.7,2,5.94,73.6,Yes,13.5,29.7,15.0,10.0,10.2,78.4,P1,P1 Critical - Renew 0-5 yr,P1 Critical - renew within 0-5 years,470.0,158249.0
+4,WM-0075,Pine St,Cast Iron,250,1972,54.0,291.4,2,6.86,73.6,Yes,17.0,30.0,15.0,4.0,10.2,76.2,P1,P1 Critical - Renew 0-5 yr,P1 Critical - renew within 0-5 years,800.0,233120.0
+5,WM-0229,9th Ave,Cast Iron,100,1967,59.0,336.7,3,8.91,205.3,No,19.5,30.0,15.0,10.0,0.0,74.5,P1,P1 Critical - Renew 0-5 yr,P1 Critical - renew within 0-5 years,470.0,158249.0
+6,WM-0077,Pine St,Cast Iron,150,1961,65.0,368.5,1,2.71,43.5,Yes,22.5,13.6,15.0,8.0,14.2,73.3,P1,P1 Critical - Renew 0-5 yr,P1 Critical - renew within 0-5 years,580.0,213730.0
+7,WM-0228,9th Ave,Cast Iron,150,1972,54.0,273.8,2,7.3,248.6,No,17.0,30.0,15.0,8.0,0.0,70.0,P1,P1 Critical - Renew 0-5 yr,P1 Critical - renew within 0-5 years,580.0,158804.0
+8,WM-0051,Elm St,Galvanized Steel,100,1974,52.0,358.3,2,5.58,272.7,No,16.0,27.9,14.0,10.0,0.0,67.9,P1,P1 Critical - Renew 0-5 yr,P1 Critical - renew within 0-5 years,470.0,168401.0
+9,WM-0204,6th Ave,Cast Iron,100,1968,58.0,280.9,1,3.56,113.0,Yes,19.0,17.8,15.0,10.0,4.9,66.7,P1,P1 Critical - Renew 0-5 yr,P1 Critical - renew within 0-5 years,470.0,132023.0
+10,WM-0236,10th Ave,Cast Iron,100,1973,53.0,273.8,1,3.65,111.0,Yes,16.5,18.3,15.0,10.0,5.2,65.0,P1,P1 Critical - Renew 0-5 yr,P1 Critical - renew within 0-5 years,470.0,128686.0
+11,WM-0205,6th Ave,Galvanized Steel,150,1979,47.0,319.0,1,3.13,64.7,Yes,13.5,15.7,14.0,8.0,11.4,62.5,P1,P1 Critical - Renew 0-5 yr,P1 Critical - renew within 0-5 years,580.0,185020.0
+12,WM-0091,Willow St,Asbestos Cement,200,1974,52.0,358.3,1,2.79,42.4,Yes,16.0,14.0,12.0,6.0,14.3,62.3,P1,P1 Critical - Renew 0-5 yr,P1 Critical - renew within 0-5 years,690.0,247227.0
+13,WM-0184,4th Ave,Cast Iron,100,1993,33.0,280.9,2,7.12,348.8,No,6.5,30.0,15.0,10.0,0.0,61.5,P1,P1 Critical - Renew 0-5 yr,P1 Critical - renew within 0-5 years,470.0,132023.0
+14,WM-0089,Willow St,Cast Iron,100,1981,45.0,291.4,1,3.43,113.0,Yes,12.5,17.2,15.0,10.0,4.9,59.6,P1,P1 Critical - Renew 0-5 yr,P1 Critical - renew within 0-5 years,470.0,136958.0
+15,WM-0237,10th Ave,Cast Iron,100,1978,48.0,336.7,1,2.97,113.7,Yes,14.0,14.9,15.0,10.0,4.8,58.7,P1,P1 Critical - Renew 0-5 yr,P1 Critical - renew within 0-5 years,470.0,158249.0
+16,WM-0128,Juniper St,Asbestos Cement,150,1989,37.0,339.8,2,5.89,669.3,No,8.5,29.4,12.0,8.0,0.0,57.9,P1,P1 Critical - Renew 0-5 yr,P1 Critical - renew within 0-5 years,580.0,197084.0
+17,WM-0249,11st Ave,Asbestos Cement,200,1987,39.0,319.0,3,9.4,162.4,No,9.5,30.0,12.0,6.0,0.0,57.5,P1,P1 Critical - Renew 0-5 yr,P1 Critical - renew within 0-5 years,690.0,220110.0
+18,WM-0050,Elm St,Cast Iron,150,1969,57.0,339.8,1,2.94,293.9,No,18.5,14.7,15.0,8.0,0.0,56.2,P1,P1 Critical - Renew 0-5 yr,P1 Critical - renew within 0-5 years,580.0,197084.0
+19,WM-0206,6th Ave,Cast Iron,150,1976,50.0,293.3,1,3.41,235.4,No,15.0,17.0,15.0,8.0,0.0,55.0,P1,P1 Critical - Renew 0-5 yr,P1 Critical - renew within 0-5 years,580.0,170114.0
+20,WM-0238,10th Ave,Asbestos Cement,150,1973,53.0,280.9,1,3.56,249.0,No,16.5,17.8,12.0,8.0,0.0,54.3,P2,P2 High - Plan 5-10 yr,P2 High - schedule in 5-10 year capital plan,580.0,162922.0
+21,WM-0226,9th Ave,Cast Iron,150,1979,47.0,282.0,1,3.55,737.2,No,13.5,17.7,15.0,8.0,0.0,54.2,P2,P2 High - Plan 5-10 yr,P2 High - schedule in 5-10 year capital plan,580.0,163560.0
+22,WM-0037,Birch St,Cast Iron,100,1976,50.0,358.3,1,2.79,579.3,No,15.0,14.0,15.0,10.0,0.0,54.0,P2,P2 High - Plan 5-10 yr,P2 High - schedule in 5-10 year capital plan,470.0,168401.0
+23,WM-0213,7th Ave,Cast Iron,250,1966,60.0,336.7,1,2.97,187.3,No,20.0,14.9,15.0,4.0,0.0,53.9,P2,P2 High - Plan 5-10 yr,P2 High - schedule in 5-10 year capital plan,800.0,269360.0
+24,WM-0076,Pine St,Asbestos Cement,100,1971,55.0,351.1,1,2.85,163.5,No,17.5,14.2,12.0,10.0,0.0,53.7,P2,P2 High - Plan 5-10 yr,P2 High - schedule in 5-10 year capital plan,470.0,165017.0
+25,WM-0102,Spruce St,Galvanized Steel,200,1977,49.0,358.3,1,2.79,112.6,Yes,14.5,14.0,14.0,6.0,5.0,53.4,P2,P2 High - Plan 5-10 yr,P2 High - schedule in 5-10 year capital plan,690.0,247227.0
+26,WM-0192,5th Ave,Asbestos Cement,150,1977,49.0,273.8,1,3.65,220.8,No,14.5,18.3,12.0,8.0,0.0,52.8,P2,P2 High - Plan 5-10 yr,P2 High - schedule in 5-10 year capital plan,580.0,158804.0
+27,WM-0227,9th Ave,Cast Iron,150,1978,48.0,319.5,1,3.13,460.1,No,14.0,15.6,15.0,8.0,0.0,52.6,P2,P2 High - Plan 5-10 yr,P2 High - schedule in 5-10 year capital plan,580.0,185310.0
+28,WM-0035,Birch St,Galvanized Steel,150,1973,53.0,368.5,1,2.71,433.5,No,16.5,13.6,14.0,8.0,0.0,52.1,P2,P2 High - Plan 5-10 yr,P2 High - schedule in 5-10 year capital plan,580.0,213730.0
+29,WM-0036,Birch St,Cast Iron,150,1979,47.0,339.8,1,2.94,511.2,No,13.5,14.7,15.0,8.0,0.0,51.2,P2,P2 High - Plan 5-10 yr,P2 High - schedule in 5-10 year capital plan,580.0,197084.0
+30,WM-0209,7th Ave,Asbestos Cement,100,1982,44.0,304.5,1,3.28,722.1,No,12.0,16.4,12.0,10.0,0.0,50.4,P2,P2 High - Plan 5-10 yr,P2 High - schedule in 5-10 year capital plan,470.0,143115.0
+31,WM-0215,7th Ave,Cast Iron,100,1989,37.0,299.7,1,3.34,355.3,No,8.5,16.7,15.0,10.0,0.0,50.2,P2,P2 High - Plan 5-10 yr,P2 High - schedule in 5-10 year capital plan,470.0,140859.0
+32,WM-0080,Pine St,Asbestos Cement,250,1980,46.0,326.8,1,3.06,118.5,Yes,13.0,15.3,12.0,4.0,4.2,48.5,P2,P2 High - Plan 5-10 yr,P2 High - schedule in 5-10 year capital plan,800.0,261440.0
+33,WM-0079,Pine St,Asbestos Cement,150,1978,48.0,358.3,1,2.79,196.5,No,14.0,14.0,12.0,8.0,0.0,48.0,P2,P2 High - Plan 5-10 yr,P2 High - schedule in 5-10 year capital plan,580.0,207814.0
+34,WM-0125,Juniper St,Asbestos Cement,150,1985,41.0,291.4,1,3.43,732.3,No,10.5,17.2,12.0,8.0,0.0,47.7,P2,P2 High - Plan 5-10 yr,P2 High - schedule in 5-10 year capital plan,580.0,169012.0
+35,WM-0197,5th Ave,Cast Iron,150,1991,35.0,299.7,1,3.34,629.9,No,7.5,16.7,15.0,8.0,0.0,47.2,P2,P2 High - Plan 5-10 yr,P2 High - schedule in 5-10 year capital plan,580.0,173826.0
+36,WM-0251,11st Ave,Cast Iron,200,1990,36.0,299.7,1,3.34,774.6,No,8.0,16.7,15.0,6.0,0.0,45.7,P2,P2 High - Plan 5-10 yr,P2 High - schedule in 5-10 year capital plan,690.0,206793.0
+37,WM-0078,Pine St,Galvanized Steel,200,1971,55.0,339.8,0,0.0,91.5,Yes,17.5,0.0,14.0,6.0,7.8,45.3,P2,P2 High - Plan 5-10 yr,P2 High - schedule in 5-10 year capital plan,690.0,234462.0
+38,WM-0081,Pine St,Ductile Iron,150,1984,42.0,355.3,0,0.0,1.5,Yes,11.0,0.0,6.0,8.0,19.8,44.8,P2,P2 High - Plan 5-10 yr,P2 High - schedule in 5-10 year capital plan,580.0,206074.0
+39,WM-0208,6th Ave,Asbestos Cement,150,1991,35.0,290.7,1,3.44,732.3,No,7.5,17.2,12.0,8.0,0.0,44.7,P2,P2 High - Plan 5-10 yr,P2 High - schedule in 5-10 year capital plan,580.0,168606.0
+40,WM-0049,Elm St,Asbestos Cement,150,1967,59.0,368.5,0,0.0,114.1,Yes,19.5,0.0,12.0,8.0,4.8,44.3,P2,P2 High - Plan 5-10 yr,P2 High - schedule in 5-10 year capital plan,580.0,213730.0
+41,WM-0103,Spruce St,Asbestos Cement,250,1980,46.0,326.8,1,3.06,447.5,No,13.0,15.3,12.0,4.0,0.0,44.3,P2,P2 High - Plan 5-10 yr,P2 High - schedule in 5-10 year capital plan,800.0,261440.0
+42,WM-0141,Laurel St,Cast Iron,200,1987,39.0,368.5,1,2.71,945.3,No,9.5,13.6,15.0,6.0,0.0,44.1,P2,P2 High - Plan 5-10 yr,P2 High - schedule in 5-10 year capital plan,690.0,254265.0
+43,WM-0214,7th Ave,Asbestos Cement,250,1966,60.0,280.9,0,0.0,94.3,Yes,20.0,0.0,12.0,4.0,7.4,43.4,P2,P2 High - Plan 5-10 yr,P2 High - schedule in 5-10 year capital plan,800.0,224720.0
+44,WM-0114,Aspen St,Asbestos Cement,250,1982,44.0,339.8,1,2.94,369.6,No,12.0,14.7,12.0,4.0,0.0,42.7,P2,P2 High - Plan 5-10 yr,P2 High - schedule in 5-10 year capital plan,800.0,271840.0
+45,WM-0230,9th Ave,Asbestos Cement,250,1970,56.0,280.9,0,0.0,85.3,Yes,18.0,0.0,12.0,4.0,8.6,42.6,P2,P2 High - Plan 5-10 yr,P2 High - schedule in 5-10 year capital plan,800.0,224720.0
+46,WM-0194,5th Ave,Ductile Iron,250,1980,46.0,280.9,0,0.0,3.9,Yes,13.0,0.0,6.0,4.0,19.5,42.5,P2,P2 High - Plan 5-10 yr,P2 High - schedule in 5-10 year capital plan,800.0,224720.0
+47,WM-0216,7th Ave,Asbestos Cement,200,1992,34.0,290.7,1,3.44,654.7,No,7.0,17.2,12.0,6.0,0.0,42.2,P2,P2 High - Plan 5-10 yr,P2 High - schedule in 5-10 year capital plan,690.0,200583.0
+48,WM-0248,11st Ave,Ductile Iron,150,1990,36.0,280.9,0,0.0,0.2,Yes,8.0,0.0,6.0,8.0,20.0,42.0,P2,P2 High - Plan 5-10 yr,P2 High - schedule in 5-10 year capital plan,580.0,162922.0
+49,WM-0232,9th Ave,Ductile Iron,150,1985,41.0,290.7,1,3.44,674.4,No,10.5,17.2,6.0,8.0,0.0,41.7,P2,P2 High - Plan 5-10 yr,P2 High - schedule in 5-10 year capital plan,580.0,168606.0
+50,WM-0032,Birch St,Ductile Iron,100,1984,42.0,366.5,1,2.73,613.5,No,11.0,13.6,6.0,10.0,0.0,40.6,P2,P2 High - Plan 5-10 yr,P2 High - schedule in 5-10 year capital plan,470.0,172255.0
+51,WM-0201,6th Ave,Galvanized Steel,100,1973,53.0,319.5,0,0.0,392.2,No,16.5,0.0,14.0,10.0,0.0,40.5,P2,P2 High - Plan 5-10 yr,P2 High - schedule in 5-10 year capital plan,470.0,150165.0
+52,WM-0007,Cedar St,Asbestos Cement,150,1993,33.0,368.5,1,2.71,1020.0,No,6.5,13.6,12.0,8.0,0.0,40.1,P2,P2 High - Plan 5-10 yr,P2 High - schedule in 5-10 year capital plan,580.0,213730.0
+53,WM-0111,Aspen St,Cast Iron,250,1992,34.0,366.5,1,2.73,629.9,No,7.0,13.6,15.0,4.0,0.0,39.6,P3,P3 Medium - Monitor,"P3 Medium - monitor breaks, re-score annually",800.0,293200.0
+54,WM-0024,Alder St,Ductile Iron,200,1984,42.0,326.8,1,3.06,850.5,No,11.0,15.3,6.0,6.0,0.0,38.3,P3,P3 Medium - Monitor,"P3 Medium - monitor breaks, re-score annually",690.0,225492.0
+55,WM-0048,Elm St,Asbestos Cement,150,1970,56.0,351.1,0,0.0,150.2,No,18.0,0.0,12.0,8.0,0.0,38.0,P3,P3 Medium - Monitor,"P3 Medium - monitor breaks, re-score annually",580.0,203638.0
+56,WM-0211,7th Ave,Galvanized Steel,150,1974,52.0,319.5,0,0.0,150.2,No,16.0,0.0,14.0,8.0,0.0,38.0,P3,P3 Medium - Monitor,"P3 Medium - monitor breaks, re-score annually",580.0,185310.0
+57,WM-0235,10th Ave,Cast Iron,150,1976,50.0,319.5,0,0.0,272.7,No,15.0,0.0,15.0,8.0,0.0,38.0,P3,P3 Medium - Monitor,"P3 Medium - monitor breaks, re-score annually",580.0,185310.0
+58,WM-0202,6th Ave,Asbestos Cement,200,1970,56.0,273.8,0,0.0,135.8,Yes,18.0,0.0,12.0,6.0,1.9,37.9,P3,P3 Medium - Monitor,"P3 Medium - monitor breaks, re-score annually",690.0,188922.0
+59,WM-0259,12nd Ave,Ductile Iron,200,1986,40.0,319.0,1,3.13,314.8,No,10.0,15.7,6.0,6.0,0.0,37.7,P3,P3 Medium - Monitor,"P3 Medium - monitor breaks, re-score annually",690.0,220110.0
+60,WM-0207,6th Ave,Ductile Iron,150,1993,33.0,299.7,1,3.34,483.6,No,6.5,16.7,6.0,8.0,0.0,37.2,P3,P3 Medium - Monitor,"P3 Medium - monitor breaks, re-score annually",580.0,173826.0
+61,WM-0047,Elm St,PVC,200,1984,42.0,291.4,1,3.43,367.2,No,11.0,17.2,3.0,6.0,0.0,37.2,P3,P3 Medium - Monitor,"P3 Medium - monitor breaks, re-score annually",690.0,201066.0
+62,WM-0018,Alder St,Asbestos Cement,250,1992,34.0,366.5,1,2.73,895.5,No,7.0,13.6,12.0,4.0,0.0,36.6,P3,P3 Medium - Monitor,"P3 Medium - monitor breaks, re-score annually",800.0,293200.0
+63,WM-0088,Willow St,Cast Iron,150,1979,47.0,366.5,0,0.0,207.4,No,13.5,0.0,15.0,8.0,0.0,36.5,P3,P3 Medium - Monitor,"P3 Medium - monitor breaks, re-score annually",580.0,212570.0
+64,WM-0195,5th Ave,Asbestos Cement,100,1977,49.0,319.0,0,0.0,207.4,No,14.5,0.0,12.0,10.0,0.0,36.5,P3,P3 Medium - Monitor,"P3 Medium - monitor breaks, re-score annually",470.0,149930.0
+65,WM-0247,11st Ave,Asbestos Cement,200,1979,47.0,336.7,0,0.0,118.5,Yes,13.5,0.0,12.0,6.0,4.2,35.7,P3,P3 Medium - Monitor,"P3 Medium - monitor breaks, re-score annually",690.0,232323.0
+66,WM-0023,Alder St,Cast Iron,150,1981,45.0,358.3,0,0.0,857.7,No,12.5,0.0,15.0,8.0,0.0,35.5,P3,P3 Medium - Monitor,"P3 Medium - monitor breaks, re-score annually",580.0,207814.0
+67,WM-0112,Aspen St,Cast Iron,100,1985,41.0,291.4,0,0.0,483.6,No,10.5,0.0,15.0,10.0,0.0,35.5,P3,P3 Medium - Monitor,"P3 Medium - monitor breaks, re-score annually",470.0,136958.0
+68,WM-0113,Aspen St,Cast Iron,200,1978,48.0,351.1,0,0.0,354.6,No,14.0,0.0,15.0,6.0,0.0,35.0,P3,P3 Medium - Monitor,"P3 Medium - monitor breaks, re-score annually",690.0,242259.0
+69,WM-0020,Alder St,Cast Iron,200,1980,46.0,351.1,0,0.0,722.1,No,13.0,0.0,15.0,6.0,0.0,34.0,P3,P3 Medium - Monitor,"P3 Medium - monitor breaks, re-score annually",690.0,242259.0
+70,WM-0183,4th Ave,Ductile Iron,250,1989,37.0,336.7,1,2.97,146.6,Yes,8.5,14.9,6.0,4.0,0.5,33.8,P3,P3 Medium - Monitor,"P3 Medium - monitor breaks, re-score annually",800.0,269360.0
+71,WM-0182,4th Ave,Cast Iron,100,1989,37.0,273.8,0,0.0,148.0,Yes,8.5,0.0,15.0,10.0,0.3,33.8,P3,P3 Medium - Monitor,"P3 Medium - monitor breaks, re-score annually",470.0,128686.0
+72,WM-0052,Elm St,Asbestos Cement,150,1979,47.0,326.8,0,0.0,249.1,No,13.5,0.0,12.0,8.0,0.0,33.5,P3,P3 Medium - Monitor,"P3 Medium - monitor breaks, re-score annually",580.0,189544.0
+73,WM-0191,5th Ave,Asbestos Cement,100,1983,43.0,319.5,0,0.0,367.2,No,11.5,0.0,12.0,10.0,0.0,33.5,P3,P3 Medium - Monitor,"P3 Medium - monitor breaks, re-score annually",470.0,150165.0
+74,WM-0239,10th Ave,Cast Iron,300,1975,51.0,319.0,0,0.0,276.3,No,15.5,0.0,15.0,3.0,0.0,33.5,P3,P3 Medium - Monitor,"P3 Medium - monitor breaks, re-score annually",910.0,290290.0
+75,WM-0203,6th Ave,PVC,150,1980,46.0,336.7,0,0.0,79.3,Yes,13.0,0.0,3.0,8.0,9.4,33.4,P3,P3 Medium - Monitor,"P3 Medium - monitor breaks, re-score annually",580.0,195286.0
+76,WM-0040,Birch St,Ductile Iron,150,1998,28.0,345.4,1,2.9,805.8,No,4.0,14.5,6.0,8.0,0.0,32.5,P3,P3 Medium - Monitor,"P3 Medium - monitor breaks, re-score annually",580.0,200332.0
+77,WM-0056,Elm St,Ductile Iron,150,2001,25.0,325.8,1,3.07,1026.4,No,2.5,15.3,6.0,8.0,0.0,31.8,P3,P3 Medium - Monitor,"P3 Medium - monitor breaks, re-score annually",580.0,188964.0
+78,WM-0087,Willow St,Ductile Iron,200,1997,29.0,343.5,1,2.91,417.7,No,4.5,14.6,6.0,6.0,0.0,31.1,P3,P3 Medium - Monitor,"P3 Medium - monitor breaks, re-score annually",690.0,237015.0
+79,WM-0057,Oak St,Ductile Iron,600,1988,38.0,317.0,1,3.15,859.3,No,9.0,15.8,6.0,0.0,0.0,30.8,P3,P3 Medium - Monitor,"P3 Medium - monitor breaks, re-score annually",1570.0,497690.0
+80,WM-0074,Pine St,Ductile Iron,200,1989,37.0,366.5,0,0.0,73.5,Yes,8.5,0.0,6.0,6.0,10.2,30.7,P3,P3 Medium - Monitor,"P3 Medium - monitor breaks, re-score annually",690.0,252885.0
+81,WM-0066,Oak St,Ductile Iron,600,1990,36.0,326.8,0,0.0,24.8,Yes,8.0,0.0,6.0,0.0,16.7,30.7,P3,P3 Medium - Monitor,"P3 Medium - monitor breaks, re-score annually",1570.0,513076.0
+82,WM-0060,Oak St,Ductile Iron,600,1992,34.0,366.5,0,0.0,20.2,Yes,7.0,0.0,6.0,0.0,17.3,30.3,P3,P3 Medium - Monitor,"P3 Medium - monitor breaks, re-score annually",1570.0,575405.0
+83,WM-0254,12nd Ave,PVC,250,1995,31.0,282.0,1,3.55,805.8,No,5.5,17.7,3.0,4.0,0.0,30.2,P3,P3 Medium - Monitor,"P3 Medium - monitor breaks, re-score annually",800.0,225600.0
+84,WM-0167,2nd Ave,PVC,100,2011,15.0,299.7,1,3.34,1351.9,No,0.0,16.7,3.0,10.0,0.0,29.7,P3,P3 Medium - Monitor,"P3 Medium - monitor breaks, re-score annually",470.0,140859.0
+85,WM-0241,10th Ave,Asbestos Cement,150,1987,39.0,299.7,0,0.0,575.4,No,9.5,0.0,12.0,8.0,0.0,29.5,P3,P3 Medium - Monitor,"P3 Medium - monitor breaks, re-score annually",580.0,173826.0
+86,WM-0006,Cedar St,Asbestos Cement,100,1992,34.0,351.1,0,0.0,1024.7,No,7.0,0.0,12.0,10.0,0.0,29.0,P3,P3 Medium - Monitor,"P3 Medium - monitor breaks, re-score annually",470.0,165017.0
+87,WM-0225,9th Ave,Cast Iron,250,1986,40.0,304.5,0,0.0,940.7,No,10.0,0.0,15.0,4.0,0.0,29.0,P3,P3 Medium - Monitor,"P3 Medium - monitor breaks, re-score annually",800.0,243600.0
+88,WM-0121,Juniper St,PVC,100,2007,19.0,317.0,1,3.15,1552.0,No,0.0,15.8,3.0,10.0,0.0,28.8,P3,P3 Medium - Monitor,"P3 Medium - monitor breaks, re-score annually",470.0,148990.0
+89,WM-0039,Birch St,Cast Iron,250,1987,39.0,355.3,0,0.0,608.1,No,9.5,0.0,15.0,4.0,0.0,28.5,P3,P3 Medium - Monitor,"P3 Medium - monitor breaks, re-score annually",800.0,284240.0
+90,WM-0173,3rd Ave,Asbestos Cement,100,1993,33.0,336.7,0,0.0,490.1,No,6.5,0.0,12.0,10.0,0.0,28.5,P3,P3 Medium - Monitor,"P3 Medium - monitor breaks, re-score annually",470.0,158249.0
+91,WM-0027,Alder St,Ductile Iron,200,2003,23.0,341.7,1,2.93,1250.3,No,1.5,14.6,6.0,6.0,0.0,28.1,P3,P3 Medium - Monitor,"P3 Medium - monitor breaks, re-score annually",690.0,235773.0
+92,WM-0126,Juniper St,Asbestos Cement,200,1986,40.0,351.1,0,0.0,654.3,No,10.0,0.0,12.0,6.0,0.0,28.0,P3,P3 Medium - Monitor,"P3 Medium - monitor breaks, re-score annually",690.0,242259.0
+93,WM-0185,4th Ave,Asbestos Cement,150,1990,36.0,319.0,0,0.0,417.7,No,8.0,0.0,12.0,8.0,0.0,28.0,P3,P3 Medium - Monitor,"P3 Medium - monitor breaks, re-score annually",580.0,185020.0
+94,WM-0118,Aspen St,PVC,200,1999,27.0,345.4,1,2.9,852.1,No,3.5,14.5,3.0,6.0,0.0,27.0,P3,P3 Medium - Monitor,"P3 Medium - monitor breaks, re-score annually",690.0,238326.0
+95,WM-0188,4th Ave,Cast Iron,200,1994,32.0,290.7,0,0.0,1092.5,No,6.0,0.0,15.0,6.0,0.0,27.0,P3,P3 Medium - Monitor,"P3 Medium - monitor breaks, re-score annually",690.0,200583.0
+96,WM-0009,Cedar St,Ductile Iron,100,1985,41.0,358.3,0,0.0,1160.3,No,10.5,0.0,6.0,10.0,0.0,26.5,P3,P3 Medium - Monitor,"P3 Medium - monitor breaks, re-score annually",470.0,168401.0
+97,WM-0034,Birch St,Ductile Iron,150,1981,45.0,351.1,0,0.0,444.4,No,12.5,0.0,6.0,8.0,0.0,26.5,P3,P3 Medium - Monitor,"P3 Medium - monitor breaks, re-score annually",580.0,203638.0
+98,WM-0234,10th Ave,Ductile Iron,150,1981,45.0,282.0,0,0.0,579.3,No,12.5,0.0,6.0,8.0,0.0,26.5,P3,P3 Medium - Monitor,"P3 Medium - monitor breaks, re-score annually",580.0,163560.0
+99,WM-0257,12nd Ave,Asbestos Cement,200,1993,33.0,336.7,0,0.0,139.1,Yes,6.5,0.0,12.0,6.0,1.5,26.0,P3,P3 Medium - Monitor,"P3 Medium - monitor breaks, re-score annually",690.0,232323.0
+100,WM-0196,5th Ave,PVC,100,1980,46.0,293.3,0,0.0,422.0,No,13.0,0.0,3.0,10.0,0.0,26.0,P3,P3 Medium - Monitor,"P3 Medium - monitor breaks, re-score annually",470.0,137851.0
+101,WM-0190,5th Ave,Ductile Iron,150,1982,44.0,282.0,0,0.0,651.7,No,12.0,0.0,6.0,8.0,0.0,26.0,P3,P3 Medium - Monitor,"P3 Medium - monitor breaks, re-score annually",580.0,163560.0
+102,WM-0131,Juniper St,Ductile Iron,300,2001,25.0,355.3,1,2.81,1018.6,No,2.5,14.1,6.0,3.0,0.0,25.6,P3,P3 Medium - Monitor,"P3 Medium - monitor breaks, re-score annually",910.0,323323.0
+103,WM-0122,Juniper St,PVC,150,2005,21.0,368.9,1,2.71,1323.4,No,0.5,13.6,3.0,8.0,0.0,25.1,P3,P3 Medium - Monitor,"P3 Medium - monitor breaks, re-score annually",580.0,213962.0
+104,WM-0022,Alder St,Ductile Iron,150,1984,42.0,339.8,0,0.0,765.1,No,11.0,0.0,6.0,8.0,0.0,25.0,P3,P3 Medium - Monitor,"P3 Medium - monitor breaks, re-score annually",580.0,197084.0
+105,WM-0101,Spruce St,Ductile Iron,150,1984,42.0,291.4,0,0.0,235.4,No,11.0,0.0,6.0,8.0,0.0,25.0,P3,P3 Medium - Monitor,"P3 Medium - monitor breaks, re-score annually",580.0,169012.0
+106,WM-0093,Willow St,Ductile Iron,200,1981,45.0,355.3,0,0.0,162.4,No,12.5,0.0,6.0,6.0,0.0,24.5,P4,P4 Low - Defer,"P4 Low - defer, no action",690.0,245157.0
+107,WM-0092,Willow St,Ductile Iron,150,1985,41.0,326.8,0,0.0,162.4,No,10.5,0.0,6.0,8.0,0.0,24.5,P4,P4 Low - Defer,"P4 Low - defer, no action",580.0,189544.0
+108,WM-0186,4th Ave,Ductile Iron,150,1985,41.0,293.3,0,0.0,639.2,No,10.5,0.0,6.0,8.0,0.0,24.5,P4,P4 Low - Defer,"P4 Low - defer, no action",580.0,170114.0
+109,WM-0221,8th Ave,Ductile Iron,450,1994,32.0,336.7,0,0.0,65.1,Yes,6.0,0.0,6.0,1.0,11.3,24.3,P4,P4 Low - Defer,"P4 Low - defer, no action",1240.0,417508.0
+110,WM-0073,Pine St,Ductile Iron,150,1986,40.0,343.5,0,0.0,348.8,No,10.0,0.0,6.0,8.0,0.0,24.0,P4,P4 Low - Defer,"P4 Low - defer, no action",580.0,199230.0
+111,WM-0033,Birch St,Ductile Iron,200,1982,44.0,291.4,0,0.0,623.9,No,12.0,0.0,6.0,6.0,0.0,24.0,P4,P4 Low - Defer,"P4 Low - defer, no action",690.0,201066.0
+112,WM-0246,11st Ave,Ductile Iron,200,1982,44.0,273.8,0,0.0,215.8,No,12.0,0.0,6.0,6.0,0.0,24.0,P4,P4 Low - Defer,"P4 Low - defer, no action",690.0,188922.0
+113,WM-0132,Juniper St,Ductile Iron,300,2007,19.0,345.4,1,2.9,1131.5,No,0.0,14.5,6.0,3.0,0.0,23.5,P4,P4 Low - Defer,"P4 Low - defer, no action",910.0,314314.0
+114,WM-0115,Aspen St,Ductile Iron,200,1984,42.0,358.3,0,0.0,378.8,No,11.0,0.0,6.0,6.0,0.0,23.0,P4,P4 Low - Defer,"P4 Low - defer, no action",690.0,247227.0
+115,WM-0181,4th Ave,PVC,100,1986,40.0,319.5,0,0.0,328.6,No,10.0,0.0,3.0,10.0,0.0,23.0,P4,P4 Low - Defer,"P4 Low - defer, no action",470.0,150165.0
+116,WM-0250,11st Ave,Ductile Iron,150,1988,38.0,293.3,0,0.0,481.4,No,9.0,0.0,6.0,8.0,0.0,23.0,P4,P4 Low - Defer,"P4 Low - defer, no action",580.0,170114.0
+117,WM-0258,12nd Ave,PVC,150,1985,41.0,280.9,0,0.0,139.1,Yes,10.5,0.0,3.0,8.0,1.5,23.0,P4,P4 Low - Defer,"P4 Low - defer, no action",580.0,162922.0
+118,WM-0255,12nd Ave,Ductile Iron,150,1989,37.0,319.5,0,0.0,623.1,No,8.5,0.0,6.0,8.0,0.0,22.5,P4,P4 Low - Defer,"P4 Low - defer, no action",580.0,185310.0
+119,WM-0064,Oak St,Ductile Iron,600,1988,38.0,339.8,0,0.0,95.2,Yes,9.0,0.0,6.0,0.0,7.3,22.3,P4,P4 Low - Defer,"P4 Low - defer, no action",1570.0,533486.0
+120,WM-0172,3rd Ave,Ductile Iron,150,1990,36.0,273.8,0,0.0,490.5,No,8.0,0.0,6.0,8.0,0.0,22.0,P4,P4 Low - Defer,"P4 Low - defer, no action",580.0,158804.0
+121,WM-0269,13rd Ave,Ductile Iron,100,1995,31.0,319.0,0,0.0,560.8,No,5.5,0.0,6.0,10.0,0.0,21.5,P4,P4 Low - Defer,"P4 Low - defer, no action",470.0,149930.0
+122,WM-0176,3rd Ave,Ductile Iron,100,1995,31.0,293.3,0,0.0,880.7,No,5.5,0.0,6.0,10.0,0.0,21.5,P4,P4 Low - Defer,"P4 Low - defer, no action",470.0,137851.0
+123,WM-0038,Birch St,PVC,150,1987,39.0,326.8,0,0.0,568.5,No,9.5,0.0,3.0,8.0,0.0,20.5,P4,P4 Low - Defer,"P4 Low - defer, no action",580.0,189544.0
+124,WM-0171,3rd Ave,Ductile Iron,150,1993,33.0,319.5,0,0.0,571.6,No,6.5,0.0,6.0,8.0,0.0,20.5,P4,P4 Low - Defer,"P4 Low - defer, no action",580.0,185310.0
+125,WM-0240,10th Ave,Ductile Iron,200,1989,37.0,293.3,0,0.0,447.5,No,8.5,0.0,6.0,6.0,0.0,20.5,P4,P4 Low - Defer,"P4 Low - defer, no action",690.0,202377.0
+126,WM-0086,Willow St,Ductile Iron,150,1994,32.0,368.9,0,0.0,735.9,No,6.0,0.0,6.0,8.0,0.0,20.0,P4,P4 Low - Defer,"P4 Low - defer, no action",580.0,213962.0
+127,WM-0124,Juniper St,Ductile Iron,150,1994,32.0,366.5,0,0.0,893.4,No,6.0,0.0,6.0,8.0,0.0,20.0,P4,P4 Low - Defer,"P4 Low - defer, no action",580.0,212570.0
+128,WM-0053,Elm St,Ductile Iron,150,1994,32.0,355.3,0,0.0,329.6,No,6.0,0.0,6.0,8.0,0.0,20.0,P4,P4 Low - Defer,"P4 Low - defer, no action",580.0,206074.0
+129,WM-0082,Pine St,Ductile Iron,300,1987,39.0,345.4,0,0.0,139.1,Yes,9.5,0.0,6.0,3.0,1.5,20.0,P4,P4 Low - Defer,"P4 Low - defer, no action",910.0,314314.0
+130,WM-0094,Willow St,Ductile Iron,100,1998,28.0,345.4,0,0.0,314.8,No,4.0,0.0,6.0,10.0,0.0,20.0,P4,P4 Low - Defer,"P4 Low - defer, no action",470.0,162338.0
+131,WM-0010,Cedar St,Ductile Iron,100,1998,28.0,326.8,0,0.0,1155.0,No,4.0,0.0,6.0,10.0,0.0,20.0,P4,P4 Low - Defer,"P4 Low - defer, no action",470.0,153596.0
+132,WM-0210,7th Ave,PVC,150,1988,38.0,282.0,0,0.0,444.4,No,9.0,0.0,3.0,8.0,0.0,20.0,P4,P4 Low - Defer,"P4 Low - defer, no action",580.0,163560.0
+133,WM-0008,Cedar St,PVC,150,1989,37.0,339.8,0,0.0,1055.4,No,8.5,0.0,3.0,8.0,0.0,19.5,P4,P4 Low - Defer,"P4 Low - defer, no action",580.0,197084.0
+134,WM-0231,9th Ave,PVC,150,1989,37.0,299.7,0,0.0,378.8,No,8.5,0.0,3.0,8.0,0.0,19.5,P4,P4 Low - Defer,"P4 Low - defer, no action",580.0,173826.0
+135,WM-0200,6th Ave,Ductile Iron,200,1991,35.0,282.0,0,0.0,623.9,No,7.5,0.0,6.0,6.0,0.0,19.5,P4,P4 Low - Defer,"P4 Low - defer, no action",690.0,194580.0
+136,WM-0286,15th Ave,Ductile Iron,100,1999,27.0,273.8,0,0.0,1199.8,No,3.5,0.0,6.0,10.0,0.0,19.5,P4,P4 Low - Defer,"P4 Low - defer, no action",470.0,128686.0
+137,WM-0063,Oak St,Ductile Iron,600,1989,37.0,368.5,0,0.0,115.4,Yes,8.5,0.0,6.0,0.0,4.6,19.1,P4,P4 Low - Defer,"P4 Low - defer, no action",1570.0,578545.0
+138,WM-0143,Laurel St,PVC,100,1994,32.0,358.3,0,0.0,963.6,No,6.0,0.0,3.0,10.0,0.0,19.0,P4,P4 Low - Defer,"P4 Low - defer, no action",470.0,168401.0
+139,WM-0116,Aspen St,PVC,150,1990,36.0,326.8,0,0.0,575.4,No,8.0,0.0,3.0,8.0,0.0,19.0,P4,P4 Low - Defer,"P4 Low - defer, no action",580.0,189544.0
+140,WM-0284,15th Ave,Ductile Iron,100,2000,26.0,282.0,0,0.0,1479.6,No,3.0,0.0,6.0,10.0,0.0,19.0,P4,P4 Low - Defer,"P4 Low - defer, no action",470.0,132540.0
+141,WM-0054,Elm St,Ductile Iron,250,1989,37.0,345.4,0,0.0,623.1,No,8.5,0.0,6.0,4.0,0.0,18.5,P4,P4 Low - Defer,"P4 Low - defer, no action",800.0,276320.0
+142,WM-0130,Juniper St,PVC,100,1995,31.0,326.8,0,0.0,801.5,No,5.5,0.0,3.0,10.0,0.0,18.5,P4,P4 Low - Defer,"P4 Low - defer, no action",470.0,153596.0
+143,WM-0245,11st Ave,Ductile Iron,250,1989,37.0,319.5,0,0.0,329.6,No,8.5,0.0,6.0,4.0,0.0,18.5,P4,P4 Low - Defer,"P4 Low - defer, no action",800.0,255600.0
+144,WM-0252,11st Ave,PVC,100,1995,31.0,290.7,0,0.0,1018.6,No,5.5,0.0,3.0,10.0,0.0,18.5,P4,P4 Low - Defer,"P4 Low - defer, no action",470.0,136629.0
+145,WM-0266,13rd Ave,Ductile Iron,200,1993,33.0,273.8,0,0.0,589.2,No,6.5,0.0,6.0,6.0,0.0,18.5,P4,P4 Low - Defer,"P4 Low - defer, no action",690.0,188922.0
+146,WM-0044,Elm St,PVC,100,1996,30.0,368.9,0,0.0,571.6,No,5.0,0.0,3.0,10.0,0.0,18.0,P4,P4 Low - Defer,"P4 Low - defer, no action",470.0,173383.0
+147,WM-0104,Spruce St,PVC,200,1988,38.0,355.3,0,0.0,481.4,No,9.0,0.0,3.0,6.0,0.0,18.0,P4,P4 Low - Defer,"P4 Low - defer, no action",690.0,245157.0
+148,WM-0140,Laurel St,PVC,200,1988,38.0,351.1,0,0.0,945.0,No,9.0,0.0,3.0,6.0,0.0,18.0,P4,P4 Low - Defer,"P4 Low - defer, no action",690.0,242259.0
+149,WM-0110,Aspen St,Ductile Iron,200,1994,32.0,343.5,0,0.0,890.1,No,6.0,0.0,6.0,6.0,0.0,18.0,P4,P4 Low - Defer,"P4 Low - defer, no action",690.0,237015.0
+150,WM-0160,2nd Ave,Ductile Iron,150,1998,28.0,282.0,0,0.0,1055.6,No,4.0,0.0,6.0,8.0,0.0,18.0,P4,P4 Low - Defer,"P4 Low - defer, no action",580.0,163560.0
+151,WM-0061,Oak St,Ductile Iron,600,1993,33.0,291.4,0,0.0,110.2,Yes,6.5,0.0,6.0,0.0,5.3,17.8,P4,P4 Low - Defer,"P4 Low - defer, no action",1570.0,457498.0
+152,WM-0098,Spruce St,Ductile Iron,150,1999,27.0,368.9,0,0.0,880.7,No,3.5,0.0,6.0,8.0,0.0,17.5,P4,P4 Low - Defer,"P4 Low - defer, no action",580.0,213962.0
+153,WM-0021,Alder St,PVC,300,1983,43.0,368.5,0,0.0,715.5,No,11.5,0.0,3.0,3.0,0.0,17.5,P4,P4 Low - Defer,"P4 Low - defer, no action",910.0,335335.0
+154,WM-0105,Spruce St,Ductile Iron,200,1995,31.0,345.4,0,0.0,598.2,No,5.5,0.0,6.0,6.0,0.0,17.5,P4,P4 Low - Defer,"P4 Low - defer, no action",690.0,238326.0
+155,WM-0003,Cedar St,Ductile Iron,150,1999,27.0,343.5,0,0.0,1208.9,No,3.5,0.0,6.0,8.0,0.0,17.5,P4,P4 Low - Defer,"P4 Low - defer, no action",580.0,199230.0
+156,WM-0031,Birch St,Ductile Iron,250,1991,35.0,343.5,0,0.0,630.8,No,7.5,0.0,6.0,4.0,0.0,17.5,P4,P4 Low - Defer,"P4 Low - defer, no action",800.0,274800.0
+157,WM-0163,2nd Ave,PVC,100,1997,29.0,336.7,0,0.0,859.0,No,4.5,0.0,3.0,10.0,0.0,17.5,P4,P4 Low - Defer,"P4 Low - defer, no action",470.0,158249.0
+158,WM-0016,Alder St,Ductile Iron,200,1996,30.0,368.9,0,0.0,1020.8,No,5.0,0.0,6.0,6.0,0.0,17.0,P4,P4 Low - Defer,"P4 Low - defer, no action",690.0,254541.0
+159,WM-0137,Laurel St,Ductile Iron,100,2004,22.0,343.5,0,0.0,1324.5,No,1.0,0.0,6.0,10.0,0.0,17.0,P4,P4 Low - Defer,"P4 Low - defer, no action",470.0,161445.0
+160,WM-0144,Laurel St,HDPE,100,1996,30.0,326.8,0,0.0,1056.4,No,5.0,0.0,2.0,10.0,0.0,17.0,P4,P4 Low - Defer,"P4 Low - defer, no action",470.0,153596.0
+161,WM-0019,Alder St,PVC,150,1994,32.0,291.4,0,0.0,844.6,No,6.0,0.0,3.0,8.0,0.0,17.0,P4,P4 Low - Defer,"P4 Low - defer, no action",580.0,169012.0
+162,WM-0174,3rd Ave,PVC,150,1994,32.0,280.9,0,0.0,583.4,No,6.0,0.0,3.0,8.0,0.0,17.0,P4,P4 Low - Defer,"P4 Low - defer, no action",580.0,162922.0
+163,WM-0256,12nd Ave,PVC,200,1990,36.0,273.8,0,0.0,363.0,No,8.0,0.0,3.0,6.0,0.0,17.0,P4,P4 Low - Defer,"P4 Low - defer, no action",690.0,188922.0
+164,WM-0062,Oak St,Ductile Iron,600,1988,38.0,351.1,0,0.0,135.8,Yes,9.0,0.0,6.0,0.0,1.9,16.9,P4,P4 Low - Defer,"P4 Low - defer, no action",1570.0,551227.0
+165,WM-0220,8th Ave,Ductile Iron,450,1996,30.0,273.8,0,0.0,115.4,Yes,5.0,0.0,6.0,1.0,4.6,16.6,P4,P4 Low - Defer,"P4 Low - defer, no action",1240.0,339512.0
+166,WM-0127,Juniper St,PVC,250,1987,39.0,368.5,0,0.0,654.7,No,9.5,0.0,3.0,4.0,0.0,16.5,P4,P4 Low - Defer,"P4 Low - defer, no action",800.0,294800.0
+167,WM-0083,Pine St,PVC,100,1999,27.0,341.7,0,0.0,484.5,No,3.5,0.0,3.0,10.0,0.0,16.5,P4,P4 Low - Defer,"P4 Low - defer, no action",470.0,160599.0
+168,WM-0095,Willow St,Ductile Iron,150,2001,25.0,341.7,0,0.0,560.8,No,2.5,0.0,6.0,8.0,0.0,16.5,P4,P4 Low - Defer,"P4 Low - defer, no action",580.0,198186.0
+169,WM-0108,Aspen St,Ductile Iron,150,2001,25.0,317.0,0,0.0,1351.9,No,2.5,0.0,6.0,8.0,0.0,16.5,P4,P4 Low - Defer,"P4 Low - defer, no action",580.0,183860.0
+170,WM-0268,13rd Ave,PVC,100,1999,27.0,280.9,0,0.0,484.5,No,3.5,0.0,3.0,10.0,0.0,16.5,P4,P4 Low - Defer,"P4 Low - defer, no action",470.0,132023.0
+171,WM-0004,Cedar St,Ductile Iron,150,2002,24.0,366.5,0,0.0,1200.0,No,2.0,0.0,6.0,8.0,0.0,16.0,P4,P4 Low - Defer,"P4 Low - defer, no action",580.0,212570.0
+172,WM-0046,Elm St,PVC,200,1992,34.0,366.5,0,0.0,294.1,No,7.0,0.0,3.0,6.0,0.0,16.0,P4,P4 Low - Defer,"P4 Low - defer, no action",690.0,252885.0
+173,WM-0055,Elm St,PVC,100,2000,26.0,341.7,0,0.0,778.3,No,3.0,0.0,3.0,10.0,0.0,16.0,P4,P4 Low - Defer,"P4 Low - defer, no action",470.0,160599.0
+174,WM-0147,Laurel St,Ductile Iron,100,2006,20.0,341.7,0,0.0,1534.3,No,0.0,0.0,6.0,10.0,0.0,16.0,P4,P4 Low - Defer,"P4 Low - defer, no action",470.0,160599.0
+175,WM-0267,13rd Ave,Ductile Iron,300,1992,34.0,336.7,0,0.0,484.5,No,7.0,0.0,6.0,3.0,0.0,16.0,P4,P4 Low - Defer,"P4 Low - defer, no action",910.0,306397.0
+176,WM-0148,Laurel St,Ductile Iron,150,2002,24.0,325.8,0,0.0,1699.4,No,2.0,0.0,6.0,8.0,0.0,16.0,P4,P4 Low - Defer,"P4 Low - defer, no action",580.0,188964.0
+177,WM-0243,11st Ave,PVC,150,1996,30.0,304.5,0,0.0,877.5,No,5.0,0.0,3.0,8.0,0.0,16.0,P4,P4 Low - Defer,"P4 Low - defer, no action",580.0,176610.0
+178,WM-0253,12nd Ave,PVC,100,2000,26.0,304.5,0,0.0,1024.5,No,3.0,0.0,3.0,10.0,0.0,16.0,P4,P4 Low - Defer,"P4 Low - defer, no action",470.0,143115.0
+179,WM-0187,4th Ave,Ductile Iron,250,1994,32.0,299.7,0,0.0,890.1,No,6.0,0.0,6.0,4.0,0.0,16.0,P4,P4 Low - Defer,"P4 Low - defer, no action",800.0,239760.0
+180,WM-0005,Cedar St,PVC,150,1996,30.0,291.4,0,0.0,1114.3,No,5.0,0.0,3.0,8.0,0.0,16.0,P4,P4 Low - Defer,"P4 Low - defer, no action",580.0,169012.0
+181,WM-0180,4th Ave,PVC,150,1996,30.0,282.0,0,0.0,630.8,No,5.0,0.0,3.0,8.0,0.0,16.0,P4,P4 Low - Defer,"P4 Low - defer, no action",580.0,163560.0
+182,WM-0152,1st Ave,Ductile Iron,100,2006,20.0,273.8,0,0.0,1176.2,No,0.0,0.0,6.0,10.0,0.0,16.0,P4,P4 Low - Defer,"P4 Low - defer, no action",470.0,128686.0
+183,WM-0065,Oak St,Ductile Iron,600,1996,30.0,358.3,0,0.0,113.7,Yes,5.0,0.0,6.0,0.0,4.8,15.8,P4,P4 Low - Defer,"P4 Low - defer, no action",1570.0,562531.0
+184,WM-0100,Spruce St,PVC,200,1993,33.0,366.5,0,0.0,422.0,No,6.5,0.0,3.0,6.0,0.0,15.5,P4,P4 Low - Defer,"P4 Low - defer, no action",690.0,252885.0
+185,WM-0138,Laurel St,Ductile Iron,150,2003,23.0,366.5,0,0.0,1130.3,No,1.5,0.0,6.0,8.0,0.0,15.5,P4,P4 Low - Defer,"P4 Low - defer, no action",580.0,212570.0
+186,WM-0014,Cedar St,Ductile Iron,150,2003,23.0,325.8,0,0.0,1708.0,No,1.5,0.0,6.0,8.0,0.0,15.5,P4,P4 Low - Defer,"P4 Low - defer, no action",580.0,188964.0
+187,WM-0179,4th Ave,HDPE,150,1995,31.0,304.5,0,0.0,907.4,No,5.5,0.0,2.0,8.0,0.0,15.5,P4,P4 Low - Defer,"P4 Low - defer, no action",580.0,176610.0
+188,WM-0189,5th Ave,PVC,150,1997,29.0,304.5,0,0.0,922.1,No,4.5,0.0,3.0,8.0,0.0,15.5,P4,P4 Low - Defer,"P4 Low - defer, no action",580.0,176610.0
+189,WM-0198,5th Ave,PVC,150,1997,29.0,290.7,0,0.0,893.4,No,4.5,0.0,3.0,8.0,0.0,15.5,P4,P4 Low - Defer,"P4 Low - defer, no action",580.0,168606.0
+190,WM-0262,12nd Ave,Ductile Iron,200,1999,27.0,290.7,0,0.0,1131.5,No,3.5,0.0,6.0,6.0,0.0,15.5,P4,P4 Low - Defer,"P4 Low - defer, no action",690.0,200583.0
+191,WM-0222,8th Ave,Ductile Iron,450,1996,30.0,280.9,0,0.0,126.9,Yes,5.0,0.0,6.0,1.0,3.1,15.1,P4,P4 Low - Defer,"P4 Low - defer, no action",1240.0,348316.0
+192,WM-0129,Juniper St,PVC,200,1994,32.0,358.3,0,0.0,674.4,No,6.0,0.0,3.0,6.0,0.0,15.0,P4,P4 Low - Defer,"P4 Low - defer, no action",690.0,247227.0
+193,WM-0045,Elm St,Ductile Iron,250,1996,30.0,343.5,0,0.0,328.6,No,5.0,0.0,6.0,4.0,0.0,15.0,P4,P4 Low - Defer,"P4 Low - defer, no action",800.0,274800.0
+194,WM-0285,15th Ave,PVC,100,2002,24.0,319.5,0,0.0,1303.1,No,2.0,0.0,3.0,10.0,0.0,15.0,P4,P4 Low - Defer,"P4 Low - defer, no action",470.0,150165.0
+195,WM-0043,Elm St,Ductile Iron,150,2004,22.0,317.0,0,0.0,908.0,No,1.0,0.0,6.0,8.0,0.0,15.0,P4,P4 Low - Defer,"P4 Low - defer, no action",580.0,183860.0
+196,WM-0097,Spruce St,PVC,100,2002,24.0,317.0,0,0.0,1197.0,No,2.0,0.0,3.0,10.0,0.0,15.0,P4,P4 Low - Defer,"P4 Low - defer, no action",470.0,148990.0
+197,WM-0263,13rd Ave,PVC,150,1998,28.0,304.5,0,0.0,1250.3,No,4.0,0.0,3.0,8.0,0.0,15.0,P4,P4 Low - Defer,"P4 Low - defer, no action",580.0,176610.0
+198,WM-0260,12nd Ave,PVC,150,1998,28.0,293.3,0,0.0,598.2,No,4.0,0.0,3.0,8.0,0.0,15.0,P4,P4 Low - Defer,"P4 Low - defer, no action",580.0,170114.0
+199,WM-0242,10th Ave,PVC,150,1998,28.0,290.7,0,0.0,801.5,No,4.0,0.0,3.0,8.0,0.0,15.0,P4,P4 Low - Defer,"P4 Low - defer, no action",580.0,168606.0
+200,WM-0292,15th Ave,Ductile Iron,200,2000,26.0,290.7,0,0.0,1659.4,No,3.0,0.0,6.0,6.0,0.0,15.0,P4,P4 Low - Defer,"P4 Low - defer, no action",690.0,200583.0
+201,WM-0170,3rd Ave,PVC,150,1998,28.0,282.0,0,0.0,785.2,No,4.0,0.0,3.0,8.0,0.0,15.0,P4,P4 Low - Defer,"P4 Low - defer, no action",580.0,163560.0
+202,WM-0059,Oak St,Ductile Iron,600,1989,37.0,343.5,0,0.0,148.0,Yes,8.5,0.0,6.0,0.0,0.3,14.8,P4,P4 Low - Defer,"P4 Low - defer, no action",1570.0,539295.0
+203,WM-0072,Pine St,Ductile Iron,250,1997,29.0,368.9,0,0.0,583.4,No,4.5,0.0,6.0,4.0,0.0,14.5,P4,P4 Low - Defer,"P4 Low - defer, no action",800.0,295120.0
+204,WM-0011,Cedar St,PVC,150,1999,27.0,355.3,0,0.0,1175.0,No,3.5,0.0,3.0,8.0,0.0,14.5,P4,P4 Low - Defer,"P4 Low - defer, no action",580.0,206074.0
+205,WM-0099,Spruce St,HDPE,150,1997,29.0,343.5,0,0.0,639.2,No,4.5,0.0,2.0,8.0,0.0,14.5,P4,P4 Low - Defer,"P4 Low - defer, no action",580.0,199230.0
+206,WM-0169,3rd Ave,HDPE,150,1997,29.0,304.5,0,0.0,1020.8,No,4.5,0.0,2.0,8.0,0.0,14.5,P4,P4 Low - Defer,"P4 Low - defer, no action",580.0,176610.0
+207,WM-0177,3rd Ave,Ductile Iron,200,2001,25.0,299.7,0,0.0,1081.8,No,2.5,0.0,6.0,6.0,0.0,14.5,P4,P4 Low - Defer,"P4 Low - defer, no action",690.0,206793.0
+208,WM-0067,Oak St,Ductile Iron,600,1990,36.0,355.3,0,0.0,217.2,No,8.0,0.0,6.0,0.0,0.0,14.0,P4,P4 Low - Defer,"P4 Low - defer, no action",1570.0,557821.0
+209,WM-0146,Laurel St,Ductile Iron,150,2008,18.0,345.4,0,0.0,1410.4,No,0.0,0.0,6.0,8.0,0.0,14.0,P4,P4 Low - Defer,"P4 Low - defer, no action",580.0,200332.0
+210,WM-0106,Spruce St,PVC,150,2000,26.0,341.7,0,0.0,772.3,No,3.0,0.0,3.0,8.0,0.0,14.0,P4,P4 Low - Defer,"P4 Low - defer, no action",580.0,198186.0
+211,WM-0042,Birch St,PVC,150,2000,26.0,325.8,0,0.0,1242.9,No,3.0,0.0,3.0,8.0,0.0,14.0,P4,P4 Low - Defer,"P4 Low - defer, no action",580.0,188964.0
+212,WM-0134,Juniper St,Ductile Iron,200,2002,24.0,325.8,0,0.0,1452.3,No,2.0,0.0,6.0,6.0,0.0,14.0,P4,P4 Low - Defer,"P4 Low - defer, no action",690.0,224802.0
+213,WM-0165,2nd Ave,Ductile Iron,150,2008,18.0,319.0,0,0.0,1046.3,No,0.0,0.0,6.0,8.0,0.0,14.0,P4,P4 Low - Defer,"P4 Low - defer, no action",580.0,185020.0
+214,WM-0175,3rd Ave,PVC,250,1992,34.0,319.0,0,0.0,735.9,No,7.0,0.0,3.0,4.0,0.0,14.0,P4,P4 Low - Defer,"P4 Low - defer, no action",800.0,255200.0
+215,WM-0029,Birch St,Ductile Iron,150,2012,14.0,317.0,0,0.0,1055.6,No,0.0,0.0,6.0,8.0,0.0,14.0,P4,P4 Low - Defer,"P4 Low - defer, no action",580.0,183860.0
+216,WM-0273,14th Ave,PVC,150,2000,26.0,304.5,0,0.0,1465.6,No,3.0,0.0,3.0,8.0,0.0,14.0,P4,P4 Low - Defer,"P4 Low - defer, no action",580.0,176610.0
+217,WM-0156,1st Ave,Ductile Iron,150,2012,14.0,293.3,0,0.0,1488.2,No,0.0,0.0,6.0,8.0,0.0,14.0,P4,P4 Low - Defer,"P4 Low - defer, no action",580.0,170114.0
+218,WM-0139,Laurel St,PVC,150,2000,26.0,291.4,0,0.0,1000.5,No,3.0,0.0,3.0,8.0,0.0,14.0,P4,P4 Low - Defer,"P4 Low - defer, no action",580.0,169012.0
+219,WM-0244,11st Ave,PVC,200,1996,30.0,282.0,0,0.0,608.1,No,5.0,0.0,3.0,6.0,0.0,14.0,P4,P4 Low - Defer,"P4 Low - defer, no action",690.0,194580.0
+220,WM-0264,13rd Ave,Ductile Iron,200,2002,24.0,282.0,0,0.0,1047.3,No,2.0,0.0,6.0,6.0,0.0,14.0,P4,P4 Low - Defer,"P4 Low - defer, no action",690.0,194580.0
+221,WM-0276,14th Ave,PVC,150,2000,26.0,273.8,0,0.0,891.6,No,3.0,0.0,3.0,8.0,0.0,14.0,P4,P4 Low - Defer,"P4 Low - defer, no action",580.0,158804.0
+222,WM-0117,Aspen St,PVC,200,1997,29.0,355.3,0,0.0,774.6,No,4.5,0.0,3.0,6.0,0.0,13.5,P4,P4 Low - Defer,"P4 Low - defer, no action",690.0,245157.0
+223,WM-0145,Laurel St,PVC,150,2001,25.0,355.3,0,0.0,1229.3,No,2.5,0.0,3.0,8.0,0.0,13.5,P4,P4 Low - Defer,"P4 Low - defer, no action",580.0,206074.0
+224,WM-0123,Juniper St,PVC,150,2001,25.0,343.5,0,0.0,1092.5,No,2.5,0.0,3.0,8.0,0.0,13.5,P4,P4 Low - Defer,"P4 Low - defer, no action",580.0,199230.0
+225,WM-0199,6th Ave,HDPE,200,1995,31.0,304.5,0,0.0,844.6,No,5.5,0.0,2.0,6.0,0.0,13.5,P4,P4 Low - Defer,"P4 Low - defer, no action",690.0,210105.0
+226,WM-0233,10th Ave,Ductile Iron,300,1997,29.0,304.5,0,0.0,857.7,No,4.5,0.0,6.0,3.0,0.0,13.5,P4,P4 Low - Defer,"P4 Low - defer, no action",910.0,277095.0
+227,WM-0223,8th Ave,Ductile Iron,450,1993,33.0,299.7,0,0.0,450.3,No,6.5,0.0,6.0,1.0,0.0,13.5,P4,P4 Low - Defer,"P4 Low - defer, no action",1240.0,371628.0
+228,WM-0166,2nd Ave,PVC,150,2001,25.0,293.3,0,0.0,1197.0,No,2.5,0.0,3.0,8.0,0.0,13.5,P4,P4 Low - Defer,"P4 Low - defer, no action",580.0,170114.0
+229,WM-0154,1st Ave,PVC,150,2001,25.0,280.9,0,0.0,1217.8,No,2.5,0.0,3.0,8.0,0.0,13.5,P4,P4 Low - Defer,"P4 Low - defer, no action",580.0,162922.0
+230,WM-0068,Oak St,Ductile Iron,600,1992,34.0,345.4,0,0.0,363.0,No,7.0,0.0,6.0,0.0,0.0,13.0,P4,P4 Low - Defer,"P4 Low - defer, no action",1570.0,542278.0
+231,WM-0071,Pine St,PVC,100,2007,19.0,317.0,0,0.0,915.5,No,0.0,0.0,3.0,10.0,0.0,13.0,P4,P4 Low - Defer,"P4 Low - defer, no action",470.0,148990.0
+232,WM-0159,2nd Ave,PVC,150,2002,24.0,304.5,0,0.0,1240.9,No,2.0,0.0,3.0,8.0,0.0,13.0,P4,P4 Low - Defer,"P4 Low - defer, no action",580.0,176610.0
+233,WM-0217,8th Ave,Ductile Iron,450,1994,32.0,304.5,0,0.0,765.1,No,6.0,0.0,6.0,1.0,0.0,13.0,P4,P4 Low - Defer,"P4 Low - defer, no action",1240.0,377580.0
+234,WM-0158,1st Ave,HDPE,100,2004,22.0,290.7,0,0.0,1786.2,No,1.0,0.0,2.0,10.0,0.0,13.0,P4,P4 Low - Defer,"P4 Low - defer, no action",470.0,136629.0
+235,WM-0274,14th Ave,PVC,100,2011,15.0,282.0,0,0.0,1242.9,No,0.0,0.0,3.0,10.0,0.0,13.0,P4,P4 Low - Defer,"P4 Low - defer, no action",470.0,132540.0
+236,WM-0109,Aspen St,PVC,150,2003,23.0,368.9,0,0.0,1081.8,No,1.5,0.0,3.0,8.0,0.0,12.5,P4,P4 Low - Defer,"P4 Low - defer, no action",580.0,213962.0
+237,WM-0025,Alder St,PVC,200,1999,27.0,355.3,0,0.0,877.5,No,3.5,0.0,3.0,6.0,0.0,12.5,P4,P4 Low - Defer,"P4 Low - defer, no action",690.0,245157.0
+238,WM-0069,Oak St,Ductile Iron,600,1993,33.0,341.7,0,0.0,589.2,No,6.5,0.0,6.0,0.0,0.0,12.5,P4,P4 Low - Defer,"P4 Low - defer, no action",1570.0,536469.0
+239,WM-0107,Spruce St,PVC,150,2003,23.0,325.8,0,0.0,1021.9,No,1.5,0.0,3.0,8.0,0.0,12.5,P4,P4 Low - Defer,"P4 Low - defer, no action",580.0,188964.0
+240,WM-0135,Laurel St,Ductile Iron,250,2001,25.0,317.0,0,0.0,1773.1,No,2.5,0.0,6.0,4.0,0.0,12.5,P4,P4 Low - Defer,"P4 Low - defer, no action",800.0,253600.0
+241,WM-0261,12nd Ave,Ductile Iron,250,2001,25.0,299.7,0,0.0,852.1,No,2.5,0.0,6.0,4.0,0.0,12.5,P4,P4 Low - Defer,"P4 Low - defer, no action",800.0,239760.0
+242,WM-0280,14th Ave,PVC,150,2003,23.0,293.3,0,0.0,1021.9,No,1.5,0.0,3.0,8.0,0.0,12.5,P4,P4 Low - Defer,"P4 Low - defer, no action",580.0,170114.0
+243,WM-0272,13rd Ave,PVC,150,2003,23.0,290.7,0,0.0,1282.5,No,1.5,0.0,3.0,8.0,0.0,12.5,P4,P4 Low - Defer,"P4 Low - defer, no action",580.0,168606.0
+244,WM-0026,Alder St,Ductile Iron,200,2007,19.0,345.4,0,0.0,1024.5,No,0.0,0.0,6.0,6.0,0.0,12.0,P4,P4 Low - Defer,"P4 Low - defer, no action",690.0,238326.0
+245,WM-0119,Aspen St,HDPE,100,2011,15.0,341.7,0,0.0,1017.4,No,0.0,0.0,2.0,10.0,0.0,12.0,P4,P4 Low - Defer,"P4 Low - defer, no action",470.0,160599.0
+246,WM-0142,Laurel St,PVC,300,1994,32.0,339.8,0,0.0,960.0,No,6.0,0.0,3.0,3.0,0.0,12.0,P4,P4 Low - Defer,"P4 Low - defer, no action",910.0,309218.0
+247,WM-0070,Oak St,Ductile Iron,600,1994,32.0,325.8,0,0.0,891.6,No,6.0,0.0,6.0,0.0,0.0,12.0,P4,P4 Low - Defer,"P4 Low - defer, no action",1570.0,511506.0
+248,WM-0219,8th Ave,Ductile Iron,450,1996,30.0,319.5,0,0.0,293.9,No,5.0,0.0,6.0,1.0,0.0,12.0,P4,P4 Low - Defer,"P4 Low - defer, no action",1240.0,396180.0
+249,WM-0275,14th Ave,PVC,200,2000,26.0,319.5,0,0.0,1026.4,No,3.0,0.0,3.0,6.0,0.0,12.0,P4,P4 Low - Defer,"P4 Low - defer, no action",690.0,220455.0
+250,WM-0271,13rd Ave,PVC,150,2004,22.0,299.7,0,0.0,1017.4,No,1.0,0.0,3.0,8.0,0.0,12.0,P4,P4 Low - Defer,"P4 Low - defer, no action",580.0,173826.0
+251,WM-0290,15th Ave,PVC,150,2004,22.0,293.3,0,0.0,1299.5,No,1.0,0.0,3.0,8.0,0.0,12.0,P4,P4 Low - Defer,"P4 Low - defer, no action",580.0,170114.0
+252,WM-0224,8th Ave,Ductile Iron,450,1996,30.0,290.7,0,0.0,717.0,No,5.0,0.0,6.0,1.0,0.0,12.0,P4,P4 Low - Defer,"P4 Low - defer, no action",1240.0,360468.0
+253,WM-0218,8th Ave,Ductile Iron,450,1996,30.0,282.0,0,0.0,511.2,No,5.0,0.0,6.0,1.0,0.0,12.0,P4,P4 Low - Defer,"P4 Low - defer, no action",1240.0,349680.0
+254,WM-0164,2nd Ave,PVC,200,2000,26.0,280.9,0,0.0,915.5,No,3.0,0.0,3.0,6.0,0.0,12.0,P4,P4 Low - Defer,"P4 Low - defer, no action",690.0,193821.0
+255,WM-0058,Oak St,Ductile Iron,600,1995,31.0,368.9,0,0.0,490.5,No,5.5,0.0,6.0,0.0,0.0,11.5,P4,P4 Low - Defer,"P4 Low - defer, no action",1570.0,579173.0
+256,WM-0279,14th Ave,PVC,200,2001,25.0,319.0,0,0.0,873.1,No,2.5,0.0,3.0,6.0,0.0,11.5,P4,P4 Low - Defer,"P4 Low - defer, no action",690.0,220110.0
+257,WM-0157,1st Ave,PVC,150,2005,21.0,299.7,0,0.0,1615.4,No,0.5,0.0,3.0,8.0,0.0,11.5,P4,P4 Low - Defer,"P4 Low - defer, no action",580.0,173826.0
+258,WM-0178,3rd Ave,Ductile Iron,250,2003,23.0,290.7,0,0.0,1323.4,No,1.5,0.0,6.0,4.0,0.0,11.5,P4,P4 Low - Defer,"P4 Low - defer, no action",800.0,232560.0
+259,WM-0012,Cedar St,PVC,150,2006,20.0,345.4,0,0.0,1288.5,No,0.0,0.0,3.0,8.0,0.0,11.0,P4,P4 Low - Defer,"P4 Low - defer, no action",580.0,200332.0
+260,WM-0013,Cedar St,PVC,150,2012,14.0,341.7,0,0.0,1474.5,No,0.0,0.0,3.0,8.0,0.0,11.0,P4,P4 Low - Defer,"P4 Low - defer, no action",580.0,198186.0
+261,WM-0041,Birch St,PVC,150,2008,18.0,341.7,0,0.0,1047.3,No,0.0,0.0,3.0,8.0,0.0,11.0,P4,P4 Low - Defer,"P4 Low - defer, no action",580.0,198186.0
+262,WM-0287,15th Ave,PVC,150,2006,20.0,336.7,0,0.0,1152.0,No,0.0,0.0,3.0,8.0,0.0,11.0,P4,P4 Low - Defer,"P4 Low - defer, no action",580.0,195286.0
+263,WM-0028,Alder St,PVC,150,2009,17.0,325.8,0,0.0,1465.6,No,0.0,0.0,3.0,8.0,0.0,11.0,P4,P4 Low - Defer,"P4 Low - defer, no action",580.0,188964.0
+264,WM-0120,Aspen St,PVC,150,2009,17.0,325.8,0,0.0,1217.8,No,0.0,0.0,3.0,8.0,0.0,11.0,P4,P4 Low - Defer,"P4 Low - defer, no action",580.0,188964.0
+265,WM-0161,2nd Ave,PVC,150,2009,17.0,319.5,0,0.0,908.0,No,0.0,0.0,3.0,8.0,0.0,11.0,P4,P4 Low - Defer,"P4 Low - defer, no action",580.0,185310.0
+266,WM-0265,13rd Ave,PVC,150,2006,20.0,319.5,0,0.0,778.3,No,0.0,0.0,3.0,8.0,0.0,11.0,P4,P4 Low - Defer,"P4 Low - defer, no action",580.0,185310.0
+267,WM-0155,1st Ave,PVC,150,2012,14.0,319.0,0,0.0,1319.0,No,0.0,0.0,3.0,8.0,0.0,11.0,P4,P4 Low - Defer,"P4 Low - defer, no action",580.0,185020.0
+268,WM-0289,15th Ave,PVC,150,2012,14.0,319.0,0,0.0,1186.1,No,0.0,0.0,3.0,8.0,0.0,11.0,P4,P4 Low - Defer,"P4 Low - defer, no action",580.0,185020.0
+269,WM-0015,Alder St,PVC,150,2011,15.0,317.0,0,0.0,1240.9,No,0.0,0.0,3.0,8.0,0.0,11.0,P4,P4 Low - Defer,"P4 Low - defer, no action",580.0,183860.0
+270,WM-0149,1st Ave,PVC,150,2006,20.0,304.5,0,0.0,1478.1,No,0.0,0.0,3.0,8.0,0.0,11.0,P4,P4 Low - Defer,"P4 Low - defer, no action",580.0,176610.0
+271,WM-0281,14th Ave,PVC,150,2012,14.0,299.7,0,0.0,1217.8,No,0.0,0.0,3.0,8.0,0.0,11.0,P4,P4 Low - Defer,"P4 Low - defer, no action",580.0,173826.0
+272,WM-0291,15th Ave,PVC,150,2008,18.0,299.7,0,0.0,1458.6,No,0.0,0.0,3.0,8.0,0.0,11.0,P4,P4 Low - Defer,"P4 Low - defer, no action",580.0,173826.0
+273,WM-0282,14th Ave,PVC,150,2008,18.0,290.7,0,0.0,1452.3,No,0.0,0.0,3.0,8.0,0.0,11.0,P4,P4 Low - Defer,"P4 Low - defer, no action",580.0,168606.0
+274,WM-0150,1st Ave,PVC,150,2009,17.0,282.0,0,0.0,1326.4,No,0.0,0.0,3.0,8.0,0.0,11.0,P4,P4 Low - Defer,"P4 Low - defer, no action",580.0,163560.0
+275,WM-0278,14th Ave,PVC,150,2008,18.0,280.9,0,0.0,826.2,No,0.0,0.0,3.0,8.0,0.0,11.0,P4,P4 Low - Defer,"P4 Low - defer, no action",580.0,162922.0
+276,WM-0288,15th Ave,PVC,200,2002,24.0,280.9,0,0.0,1152.0,No,2.0,0.0,3.0,6.0,0.0,11.0,P4,P4 Low - Defer,"P4 Low - defer, no action",690.0,193821.0
+277,WM-0017,Alder St,PVC,300,1997,29.0,343.5,0,0.0,907.4,No,4.5,0.0,3.0,3.0,0.0,10.5,P4,P4 Low - Defer,"P4 Low - defer, no action",910.0,312585.0
+278,WM-0151,1st Ave,Ductile Iron,300,2003,23.0,319.5,0,0.0,1212.2,No,1.5,0.0,6.0,3.0,0.0,10.5,P4,P4 Low - Defer,"P4 Low - defer, no action",910.0,290745.0
+279,WM-0002,Cedar St,HDPE,150,2010,16.0,368.9,0,0.0,1296.2,No,0.0,0.0,2.0,8.0,0.0,10.0,P4,P4 Low - Defer,"P4 Low - defer, no action",580.0,213962.0
+280,WM-0270,13rd Ave,HDPE,250,1998,28.0,293.3,0,0.0,772.3,No,4.0,0.0,2.0,4.0,0.0,10.0,P4,P4 Low - Defer,"P4 Low - defer, no action",800.0,234640.0
+281,WM-0168,2nd Ave,Ductile Iron,250,2006,20.0,290.7,0,0.0,1552.0,No,0.0,0.0,6.0,4.0,0.0,10.0,P4,P4 Low - Defer,"P4 Low - defer, no action",800.0,232560.0
+282,WM-0030,Birch St,HDPE,200,2003,23.0,368.9,0,0.0,785.2,No,1.5,0.0,2.0,6.0,0.0,9.5,P4,P4 Low - Defer,"P4 Low - defer, no action",690.0,254541.0
+283,WM-0162,2nd Ave,Ductile Iron,300,2005,21.0,273.8,0,0.0,859.3,No,0.5,0.0,6.0,3.0,0.0,9.5,P4,P4 Low - Defer,"P4 Low - defer, no action",910.0,249158.0
+284,WM-0136,Laurel St,PVC,200,2008,18.0,368.9,0,0.0,1539.1,No,0.0,0.0,3.0,6.0,0.0,9.0,P4,P4 Low - Defer,"P4 Low - defer, no action",690.0,254541.0
+285,WM-0133,Juniper St,PVC,250,2002,24.0,341.7,0,0.0,1282.5,No,2.0,0.0,3.0,4.0,0.0,9.0,P4,P4 Low - Defer,"P4 Low - defer, no action",800.0,273360.0
+286,WM-0153,1st Ave,PVC,200,2010,16.0,336.7,0,0.0,1176.0,No,0.0,0.0,3.0,6.0,0.0,9.0,P4,P4 Low - Defer,"P4 Low - defer, no action",690.0,232323.0
+287,WM-0084,Pine St,PVC,200,2007,19.0,325.8,0,0.0,826.2,No,0.0,0.0,3.0,6.0,0.0,9.0,P4,P4 Low - Defer,"P4 Low - defer, no action",690.0,224802.0
+288,WM-0283,15th Ave,HDPE,250,2001,25.0,304.5,0,0.0,1671.1,No,2.5,0.0,2.0,4.0,0.0,8.5,P4,P4 Low - Defer,"P4 Low - defer, no action",800.0,243600.0
+289,WM-0096,Willow St,PVC,250,2004,22.0,325.8,0,0.0,873.1,No,1.0,0.0,3.0,4.0,0.0,8.0,P4,P4 Low - Defer,"P4 Low - defer, no action",800.0,260640.0
+290,WM-0001,Cedar St,PVC,300,2002,24.0,317.0,0,0.0,1475.8,No,2.0,0.0,3.0,3.0,0.0,8.0,P4,P4 Low - Defer,"P4 Low - defer, no action",910.0,288470.0
+291,WM-0085,Willow St,PVC,250,2009,17.0,317.0,0,0.0,1046.3,No,0.0,0.0,3.0,4.0,0.0,7.0,P4,P4 Low - Defer,"P4 Low - defer, no action",800.0,253600.0
+292,WM-0277,14th Ave,PVC,300,2006,20.0,336.7,0,0.0,826.2,No,0.0,0.0,3.0,3.0,0.0,6.0,P4,P4 Low - Defer,"P4 Low - defer, no action",910.0,306397.0

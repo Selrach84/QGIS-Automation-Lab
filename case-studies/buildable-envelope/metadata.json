@@ -1,0 +1,33 @@
+{
+  "slug": "buildable-envelope",
+  "title": "Automated Buildable Envelope & Lot-Yield Feasibility in QGIS 4 \u2014 48 Lots Assessed in Seconds",
+  "description": "Buildable Envelope & Lot-Yield Feasibility \u2014 built with QGIS 4.4.0, qgis-pp-cli and PyQGIS. Per-district setback insets (negative buffer), clipped to zoning districts, with floodplain and easement overlays removed, then coverage vs the zoning maximum and a feasibility tier per lot.\n\nKPIs (real computed results):\n- 48 subdivision lots assessed across 5 zoning districts: 10 full yield, 17 partial, 18 constrained, 3 with no envelope\n- 8.38 ha total lot area -> 3.04 ha buildable envelope (36.3% avg buildable)\n- 2.76 ha compliant lot yield = 72.1% of zoning capacity; overlays removed 0.5 ha of inset area\n- Total runtime: 19.78 sec (17.76 sec qgis-pp-cli pipeline + 2.02 sec PyQGIS render)\n\nDeliverables: buildable-envelope_report.pdf (A4 landscape layout with title block, legend, scale bar, north arrow, KPI table), before_raw_parcels.png / after_buildable_map.png (1920x1080), buildable_envelope_ranked.csv, parcels_buildable_envelope.gpkg, buildable_envelope.qgs, metrics.json, cli_run_log.json.\n\nFREE SAMPLE RUN: send a sample parcel file and get your first buildable-envelope map + CSV feasibility report.\n\nCopy & paste this local file URI to view the complete walkthrough:\nfile:///Users/charlesdenzelsegovia/projects/qgis-automation-lab/index.html\n\n#QGIS #PyQGIS #UrbanPlanning #GISAutomation #Zoning #Feasibility",
+  "tags": [
+    "QGIS",
+    "PyQGIS",
+    "buildable envelope",
+    "lot yield",
+    "zoning setbacks",
+    "site coverage",
+    "GIS automation",
+    "qgis-pp-cli"
+  ],
+  "thumbnail": "/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/buildable-envelope/buildable-envelope_thumbnail.png",
+  "video": "/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/buildable-envelope/buildable-envelope_demo.mp4",
+  "duration_sec": 54.72,
+  "runtime_sec": 19.78,
+  "kpis": {
+    "parcels_assessed": 48,
+    "full_yield_parcels": 10,
+    "partial_parcels": 17,
+    "constrained_parcels": 18,
+    "no_envelope_parcels": 3,
+    "total_lot_area_ha": 8.38,
+    "buildable_envelope_ha": 3.04,
+    "compliant_lot_yield_ha": 2.76,
+    "yield_pct_of_zoning_capacity": 72.1,
+    "avg_buildable_pct": 36.3,
+    "overlay_removed_ha": 0.5,
+    "total_runtime_sec": 19.78
+  }
+}

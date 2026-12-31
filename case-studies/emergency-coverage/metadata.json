@@ -1,0 +1,36 @@
+{
+  "slug": "emergency-coverage",
+  "title": "Emergency Response Coverage Gap Analysis in QGIS 4 \u2014 2/4/6-Minute Service Rings",
+  "description": "Emergency Response Coverage Gap Analysis \u2014 built with QGIS 4.4.0, qgis-pp-cli and PyQGIS. 2/4/6-minute service rings (300/600/900 m) buffered from 3 Fire & EMS stations, unioned, clipped and dissolved across a synthetic district of 332 parcels; every parcel tiered by ring, gaps ranked by households.\n\nKPIs (real computed results):\n- 332 parcels / 4,141 households analysed against 3 stations; 167 parcels (2,099 households, 50.7%) fall beyond the 6-minute coverage ring\n- Tier split: 23 parcels in 2-min ring, 64 in 4-min, 78 in 6-min, 167 in GAP; 49.3% of households within 6 minutes\n- 6-min coverage footprint 5.56 km2 of 11.2 km2 district (49.6%); GAP area 444.8 ha\n- 139 parcels outside a 150 m hydrant service zone\n- Total runtime: 81.62 sec (58.69 sec qgis-pp-cli pipeline + 22.93 sec PyQGIS tiering/render)\n\nDeliverables: emergency-coverage_report.pdf (A4 landscape layout with title block, legend, scale bar, north arrow, KPI table, priority gap parcels), before_raw_inputs.png / after_coverage_map.png (1920x1080 maps), coverage_gap_ranked.csv, parcels_coverage.gpkg, emergency_coverage.qgs, metrics.json, cli_run_log.json.\n\nFREE SAMPLE RUN: send a sample station/parcel file and get your first coverage map + ranked gap CSV report.\n\nCopy & paste this local file URI to view the complete walkthrough:\nfile:///Users/charlesdenzelsegovia/projects/qgis-automation-lab/index.html\n\n#QGIS #PyQGIS #GISautomation #EmergencyResponse #SpatialAnalysis #CoverageAnalysis",
+  "tags": [
+    "QGIS",
+    "PyQGIS",
+    "emergency response",
+    "coverage analysis",
+    "service area",
+    "GIS automation",
+    "GeoPackage",
+    "qgis-pp-cli",
+    "spatial analysis"
+  ],
+  "thumbnail": "/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/emergency-coverage/emergency-coverage_thumbnail.png",
+  "video": "/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/emergency-coverage/emergency-coverage_demo.mp4",
+  "duration_sec": 52.42,
+  "runtime_sec": 81.62,
+  "kpis": {
+    "parcels_analysed": 332,
+    "total_households": 4141,
+    "stations": 3,
+    "parcels_2min": 23,
+    "parcels_4min": 64,
+    "parcels_6min": 78,
+    "parcels_gap": 167,
+    "households_gap": 2099,
+    "pct_households_within_6min": 49.3,
+    "pct_households_gap": 50.7,
+    "coverage_footprint_sqkm": 5.56,
+    "gap_area_ha": 444.8,
+    "parcels_without_hydrant_150m": 139,
+    "total_runtime_sec": 81.62
+  }
+}

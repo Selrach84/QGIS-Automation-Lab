@@ -1,0 +1,77 @@
+{
+  "qgis_version": "4.4.0-Auckland",
+  "study_area": "Riverton District (EPSG:3857, 4.0 km x 2.8 km, 11.2 km2)",
+  "study_area_sqkm": 11.2,
+  "total_parcels": 332,
+  "total_households": 4141,
+  "stations_count": 3,
+  "hydrants_count": 60,
+  "response_ring_meters": {
+    "2-min": 300,
+    "4-min": 600,
+    "6-min": 900
+  },
+  "parcels_2min": 23,
+  "parcels_4min": 64,
+  "parcels_6min": 78,
+  "parcels_gap": 167,
+  "households_2min": 274,
+  "households_4min": 818,
+  "households_6min": 950,
+  "households_gap": 2099,
+  "gap_area_ha": 444.8,
+  "pct_households_within_6min": 49.3,
+  "pct_households_gap": 50.7,
+  "parcels_without_hydrant_150m": 139,
+  "coverage_footprint_sqkm": 5.56,
+  "coverage_pct_of_district": 49.6,
+  "ring_area_clipped_sqkm": {
+    "area_300m_sqkm": 0.85,
+    "area_600m_sqkm": 2.96,
+    "area_900m_sqkm": 5.56
+  },
+  "priority_gap_parcels": [
+    {
+      "parcel_id": "P-0041",
+      "households": 24,
+      "nearest_station": "FS-01",
+      "dist_to_station_m": 978.1
+    },
+    {
+      "parcel_id": "P-0292",
+      "households": 24,
+      "nearest_station": "FS-02",
+      "dist_to_station_m": 1011.0
+    },
+    {
+      "parcel_id": "P-0013",
+      "households": 24,
+      "nearest_station": "FS-01",
+      "dist_to_station_m": 1020.7
+    },
+    {
+      "parcel_id": "P-0271",
+      "households": 24,
+      "nearest_station": "FS-02",
+      "dist_to_station_m": 1029.5
+    },
+    {
+      "parcel_id": "P-0027",
+      "households": 24,
+      "nearest_station": "FS-01",
+      "dist_to_station_m": 1088.8
+    }
+  ],
+  "pyqgis_render_sec": 22.93,
+  "outputs": {
+    "csv": "/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/emergency-coverage/after/coverage_gap_ranked.csv",
+    "gpkg": "/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/emergency-coverage/after/parcels_coverage.gpkg",
+    "qgs": "/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/emergency-coverage/after/emergency_coverage.qgs",
+    "pdf": "/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/emergency-coverage/after/emergency-coverage_report.pdf",
+    "before_png": "/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/emergency-coverage/after/before_raw_inputs.png",
+    "after_png": "/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/emergency-coverage/after/after_coverage_map.png",
+    "after_raw_png": "/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/emergency-coverage/after/after_coverage_map_raw.png"
+  },
+  "total_pipeline_sec": 58.69,
+  "total_runtime_sec": 81.62
+}

@@ -1,0 +1,7 @@
+rank,cluster_id,tier,parcel_count,owner_count,area_ha,combined_value_usd,value_per_ha_usd,est_lot_yield,dist_road_m,compactness,score,parcels,owners
+1,ASM-01,A,2,2,20.06,1117000,55683,223,0.0,0.662,95.8,P-0032;P-0046,Priya Lindqvist;Rowan Gallagher
+2,ASM-02,A,4,3,33.39,497000,14885,372,0.0,0.785,92.6,P-0109;P-0110;P-0123;P-0124,Elena Lindqvist;Joanna Calloway;Lorraine Kowalski
+3,ASM-03,A,2,2,17.57,893000,50825,195,185.5,0.705,89.2,P-0068;P-0069,Curtis Vasquez;Grant Ainsworth
+4,ASM-04,A,4,4,29.25,494000,16889,325,0.0,0.499,84.5,P-0099;P-0100;P-0101;P-0113,Joanna Fontaine;Marisol Delacroix;Priya Nakamura;Tobias Ainsworth
+5,ASM-05,B,8,7,70.29,1075000,15294,783,0.0,0.485,71.9,P-0093;P-0104;P-0105;P-0106;P-0107;P-0119;P-0120;P-0121,Beatrice Calloway;Desmond Ainsworth;Dolores Kowalski;Grant Fairbanks;Lorraine Kowalski;Marcus Broussard;Opal Castellano
+6,ASM-06,B,11,9,87.46,2689000,30745,974,0.0,0.31,67.9,P-0031;P-0045;P-0059;P-0060;P-0061;P-0071;P-0072;P-0073;P-0074;P-0075;P-0086,Faye Thibodeaux;Harlan Broussard;Hector Okafor;Opal Nakamura;Owen Fairbanks;Owen Hargrove;Priya Lindqvist;Priya Nakamura;Rowan Gallagher

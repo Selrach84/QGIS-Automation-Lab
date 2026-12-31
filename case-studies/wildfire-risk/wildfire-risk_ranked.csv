@@ -1,0 +1,65 @@
+rank,parcel_id,sector,owner,zoning,raw_area_ha,mean_slope_deg,pct_steep_gt20,pct_high_fuel,pct_ember_zone,dist_hydrant_m,dist_road_m,structures,structures_value_usd,risk_score,risk_tier,treatment_action
+1,CR-051,S7-C,Pine Hollow Trust,Rural Residential,9.94,29.68,72.8,36.2,77.4,518.7,28.6,6,5741000,79.4,EXTREME,Immediate defensible-space treatment + shaded fuel break
+2,CR-039,S5-G,J. & P. Whitaker,Resource Land,9.08,15.79,34.6,85.3,100.0,231.0,162.6,1,513000,78.6,EXTREME,Immediate defensible-space treatment + shaded fuel break
+3,CR-047,S6-G,L. Fontaine,Rural Residential,9.36,15.62,27.7,31.8,80.0,46.6,0.0,5,4113000,75.9,EXTREME,Immediate defensible-space treatment + shaded fuel break
+4,CR-053,S7-E,N. Beaumont,Rural Residential,10.44,12.22,0.0,56.4,99.1,176.0,14.5,7,4352000,74.2,EXTREME,Immediate defensible-space treatment + shaded fuel break
+5,CR-059,S8-C,D. Estrada,Agricultural,8.83,25.58,59.6,57.1,93.7,718.3,337.9,1,1257000,71.1,EXTREME,Immediate defensible-space treatment + shaded fuel break
+6,CR-055,S7-G,J. Linden,Rural Residential,9.7,13.8,23.0,24.6,87.1,31.4,0.0,5,3724000,70.8,EXTREME,Immediate defensible-space treatment + shaded fuel break
+7,CR-056,S7-H,N. Beaumont,Agricultural,9.9,6.39,0.0,55.3,92.0,160.8,0.0,3,1526000,66.6,EXTREME,Immediate defensible-space treatment + shaded fuel break
+8,CR-040,S5-H,D. Estrada,Rural Residential,9.06,5.93,0.0,36.5,64.6,54.2,0.0,6,5097000,65.8,EXTREME,Immediate defensible-space treatment + shaded fuel break
+9,CR-054,S7-F,D. Estrada,Resource Land,8.69,13.62,9.3,100.0,100.0,287.8,201.0,1,1430000,64.6,EXTREME,Immediate defensible-space treatment + shaded fuel break
+10,CR-060,S8-D,J. & P. Whitaker,Resource Land,8.85,5.61,0.0,71.3,100.0,485.5,69.7,0,0,57.8,HIGH,Priority fuel-reduction crew + access/evacuation hardening
+11,CR-031,S4-G,J. Linden,Agricultural,9.84,19.17,51.4,0.1,29.1,56.3,27.6,2,2187000,56.4,HIGH,Priority fuel-reduction crew + access/evacuation hardening
+12,CR-036,S5-D,L. Fontaine,Rural Residential,9.37,21.51,47.7,0.0,0.0,206.7,0.0,6,5243000,53.7,HIGH,Priority fuel-reduction crew + access/evacuation hardening
+13,CR-046,S6-F,R. Calderon,Agricultural,9.14,16.41,12.1,6.7,53.1,0.0,0.0,2,1705000,52.6,HIGH,Priority fuel-reduction crew + access/evacuation hardening
+14,CR-044,S6-D,S. Okafor,Rural Residential,9.79,23.8,40.0,0.0,0.0,11.8,15.6,3,1975000,50.2,HIGH,Priority fuel-reduction crew + access/evacuation hardening
+15,CR-043,S6-C,M. & K. Ashby,Agricultural,8.97,19.12,39.6,0.3,20.4,238.0,0.0,1,2460000,50.0,HIGH,Priority fuel-reduction crew + access/evacuation hardening
+16,CR-064,S8-H,Cedar Ridge LLC,Resource Land,8.42,2.79,0.0,41.4,91.0,365.7,172.7,0,0,49.8,HIGH,Priority fuel-reduction crew + access/evacuation hardening
+17,CR-050,S7-B,A. Villanueva,Agricultural,9.18,4.47,0.0,48.7,75.3,555.6,351.3,1,1253000,49.3,HIGH,Priority fuel-reduction crew + access/evacuation hardening
+18,CR-061,S8-E,Canyon Creek Holdings,Resource Land,9.23,5.98,0.0,35.0,78.5,475.8,0.0,0,0,48.6,HIGH,Priority fuel-reduction crew + access/evacuation hardening
+19,CR-028,S4-D,Pine Hollow Trust,Rural Residential,9.77,20.83,49.2,0.0,0.0,184.1,0.0,3,2704000,48.3,HIGH,Priority fuel-reduction crew + access/evacuation hardening
+20,CR-042,S6-B,Ridgemont Land Co,Rural Residential,8.83,9.41,0.0,25.3,73.4,294.8,245.3,2,848000,46.5,HIGH,Priority fuel-reduction crew + access/evacuation hardening
+21,CR-011,S2-C,D. Estrada,Agricultural,8.89,19.36,43.5,0.0,0.0,48.5,0.0,1,1117000,46.3,HIGH,Priority fuel-reduction crew + access/evacuation hardening
+22,CR-023,S3-G,H. Bergstrom,Resource Land,8.93,16.06,42.6,0.0,0.0,18.0,24.4,1,406000,46.2,HIGH,Priority fuel-reduction crew + access/evacuation hardening
+23,CR-020,S3-D,Cedar Ridge LLC,Public / Open Space,9.24,19.33,44.0,0.0,0.0,0.0,0.0,0,0,45.0,HIGH,Priority fuel-reduction crew + access/evacuation hardening
+24,CR-052,S7-D,Sagebrush Properties,Rural Residential,9.19,14.77,8.7,0.2,22.1,159.5,43.1,5,4523000,42.7,MODERATE,Scheduled fuel reduction + hydrant review
+25,CR-003,S1-C,N. Beaumont,Resource Land,9.42,24.19,61.2,0.0,0.0,286.4,0.0,0,0,41.4,MODERATE,Scheduled fuel reduction + hydrant review
+26,CR-035,S5-C,R. Calderon,Rural Residential,9.08,10.27,13.6,0.0,0.0,0.0,0.0,5,3771000,41.2,MODERATE,Scheduled fuel reduction + hydrant review
+27,CR-033,S5-A,A. Villanueva,Rural Residential,9.17,22.58,78.9,0.0,0.0,329.7,331.2,3,540000,41.0,MODERATE,Scheduled fuel reduction + hydrant review
+28,CR-012,S2-D,Pine Hollow Trust,Agricultural,8.46,13.45,26.4,0.0,0.0,110.7,0.0,2,818000,40.6,MODERATE,Scheduled fuel reduction + hydrant review
+29,CR-063,S8-G,H. Bergstrom,Resource Land,9.46,12.67,23.5,1.2,32.9,321.9,257.6,0,0,38.8,MODERATE,Scheduled fuel reduction + hydrant review
+30,CR-010,S2-B,Pine Hollow Trust,Rural Residential,10.05,5.43,0.0,0.0,0.0,27.1,12.1,7,5811000,37.6,MODERATE,Scheduled fuel reduction + hydrant review
+31,CR-025,S4-A,H. Bergstrom,Rural Residential,9.86,9.5,0.0,0.0,0.0,19.5,19.3,7,3361000,37.6,MODERATE,Scheduled fuel reduction + hydrant review
+32,CR-017,S3-A,J. & P. Whitaker,Rural Residential,8.1,5.86,0.0,0.0,0.0,61.2,47.4,7,5397000,36.6,MODERATE,Scheduled fuel reduction + hydrant review
+33,CR-015,S2-G,N. Beaumont,Rural Residential,7.83,10.92,18.1,0.0,0.0,332.2,0.9,3,4411000,35.5,MODERATE,Scheduled fuel reduction + hydrant review
+34,CR-019,S3-C,M. Whitfield,Agricultural,8.97,10.63,16.7,0.0,0.0,26.2,0.0,1,1024000,34.9,MODERATE,Scheduled fuel reduction + hydrant review
+35,CR-018,S3-B,E. Sandoval,Rural Residential,8.66,3.56,0.0,0.0,0.0,159.6,7.7,6,3297000,34.1,MODERATE,Scheduled fuel reduction + hydrant review
+36,CR-048,S6-H,J. Linden,Public / Open Space,9.44,8.04,0.0,3.2,26.4,168.9,0.0,0,0,32.2,MODERATE,Scheduled fuel reduction + hydrant review
+37,CR-004,S1-D,E. Sandoval,Rural Residential,8.98,4.61,1.1,0.0,0.0,413.7,0.0,6,4872000,31.6,MODERATE,Scheduled fuel reduction + hydrant review
+38,CR-034,S5-B,M. Whitfield,Agricultural,9.86,15.5,17.6,0.0,0.0,143.3,152.6,1,940000,31.4,MODERATE,Scheduled fuel reduction + hydrant review
+39,CR-045,S6-E,G. Petrov,Rural Residential,9.39,16.33,0.0,0.0,7.4,66.7,45.7,3,3082000,31.3,MODERATE,Scheduled fuel reduction + hydrant review
+40,CR-027,S4-C,Cedar Ridge LLC,Agricultural,8.94,7.31,5.6,0.0,0.0,53.4,0.0,2,2140000,30.9,MODERATE,Scheduled fuel reduction + hydrant review
+41,CR-002,S1-B,Sagebrush Properties,Rural Residential,8.44,5.38,0.0,0.0,0.0,34.0,0.0,3,2266000,30.2,MODERATE,Scheduled fuel reduction + hydrant review
+42,CR-032,S4-H,Pine Hollow Trust,Resource Land,8.81,4.82,0.0,0.0,4.8,17.7,0.0,1,699000,28.1,MODERATE,Scheduled fuel reduction + hydrant review
+43,CR-062,S8-F,M. & K. Ashby,Resource Land,9.15,4.89,0.0,4.8,46.4,550.9,477.8,1,656000,28.0,MODERATE,Scheduled fuel reduction + hydrant review
+44,CR-001,S1-A,Sagebrush Properties,Agricultural,8.02,3.57,0.0,0.0,0.0,284.9,0.0,3,2325000,27.1,LOW,Routine inspection / monitor
+45,CR-029,S4-E,D. Estrada,Resource Land,10.15,5.09,0.0,0.0,0.0,0.0,0.0,1,100000,26.9,LOW,Routine inspection / monitor
+46,CR-021,S3-E,J. & P. Whitaker,Agricultural,9.94,3.56,0.0,0.0,0.0,92.0,52.8,2,1802000,26.7,LOW,Routine inspection / monitor
+47,CR-007,S1-G,G. Petrov,Rural Residential,9.54,3.66,0.0,0.0,0.0,626.7,0.0,5,3401000,26.5,LOW,Routine inspection / monitor
+48,CR-038,S5-F,N. Beaumont,Agricultural,9.28,7.6,0.0,0.0,0.0,71.7,0.0,1,961000,26.0,LOW,Routine inspection / monitor
+49,CR-009,S2-A,N. Beaumont,Rural Residential,9.37,4.45,0.0,0.0,0.0,294.1,75.8,3,2124000,25.7,LOW,Routine inspection / monitor
+50,CR-037,S5-E,L. Fontaine,Resource Land,9.37,8.74,0.0,0.0,0.0,197.4,0.0,1,76000,24.4,LOW,Routine inspection / monitor
+51,CR-016,S2-H,A. Villanueva,Rural Residential,7.96,6.94,1.1,0.0,0.0,530.7,53.1,3,2535000,23.7,LOW,Routine inspection / monitor
+52,CR-022,S3-F,H. Bergstrom,Public / Open Space,8.97,5.54,0.0,0.0,0.0,169.2,26.6,0,0,22.4,LOW,Routine inspection / monitor
+53,CR-030,S4-F,A. Villanueva,Resource Land,9.3,5.13,0.0,0.0,0.0,180.2,21.2,0,0,22.4,LOW,Routine inspection / monitor
+54,CR-026,S4-B,A. Villanueva,Resource Land,10.34,7.47,0.0,0.0,0.0,171.4,33.5,0,0,22.3,LOW,Routine inspection / monitor
+55,CR-024,S3-H,T. Marchetti,Public / Open Space,9.92,3.88,0.0,0.0,0.0,316.1,0.0,0,0,21.0,LOW,Routine inspection / monitor
+56,CR-013,S2-E,Canyon Creek Holdings,Resource Land,9.97,5.36,0.0,0.0,0.0,151.8,133.7,0,0,20.9,LOW,Routine inspection / monitor
+57,CR-005,S1-E,Canyon Creek Holdings,Agricultural,9.78,5.58,0.0,0.0,0.0,406.2,113.4,1,602000,19.9,LOW,Routine inspection / monitor
+58,CR-014,S2-F,D. Estrada,Rural Residential,9.04,3.86,0.0,0.0,0.0,354.5,314.6,1,603000,17.2,LOW,Routine inspection / monitor
+59,CR-008,S1-H,J. Linden,Resource Land,9.03,5.46,0.0,0.0,0.0,745.4,109.9,1,783000,15.7,LOW,Routine inspection / monitor
+60,CR-006,S1-F,Cedar Ridge LLC,Rural Residential,8.63,4.6,0.0,0.0,0.0,638.1,441.9,2,419000,13.4,LOW,Routine inspection / monitor
+61,CR-058,S8-B,M. Whitfield,Agricultural,9.11,6.64,8.5,0.0,5.0,861.3,506.4,1,658000,13.4,LOW,Routine inspection / monitor
+62,CR-041,S6-A,Canyon Creek Holdings,Public / Open Space,8.68,16.26,0.0,0.0,0.0,638.1,643.3,1,496000,8.9,LOW,Routine inspection / monitor
+63,CR-049,S7-A,H. Bergstrom,Agricultural,9.23,4.91,0.0,0.0,0.0,847.5,809.9,1,1173000,6.3,LOW,Routine inspection / monitor
+64,CR-057,S8-A,B. Nakamura,Rural Residential,9.3,4.42,0.0,0.0,0.0,1050.8,917.3,2,789000,5.6,LOW,Routine inspection / monitor

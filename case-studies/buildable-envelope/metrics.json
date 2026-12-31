@@ -1,0 +1,135 @@
+{
+  "qgis_version": "4.4.0-Auckland",
+  "study_area": "Cedar Fork Neighbourhood (EPSG:3857, 480 m x 360 m, 48 parcels, 5 zoning districts)",
+  "total_parcels": 48,
+  "parcels_full_yield": 10,
+  "parcels_partial": 17,
+  "parcels_constrained": 18,
+  "parcels_no_envelope": 3,
+  "total_lot_area_sqm": 83820.0,
+  "total_lot_area_ha": 8.38,
+  "total_buildable_area_sqm": 30446.2,
+  "total_buildable_area_ha": 3.04,
+  "total_allowed_footprint_sqm": 38258.8,
+  "total_allowed_footprint_ha": 3.83,
+  "total_lot_yield_sqm": 27588.0,
+  "total_lot_yield_ha": 2.76,
+  "yield_pct_of_zoning_capacity": 72.1,
+  "avg_buildable_pct": 36.3,
+  "inset_area_before_overlays_sqm": 35434.7,
+  "overlay_removed_sqm": 4988.5,
+  "overlay_removed_ha": 0.5,
+  "overlay_removed_pct": 14.1,
+  "setbacks": {
+    "R-1": {
+      "front_m": 8.0,
+      "side_m": 6.0,
+      "rear_m": 10.0,
+      "eff_setback_m": 7.5,
+      "max_cov_pct": 35.0
+    },
+    "R-2": {
+      "front_m": 6.0,
+      "side_m": 4.0,
+      "rear_m": 8.0,
+      "eff_setback_m": 5.5,
+      "max_cov_pct": 45.0
+    },
+    "MU": {
+      "front_m": 4.0,
+      "side_m": 2.0,
+      "rear_m": 5.0,
+      "eff_setback_m": 3.25,
+      "max_cov_pct": 60.0
+    },
+    "IND": {
+      "front_m": 10.0,
+      "side_m": 8.0,
+      "rear_m": 12.0,
+      "eff_setback_m": 9.5,
+      "max_cov_pct": 65.0
+    },
+    "C-1": {
+      "front_m": 5.0,
+      "side_m": 3.0,
+      "rear_m": 6.0,
+      "eff_setback_m": 4.25,
+      "max_cov_pct": 55.0
+    }
+  },
+  "by_zone": {
+    "R-1": {
+      "zone_name": "Low-Density Residential",
+      "eff_setback_m": 7.5,
+      "parcels": 31,
+      "lot_area_ha": 4.039,
+      "buildable_area_ha": 0.7,
+      "lot_yield_ha": 0.696,
+      "full_yield": 1,
+      "partial": 9,
+      "constrained": 18,
+      "no_envelope": 3
+    },
+    "R-2": {
+      "zone_name": "Medium-Density Residential",
+      "eff_setback_m": 5.5,
+      "parcels": 8,
+      "lot_area_ha": 1.346,
+      "buildable_area_ha": 0.579,
+      "lot_yield_ha": 0.56,
+      "full_yield": 3,
+      "partial": 5,
+      "constrained": 0,
+      "no_envelope": 0
+    },
+    "MU": {
+      "zone_name": "Mixed-Use Main Street",
+      "eff_setback_m": 3.25,
+      "parcels": 4,
+      "lot_area_ha": 1.558,
+      "buildable_area_ha": 1.074,
+      "lot_yield_ha": 0.881,
+      "full_yield": 3,
+      "partial": 1,
+      "constrained": 0,
+      "no_envelope": 0
+    },
+    "C-1": {
+      "zone_name": "Commercial",
+      "eff_setback_m": 4.25,
+      "parcels": 3,
+      "lot_area_ha": 0.637,
+      "buildable_area_ha": 0.421,
+      "lot_yield_ha": 0.35,
+      "full_yield": 3,
+      "partial": 0,
+      "constrained": 0,
+      "no_envelope": 0
+    },
+    "IND": {
+      "zone_name": "Light Industrial",
+      "eff_setback_m": 9.5,
+      "parcels": 2,
+      "lot_area_ha": 0.802,
+      "buildable_area_ha": 0.271,
+      "lot_yield_ha": 0.271,
+      "full_yield": 0,
+      "partial": 2,
+      "constrained": 0,
+      "no_envelope": 0
+    }
+  },
+  "total_pipeline_sec": 17.76,
+  "pyqgis_render_sec": 2.02,
+  "total_runtime_sec": 19.78,
+  "outputs": {
+    "csv": "/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/buildable-envelope/after/buildable_envelope_ranked.csv",
+    "gpkg": "/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/buildable-envelope/after/parcels_buildable_envelope.gpkg",
+    "qgs": "/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/buildable-envelope/after/buildable_envelope.qgs",
+    "pdf": "/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/buildable-envelope/after/buildable-envelope_report.pdf",
+    "before_png": "/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/buildable-envelope/after/before_raw_parcels.png",
+    "after_png": "/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/buildable-envelope/after/after_buildable_map.png",
+    "after_layout_png": "/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/buildable-envelope/after/after_buildable_layout.png",
+    "envelopes_gpkg": "/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/buildable-envelope/after/buildable_envelopes.gpkg"
+  }
+}

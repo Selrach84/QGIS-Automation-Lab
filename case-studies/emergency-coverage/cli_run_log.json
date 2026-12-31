@@ -1,0 +1,85 @@
+{
+  "input_parcels": 332,
+  "total_pipeline_sec": 58.69,
+  "pyqgis_render_sec": 22.93,
+  "total_runtime_sec": 81.62,
+  "qgis_cli": "/Users/charlesdenzelsegovia/.local/bin/qgis-pp-cli",
+  "env": {
+    "QGIS_CUSTOM_CONFIG_PATH": "/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/emergency-coverage/.qgis_profile",
+    "QT_QPA_PLATFORM": "offscreen"
+  },
+  "steps": [
+    {
+      "label": "Buffer Stations \u2014 2-Minute Response Ring (300 m)",
+      "cmd": "qgis-pp-cli run native:buffer INPUT=/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/emergency-coverage/data/fire_ems_stations.geojson DISTANCE=300 SEGMENTS=24 END_CAP_STYLE=0 JOIN_STYLE=0 DISSOLVE=true OUTPUT=/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/emergency-coverage/after/coverage_300m.gpkg",
+      "returncode": 0,
+      "elapsed_sec": 9.51,
+      "stdout": "OUTPUT               /Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/emergency-coverage/after/coverage_300m.gpkg",
+      "stderr": ""
+    },
+    {
+      "label": "Buffer Stations \u2014 4-Minute Response Ring (600 m)",
+      "cmd": "qgis-pp-cli run native:buffer INPUT=/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/emergency-coverage/data/fire_ems_stations.geojson DISTANCE=600 SEGMENTS=24 END_CAP_STYLE=0 JOIN_STYLE=0 DISSOLVE=true OUTPUT=/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/emergency-coverage/after/coverage_600m.gpkg",
+      "returncode": 0,
+      "elapsed_sec": 5.32,
+      "stdout": "OUTPUT               /Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/emergency-coverage/after/coverage_600m.gpkg",
+      "stderr": ""
+    },
+    {
+      "label": "Buffer Stations \u2014 6-Minute Response Ring (900 m)",
+      "cmd": "qgis-pp-cli run native:buffer INPUT=/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/emergency-coverage/data/fire_ems_stations.geojson DISTANCE=900 SEGMENTS=24 END_CAP_STYLE=0 JOIN_STYLE=0 DISSOLVE=true OUTPUT=/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/emergency-coverage/after/coverage_900m.gpkg",
+      "returncode": 0,
+      "elapsed_sec": 6.6,
+      "stdout": "OUTPUT               /Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/emergency-coverage/after/coverage_900m.gpkg",
+      "stderr": ""
+    },
+    {
+      "label": "Union Service Rings (300 m + 600 m)",
+      "cmd": "qgis-pp-cli run native:union INPUT=/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/emergency-coverage/after/coverage_300m.gpkg OVERLAY=/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/emergency-coverage/after/coverage_600m.gpkg OUTPUT=/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/emergency-coverage/after/coverage_union_300_600.gpkg",
+      "returncode": 0,
+      "elapsed_sec": 5.38,
+      "stdout": "OUTPUT               /Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/emergency-coverage/after/coverage_union_300_600.gpkg",
+      "stderr": ""
+    },
+    {
+      "label": "Union Service Rings (+ 900 m)",
+      "cmd": "qgis-pp-cli run native:union INPUT=/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/emergency-coverage/after/coverage_union_300_600.gpkg OVERLAY=/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/emergency-coverage/after/coverage_900m.gpkg OVERLAY_FIELDS_PREFIX=o900_ OUTPUT=/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/emergency-coverage/after/coverage_union.gpkg",
+      "returncode": 0,
+      "elapsed_sec": 4.99,
+      "stdout": "OUTPUT               /Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/emergency-coverage/after/coverage_union.gpkg",
+      "stderr": ""
+    },
+    {
+      "label": "Clip Coverage to District Boundary",
+      "cmd": "qgis-pp-cli run native:clip INPUT=/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/emergency-coverage/after/coverage_union.gpkg OVERLAY=/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/emergency-coverage/data/study_area.geojson OUTPUT=/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/emergency-coverage/after/coverage_clipped.gpkg",
+      "returncode": 0,
+      "elapsed_sec": 8.72,
+      "stdout": "OUTPUT               /Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/emergency-coverage/after/coverage_clipped.gpkg",
+      "stderr": ""
+    },
+    {
+      "label": "Dissolve Coverage Footprint (single multipart)",
+      "cmd": "qgis-pp-cli run native:dissolve INPUT=/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/emergency-coverage/after/coverage_clipped.gpkg SEPARATE_DISJOINT=false OUTPUT=/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/emergency-coverage/after/coverage_footprint_dissolved.gpkg",
+      "returncode": 0,
+      "elapsed_sec": 6.16,
+      "stdout": "OUTPUT               /Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/emergency-coverage/after/coverage_footprint_dissolved.gpkg",
+      "stderr": ""
+    },
+    {
+      "label": "Buffer Hydrants \u2014 150 m Hydrant Service Zone",
+      "cmd": "qgis-pp-cli run native:buffer INPUT=/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/emergency-coverage/data/hydrants.geojson DISTANCE=150 SEGMENTS=12 END_CAP_STYLE=0 JOIN_STYLE=0 DISSOLVE=true OUTPUT=/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/emergency-coverage/after/hydrant_zones_150m.gpkg",
+      "returncode": 0,
+      "elapsed_sec": 12.02,
+      "stdout": "OUTPUT               /Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/emergency-coverage/after/hydrant_zones_150m.gpkg",
+      "stderr": ""
+    },
+    {
+      "label": "PyQGIS Coverage Tiering + Before/After Maps + A4 PDF Layout",
+      "cmd": "qgis-pp-cli py script /Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/emergency-coverage/render_qgis_report.py",
+      "returncode": 0,
+      "elapsed_sec": 22.93,
+      "stdout": "PYQGIS_DONE {\"total_parcels\": 332, \"total_households\": 4141, \"parcels_gap\": 167, \"households_gap\": 2099, \"pct_households_within_6min\": 49.3}",
+      "stderr": "/Applications/QGIS-final-4_4_0.app/Contents/Frameworks/lib/python3.12/site-packages/pyproj/__init__.py:96: UserWarning: Valid PROJ data directory not found. Either set the path using the environmental variable PROJ_DATA (PROJ 9.1+) | PROJ_LIB (PROJ<9.1) or with `pyproj.datadir.set_data_dir`.\n  warnings.warn(str(err))\nqt.qpa.fonts: Populating font family aliases took 236 ms. Replace uses of missing font family \"Open Sans\" with one that exists to avoid this cost. \nWarning 3: Cannot find tms_NZTM2000.json (GDAL_DATA is not defined)\n/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/emergency-coverage/render_qgis_report.py:508: DeprecationWarning: QgsLayoutItemLegend.setAutoUpdateModel() is deprecated: Since 4.0. Use setSyncMode() instead.\n  legend.setAutoUpdateModel(False)\n/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/emergency-coverage/render_qgis_report.py:516: DeprecationWarning: QgsLayoutItemLegend.setStyleFont() is deprecated: Since 3.40. Use QgsLegendStyle.setTextFormat() from style() instead.\n  legend.setStyleFont(QgsLegendStyle.Title, QFont(\"Helvetica Neue\", 7, QFont.Weight.Bold))\n/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/emergency-coverage/render_qgis_report.py:517: DeprecationWarning: QgsLayoutItemLegend.setStyleFont() is deprecated: Since 3.40. Use QgsLegendStyle.setTextFormat() from style() instead.\n  legend.setStyleFont(QgsLegendStyle.Subgroup, QFont(\"Helvetica Neue\", 6, QFont.Weight.Bold))\n/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/emergency-coverage/render_qgis_report.py:518: DeprecationWarning: QgsLayoutItemLegend.setStyleFont() is deprecated: Since 3.40. Use QgsLegendStyle.setTextFormat() from style() instead.\n  legend.setStyleFont(QgsLegendStyle.SymbolLabel, QFont(\"Helvetica Neue\", 6))\n/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/emergency-coverage/render_qgis_report.py:540: DeprecationWarning: QgsLayoutItemScaleBar.setFillColor() is deprecated: Since 3.40. Use setFillSymbol() instead.\n  scalebar.setFillColor(QColor(\"#0EA5E9\"))\n/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/emergency-coverage/render_qgis_report.py:541: DeprecationWarning: QgsLayoutItemScaleBar.setFillColor2() is deprecated: Since 3.40. Use setAlternateFillSymbol() instead.\n  scalebar.setFillColor2(QColor(\"#E2E8F0\"))\n/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/emergency-coverage/render_qgis_report.py:542: DeprecationWarning: QgsLayoutItemScaleBar.setLineColor() is deprecated: Since 3.40. Use setLineSymbol() instead.\n  scalebar.setLineColor(QColor(\"#0B1220\"))\nERROR 6: The PNG driver does not support update access to existing datasets."
+    }
+  ]
+}

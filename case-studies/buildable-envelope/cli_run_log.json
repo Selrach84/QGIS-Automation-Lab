@@ -1,0 +1,38 @@
+{
+  "input_parcels": 48,
+  "total_pipeline_sec": 17.76,
+  "steps": [
+    {
+      "label": "Join Zoning District Attributes to Parcels (intersects, first match)",
+      "cmd": "qgis-pp-cli run native:joinattributesbylocation INPUT=/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/buildable-envelope/data/parcels.geojson JOIN=/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/buildable-envelope/data/zoning_districts.geojson PREDICATE=0 METHOD=1 OUTPUT=/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/buildable-envelope/after/parcels_zoned.gpkg",
+      "returncode": 0,
+      "elapsed_sec": 3.57,
+      "stdout": "JOINED_COUNT         48\nOUTPUT               /Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/buildable-envelope/after/parcels_zoned.gpkg",
+      "stderr": ""
+    },
+    {
+      "label": "Negative Buffer per District Setback (data-defined eff_setback_m: R-1 7.5m, R-2 5.5m, MU 3.25m, IND 9.5m, C-1 4.25m)",
+      "cmd": "qgis-pp-cli run native:buffer INPUT=/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/buildable-envelope/after/parcels_zoned.gpkg DISTANCE=expression:-\"eff_setback_m\" SEGMENTS=8 JOIN_STYLE=1 OUTPUT=/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/buildable-envelope/after/parcels_inset.gpkg",
+      "returncode": 0,
+      "elapsed_sec": 3.97,
+      "stdout": "OUTPUT               /Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/buildable-envelope/after/parcels_inset.gpkg",
+      "stderr": ""
+    },
+    {
+      "label": "Clip Inset Envelopes to Zoning Districts",
+      "cmd": "qgis-pp-cli run native:clip INPUT=/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/buildable-envelope/after/parcels_inset.gpkg OVERLAY=/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/buildable-envelope/data/zoning_districts.geojson OUTPUT=/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/buildable-envelope/after/inset_clipped.gpkg",
+      "returncode": 0,
+      "elapsed_sec": 3.82,
+      "stdout": "OUTPUT               /Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/buildable-envelope/after/inset_clipped.gpkg",
+      "stderr": ""
+    },
+    {
+      "label": "Remove Floodplain, Basin & Gas Easement Overlays (difference)",
+      "cmd": "qgis-pp-cli run native:difference INPUT=/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/buildable-envelope/after/inset_clipped.gpkg OVERLAY=/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/buildable-envelope/data/constraint_overlays.geojson OUTPUT=/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/buildable-envelope/after/buildable_envelopes.gpkg",
+      "returncode": 0,
+      "elapsed_sec": 6.4,
+      "stdout": "OUTPUT               /Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/buildable-envelope/after/buildable_envelopes.gpkg",
+      "stderr": ""
+    }
+  ]
+}

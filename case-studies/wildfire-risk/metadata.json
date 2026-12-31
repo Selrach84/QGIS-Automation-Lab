@@ -1,0 +1,43 @@
+{
+  "slug": "wildfire-risk",
+  "title": "Automated Wildfire & WUI Defensible-Space Risk Screening in QGIS 4 \u2014 64 Parcels Scored in Seconds",
+  "description": "Wildfire / WUI Defensible-Space Risk Screening \u2014 built with QGIS 4.4.0, qgis-pp-cli and PyQGIS.\n\nKPIs (real computed results):\n- 64 WUI parcels scored; 9 EXTREME (Tier 1), 14 HIGH, 20 MODERATE, 21 LOW\n- 149 assessed structures; 35 inside EXTREME parcels, 57 in EXTREME+HIGH ($47.7M assessed value)\n- 105.4 ha high-hazard fuel stands buffered into a 215.7 ha 100 m ember-cast zone; 12.4% of the study area steeper than 20 deg\n- Total runtime: 69.1 sec (61.07 sec qgis-pp-cli pipeline + 8.03 sec PyQGIS render/scoring)\n\nDeliverables: wildfire-risk_report.pdf (A4 landscape layout with title block, legend, scale bar, north arrow, KPI summary table), before.png + after.png maps (1920x1080 Before/After), wildfire-risk_ranked.csv (treatment priority), wildfire-risk_parcels.gpkg, wildfire-risk_screening.qgs, wildfire-risk_thumbnail.png, metrics.json, cli_run_log.json.\n\nFREE SAMPLE RUN: send a sample parcel file and get your first screened risk map + CSV report.\n\nCopy & paste this local file URI to view the complete walkthrough:\nfile:///Users/charlesdenzelsegovia/projects/qgis-automation-lab/index.html\n\n#QGIS #PyQGIS #wildfire #WUI #GISautomation #defensiblespace",
+  "tags": [
+    "QGIS",
+    "PyQGIS",
+    "wildfire",
+    "WUI",
+    "defensible space",
+    "risk screening",
+    "GIS automation",
+    "slope analysis",
+    "GeoPackage",
+    "qgis-pp-cli"
+  ],
+  "thumbnail": "/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/wildfire-risk/wildfire-risk_thumbnail.png",
+  "video": "/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/wildfire-risk/wildfire-risk_demo.mp4",
+  "privacy": "unlisted",
+  "category": "Science & Technology",
+  "duration_sec": 52.25,
+  "runtime_sec": 69.1,
+  "kpis": {
+    "parcels_screened": 64,
+    "extreme_parcels": 9,
+    "high_parcels": 14,
+    "moderate_parcels": 20,
+    "low_parcels": 21,
+    "structures_assessed": 149,
+    "structures_extreme": 35,
+    "structures_high_plus": 57,
+    "exposure_high_plus_usd": 47651000,
+    "high_fuel_ha": 105.4,
+    "ember_zone_ha": 215.7,
+    "total_runtime_sec": 69.1
+  },
+  "local_file_uri": "file:///Users/charlesdenzelsegovia/projects/qgis-automation-lab/index.html",
+  "runtime_breakdown": {
+    "pipeline_sec": 61.07,
+    "pyqgis_render_sec": 8.03,
+    "total_sec": 69.1
+  }
+}

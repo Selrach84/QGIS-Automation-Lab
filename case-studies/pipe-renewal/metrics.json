@@ -1,0 +1,59 @@
+{
+  "qgis_version": "4.4.0-Auckland",
+  "study_area": "Cedar Hollow Water District (EPSG:3857, 4.8 km x 3.0 km synthetic service area)",
+  "data_note": "Synthetic-but-realistic demo dataset (not a real utility)",
+  "total_segments": 292,
+  "total_network_km": 93.83,
+  "total_breaks_5yr": 77,
+  "avg_age_yr_km_weighted": 33.3,
+  "critical_facilities": 16,
+  "segments_in_critical_zone": 40,
+  "tier_thresholds": {
+    "P1": 55,
+    "P2": 40,
+    "P3": 25
+  },
+  "priority_tiers": {
+    "P1": {
+      "segments": 19,
+      "km": 6.02,
+      "pct_network": 6.4,
+      "est_cost_usd": 3327455
+    },
+    "P2": {
+      "segments": 33,
+      "km": 10.6,
+      "pct_network": 11.3,
+      "est_cost_usd": 6587112
+    },
+    "P3": {
+      "segments": 53,
+      "km": 17.36,
+      "pct_network": 18.5,
+      "est_cost_usd": 11897941
+    },
+    "P4": {
+      "segments": 187,
+      "km": 59.84,
+      "pct_network": 63.8,
+      "est_cost_usd": 42741934
+    }
+  },
+  "top_priority_segments": 19,
+  "top_priority_km": 6.02,
+  "top_priority_pct_network": 6.4,
+  "top_priority_cost_usd": 3327455,
+  "total_renewal_cost_usd": 64554442,
+  "total_pipeline_sec": 32.76,
+  "pyqgis_render_sec": 1.68,
+  "total_runtime_sec": 34.44,
+  "outputs": {
+    "csv": "/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/pipe-renewal/after/pipe_renewal_register.csv",
+    "gpkg": "/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/pipe-renewal/after/pipe_renewal_scored.gpkg",
+    "qgs": "/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/pipe-renewal/after/pipe_renewal.qgs",
+    "pdf": "/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/pipe-renewal/after/pipe-renewal_report.pdf",
+    "before_png": "/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/pipe-renewal/after/before_raw_network.png",
+    "after_png": "/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/pipe-renewal/after/after_renewal_priority.png",
+    "layout_png": "/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/pipe-renewal/after/after_report_layout.png"
+  }
+}

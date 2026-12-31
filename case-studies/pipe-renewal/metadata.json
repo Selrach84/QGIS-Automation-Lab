@@ -1,0 +1,36 @@
+{
+  "slug": "pipe-renewal",
+  "title": "Automated Water-Main Renewal Priority Scoring in QGIS 4 \u2014 292 Pipe Segments Ranked in Seconds",
+  "description": "Water-Main / Pipe Renewal Priority Scoring \u2014 built with QGIS 4.4.0, qgis-pp-cli and PyQGIS.\n\nKPIs (real computed results):\n- 292 water-main segments (93.83 km) scored; 19 top-priority P1 segments = 6.02 km = 6.4% of the network\n- 77 breaks (5 yr) with 33.3 yr length-weighted average pipe age; 40 segments pass through the 150 m critical-facility zone (16 sites)\n- P1 renewal estimate $3,327,455; total network renewal backlog $64,554,442\n- Total runtime: 34.44 sec (32.76 sec qgis-pp-cli pipeline + 1.68 sec PyQGIS render)\n\nDeliverables: pipe-renewal_report.pdf (A4 landscape layout with legend, scale bar, north arrow, KPI table), before_raw_network.png / after_renewal_priority.png maps, pipe_renewal_register.csv (ranked register with cost estimate), pipe_renewal_scored.gpkg, pipe_renewal.qgs, metrics.json, cli_run_log.json.\n\nFREE SAMPLE RUN: send a sample pipe or asset file and get your first scored renewal map + ranked register. Free sample run available.\n\nCopy & paste this local file URI to view the complete walkthrough:\nfile:///Users/charlesdenzelsegovia/projects/qgis-automation-lab/index.html\n\n#QGIS #PyQGIS #GISAutomation #WaterUtilities #PipeRenewal #AssetManagement",
+  "tags": [
+    "QGIS",
+    "PyQGIS",
+    "water main",
+    "pipe renewal",
+    "risk scoring",
+    "asset management",
+    "GIS automation",
+    "qgis-pp-cli",
+    "GeoPackage",
+    "utility",
+    "prioritization"
+  ],
+  "thumbnail": "/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/pipe-renewal/pipe-renewal_thumbnail.png",
+  "video": "/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/pipe-renewal/pipe-renewal_demo.mp4",
+  "duration_sec": 50.86,
+  "runtime_sec": 34.44,
+  "kpis": {
+    "total_segments": 292,
+    "total_network_km": 93.83,
+    "total_breaks_5yr": 77,
+    "avg_age_yr_km_weighted": 33.3,
+    "critical_facilities": 16,
+    "segments_in_critical_zone": 40,
+    "top_priority_segments": 19,
+    "top_priority_km": 6.02,
+    "top_priority_pct_network": 6.4,
+    "top_priority_cost_usd": 3327455,
+    "total_renewal_cost_usd": 64554442,
+    "total_runtime_sec": 34.44
+  }
+}

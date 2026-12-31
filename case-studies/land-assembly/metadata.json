@@ -1,0 +1,34 @@
+{
+  "slug": "land-assembly",
+  "title": "Automated Land Assembly & Parcel Consolidation Screening in QGIS 4 \u2014 126 Parcels, 6 Sites in Seconds",
+  "description": "Land Assembly & Parcel Consolidation Opportunity Screening \u2014 built with QGIS 4.4.0, qgis-pp-cli and PyQGIS.\n\nKPIs (real computed results):\n- 126 parcels screened (37 vacant, 71 owners); 6 assembly sites found (4 Tier A, 2 Tier B)\n- 258.0 ha total assembly area; $6.76M combined assessed value; 2,872 lots estimated @ 22% ROW deduction, 700 m2 gross lots\n- Top site ASM-01: 20.06 ha, 2 owners, 223 lots, score 95.8\n- Total runtime: 35.04 sec (30.19 sec qgis-pp-cli pipeline + 4.85 sec PyQGIS render)\n\nDeliverables: land-assembly_report.pdf (A4 landscape layout with title block, legend, scale bar, north arrow, KPI summary table), before_parcels.png / after_assembly_map.png maps, land_assembly_ranked.csv, assembly_clusters.gpkg, parcels_screened.gpkg, land_assembly_screening.qgs, metrics.json, cli_run_log.json.\n\nFREE SAMPLE RUN: send a sample parcel file and get your first assembly screen + ranked CSV report.\n\nCopy & paste this local file URI to view the complete walkthrough:\nfile:///Users/charlesdenzelsegovia/projects/qgis-automation-lab/index.html\n\n#QGIS #PyQGIS #LandAssembly #ParcelConsolidation #GISAutomation #RealEstateAnalysis",
+  "tags": [
+    "QGIS",
+    "PyQGIS",
+    "land assembly",
+    "parcel consolidation",
+    "GIS automation",
+    "site selection",
+    "spatial join",
+    "GeoPackage",
+    "qgis-pp-cli",
+    "land development"
+  ],
+  "thumbnail": "/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/land-assembly/land-assembly_thumbnail.png",
+  "video": "/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/land-assembly/land-assembly_demo.mp4",
+  "duration_sec": 49.13,
+  "runtime_sec": 35.04,
+  "kpis": {
+    "parcels_screened": 126,
+    "vacant_parcels": 37,
+    "assembly_sites": 6,
+    "tier_a_sites": 4,
+    "tier_b_sites": 2,
+    "total_assembly_area_ha": 258.0,
+    "total_combined_value_usd": 6765000,
+    "total_lot_yield": 2872,
+    "top_cluster_id": "ASM-01",
+    "top_cluster_area_ha": 20.06,
+    "total_runtime_sec": 35.04
+  }
+}

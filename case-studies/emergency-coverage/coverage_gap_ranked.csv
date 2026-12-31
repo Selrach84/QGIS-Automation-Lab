@@ -1,0 +1,333 @@
+rank,parcel_id,block_id,land_use,households,area_ha,tier,pct_in_300m_ring,pct_in_600m_ring,pct_in_900m_ring,nearest_station,dist_to_station_m,hydrant_within_150m,recommended_action
+1,P-0041,B-02-01,Residential,24,2.07,GAP,0.0,0.0,4.1,FS-01,978.1,0,PRIORITY: beyond 6-minute coverage — station/unit siting review
+2,P-0292,B-09-05,Residential,24,3.12,GAP,0.0,0.0,0.0,FS-02,1011.0,0,PRIORITY: beyond 6-minute coverage — station/unit siting review
+3,P-0013,B-01-03,Residential,24,2.07,GAP,0.0,0.0,0.0,FS-01,1020.7,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+4,P-0271,B-08-07,Residential,24,3.14,GAP,0.0,0.0,0.0,FS-02,1029.5,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+5,P-0027,B-01-05,Residential,24,2.06,GAP,0.0,0.0,0.0,FS-01,1088.8,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+6,P-0004,B-01-01,Residential,24,2.09,GAP,0.0,0.0,0.0,FS-01,1115.7,0,PRIORITY: beyond 6-minute coverage — station/unit siting review
+7,P-0282,B-09-03,Residential,24,2.06,GAP,0.0,0.0,0.0,FS-02,1240.3,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+8,P-0034,B-01-07,Residential,24,2.04,GAP,0.0,0.0,0.0,FS-01,2016.9,0,PRIORITY: beyond 6-minute coverage — station/unit siting review
+9,P-0204,B-07-01,Residential,23,3.14,GAP,0.0,0.0,41.9,EMS-03,912.5,0,PRIORITY: beyond 6-minute coverage — station/unit siting review
+10,P-0134,B-04-06,Residential,23,3.1,GAP,0.0,0.0,34.2,FS-02,922.0,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+11,P-0252,B-08-03,Residential,23,2.07,GAP,0.0,0.0,0.0,FS-02,1032.5,0,PRIORITY: beyond 6-minute coverage — station/unit siting review
+12,P-0026,B-01-05,Residential,23,2.1,GAP,0.0,0.0,0.0,FS-01,1301.4,0,PRIORITY: beyond 6-minute coverage — station/unit siting review
+13,P-0240,B-08-01,Residential,23,2.07,GAP,0.0,0.0,0.0,EMS-03,1401.3,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+14,P-0324,B-10-05,Residential,23,3.12,GAP,0.0,0.0,0.0,FS-02,1590.3,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+15,P-0304,B-10-01,Residential,23,3.14,GAP,0.0,0.0,0.0,FS-02,2103.2,0,PRIORITY: beyond 6-minute coverage — station/unit siting review
+16,P-0040,B-02-01,Residential,22,2.08,GAP,0.0,0.0,44.3,FS-01,905.8,0,PRIORITY: beyond 6-minute coverage — station/unit siting review
+17,P-0290,B-09-04,Residential,22,3.14,GAP,0.0,0.0,0.0,FS-02,1243.1,0,PRIORITY: beyond 6-minute coverage — station/unit siting review
+18,P-0243,B-08-02,Residential,22,2.08,GAP,0.0,0.0,0.0,EMS-03,1290.1,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+19,P-0300,B-09-07,Residential,22,3.1,GAP,0.0,0.0,0.0,FS-02,1313.4,0,PRIORITY: beyond 6-minute coverage — station/unit siting review
+20,P-0031,B-01-06,Residential,22,3.15,GAP,0.0,0.0,0.0,FS-01,1415.2,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+21,P-0239,B-08-01,Residential,22,2.07,GAP,0.0,0.0,0.0,EMS-03,1420.8,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+22,P-0030,B-01-06,Residential,22,3.14,GAP,0.0,0.0,0.0,FS-01,1666.0,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+23,P-0319,B-10-04,Residential,22,3.13,GAP,0.0,0.0,0.0,FS-02,1678.6,0,PRIORITY: beyond 6-minute coverage — station/unit siting review
+24,P-0007,B-01-02,Residential,21,2.09,GAP,0.0,0.0,0.0,FS-01,1111.5,0,PRIORITY: beyond 6-minute coverage — station/unit siting review
+25,P-0254,B-08-03,Residential,21,2.06,GAP,0.0,0.0,0.0,FS-02,1118.1,0,PRIORITY: beyond 6-minute coverage — station/unit siting review
+26,P-0297,B-09-06,Residential,21,3.13,GAP,0.0,0.0,0.0,FS-02,1217.9,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+27,P-0246,B-08-02,Residential,21,2.08,GAP,0.0,0.0,0.0,FS-02,1354.6,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+28,P-0098,B-03-06,Residential,21,2.08,GAP,0.0,0.0,0.0,FS-01,1357.5,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+29,P-0317,B-10-04,Residential,21,3.12,GAP,0.0,0.0,0.0,FS-02,1509.6,0,PRIORITY: beyond 6-minute coverage — station/unit siting review
+30,P-0315,B-10-03,Residential,21,3.16,GAP,0.0,0.0,0.0,FS-02,1847.1,0,PRIORITY: beyond 6-minute coverage — station/unit siting review
+31,P-0174,B-05-07,Residential,20,2.09,GAP,0.0,0.0,36.1,FS-02,921.2,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+32,P-0268,B-08-06,Residential,20,2.07,GAP,0.0,0.0,21.7,FS-02,930.5,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+33,P-0203,B-07-01,Residential,20,3.15,GAP,0.0,0.0,25.4,EMS-03,940.4,0,PRIORITY: beyond 6-minute coverage — station/unit siting review
+34,P-0022,B-01-04,Residential,20,3.13,GAP,0.0,0.0,8.0,FS-01,973.9,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+35,P-0237,B-08-01,Residential,20,2.07,GAP,0.0,0.0,0.0,EMS-03,1301.6,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+36,P-0318,B-10-04,Residential,20,3.15,GAP,0.0,0.0,0.0,FS-02,1455.2,0,PRIORITY: beyond 6-minute coverage — station/unit siting review
+37,P-0019,B-01-04,Residential,19,3.1,GAP,0.0,0.0,0.0,FS-01,1053.5,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+38,P-0286,B-09-03,Residential,19,2.07,GAP,0.0,0.0,0.0,FS-02,1438.1,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+39,P-0241,B-08-01,Residential,19,2.09,GAP,0.0,0.0,0.0,EMS-03,1538.3,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+40,P-0037,B-01-07,Residential,19,2.06,GAP,0.0,0.0,0.0,FS-01,1743.4,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+41,P-0276,B-09-01,Residential,19,3.13,GAP,0.0,0.0,0.0,EMS-03,1891.3,0,PRIORITY: beyond 6-minute coverage — station/unit siting review
+42,P-0209,B-07-02,Residential,18,3.14,GAP,0.0,0.0,0.0,EMS-03,1101.1,0,PRIORITY: beyond 6-minute coverage — station/unit siting review
+43,P-0097,B-03-06,Residential,18,2.08,GAP,0.0,0.0,0.0,FS-01,1180.8,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+44,P-0245,B-08-02,Residential,18,2.07,GAP,0.0,0.0,0.0,EMS-03,1408.7,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+45,P-0032,B-01-06,Residential,18,3.1,GAP,0.0,0.0,0.0,FS-01,1565.9,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+46,P-0330,B-10-07,Residential,18,3.11,GAP,0.0,0.0,0.0,FS-02,1641.4,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+47,P-0033,B-01-07,Residential,18,2.04,GAP,0.0,0.0,0.0,FS-01,1863.9,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+48,P-0312,B-10-02,Residential,18,2.08,GAP,0.0,0.0,0.0,FS-02,1992.3,0,PRIORITY: beyond 6-minute coverage — station/unit siting review
+49,P-0061,B-02-05,Residential,17,3.11,GAP,0.0,0.0,12.1,FS-01,962.6,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+50,P-0064,B-02-05,Residential,17,3.1,GAP,0.0,0.0,0.0,FS-01,1025.6,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+51,P-0170,B-05-07,Residential,17,2.05,GAP,0.0,0.0,0.0,FS-02,1044.1,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+52,P-0296,B-09-06,Residential,17,3.13,GAP,0.0,0.0,0.0,FS-02,1102.8,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+53,P-0294,B-09-05,Residential,17,3.16,GAP,0.0,0.0,0.0,FS-02,1190.8,0,PRIORITY: beyond 6-minute coverage — station/unit siting review
+54,P-0096,B-03-05,Residential,16,3.16,GAP,0.0,0.0,26.6,FS-01,939.7,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+55,P-0128,B-04-05,Residential,16,3.16,GAP,0.0,0.0,12.2,FS-01,963.6,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+56,P-0002,B-01-01,Residential,16,2.07,GAP,0.0,0.0,0.0,FS-01,1214.7,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+57,P-0036,B-01-07,Residential,16,2.08,GAP,0.0,0.0,0.0,FS-01,1958.9,0,PRIORITY: beyond 6-minute coverage — station/unit siting review
+58,P-0305,B-10-01,Residential,16,3.11,GAP,0.0,0.0,0.0,EMS-03,2301.6,0,PRIORITY: beyond 6-minute coverage — station/unit siting review
+59,P-0010,B-01-02,Residential,15,2.07,GAP,0.0,0.0,16.7,FS-01,936.2,0,PRIORITY: beyond 6-minute coverage — station/unit siting review
+60,P-0102,B-03-06,Residential,15,2.08,GAP,0.0,0.0,0.0,FS-02,1258.8,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+61,P-0301,B-09-07,Residential,15,3.13,GAP,0.0,0.0,0.0,FS-02,1361.3,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+62,P-0066,B-02-06,Residential,15,3.16,GAP,0.0,0.0,0.0,FS-01,1464.0,0,PRIORITY: beyond 6-minute coverage — station/unit siting review
+63,P-0277,B-09-02,Residential,15,3.13,GAP,0.0,0.0,0.0,FS-02,1677.8,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+64,P-0274,B-09-01,Residential,15,3.12,GAP,0.0,0.0,0.0,EMS-03,1711.1,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+65,P-0250,B-08-03,Residential,14,2.03,GAP,0.0,0.0,11.8,FS-02,955.8,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+66,P-0009,B-01-02,Residential,14,2.09,GAP,0.0,0.0,0.0,FS-01,1002.6,0,PRIORITY: beyond 6-minute coverage — station/unit siting review
+67,P-0215,B-07-03,Residential,14,2.08,GAP,0.0,0.0,0.0,FS-02,1029.4,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+68,P-0299,B-09-07,Residential,14,3.14,GAP,0.0,0.0,0.0,FS-02,1206.7,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+69,P-0100,B-03-06,Residential,14,2.08,GAP,0.0,0.0,0.0,FS-01,1343.7,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+70,P-0248,B-08-02,Residential,14,2.06,GAP,0.0,0.0,0.0,FS-02,1421.2,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+71,P-0303,B-10-01,Residential,14,3.14,GAP,0.0,0.0,0.0,EMS-03,2123.3,0,PRIORITY: beyond 6-minute coverage — station/unit siting review
+72,P-0306,B-10-01,Residential,14,3.11,GAP,0.0,0.0,0.0,FS-02,2227.0,0,PRIORITY: beyond 6-minute coverage — station/unit siting review
+73,P-0257,B-08-04,Residential,13,3.13,GAP,0.0,0.0,14.4,FS-02,956.9,0,PRIORITY: beyond 6-minute coverage — station/unit siting review
+74,P-0208,B-07-02,Residential,13,3.12,GAP,0.0,0.0,8.1,EMS-03,971.8,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+75,P-0213,B-07-03,Residential,13,2.09,GAP,0.0,0.0,2.0,FS-02,986.6,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+76,P-0039,B-02-01,Residential,13,2.08,GAP,0.0,0.0,0.0,FS-01,1044.6,0,PRIORITY: beyond 6-minute coverage — station/unit siting review
+77,P-0008,B-01-02,Residential,13,2.08,GAP,0.0,0.0,0.0,FS-01,1052.4,0,PRIORITY: beyond 6-minute coverage — station/unit siting review
+78,P-0105,B-03-07,Residential,13,3.13,GAP,0.0,0.0,0.0,FS-02,1378.0,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+79,P-0313,B-10-03,Residential,13,3.12,GAP,0.0,0.0,0.0,FS-02,1694.5,0,PRIORITY: beyond 6-minute coverage — station/unit siting review
+80,P-0137,B-04-07,Residential,12,3.16,GAP,0.0,0.0,0.0,FS-02,1044.8,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+81,P-0210,B-07-02,Residential,12,3.14,GAP,0.0,0.0,0.0,EMS-03,1141.8,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+82,P-0287,B-09-04,Residential,12,3.13,GAP,0.0,0.0,0.0,FS-02,1146.1,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+83,P-0005,B-01-01,Residential,12,2.09,GAP,0.0,0.0,0.0,FS-01,1146.7,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+84,P-0138,B-04-07,Residential,12,3.1,GAP,0.0,0.0,0.0,FS-02,1167.2,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+85,P-0289,B-09-04,Residential,12,3.12,GAP,0.0,0.0,0.0,FS-02,1307.3,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+86,P-0283,B-09-03,Residential,12,2.07,GAP,0.0,0.0,0.0,FS-02,1447.0,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+87,P-0327,B-10-06,Residential,12,3.11,GAP,0.0,0.0,0.0,FS-02,1611.0,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+88,P-0072,B-02-07,Residential,12,3.13,GAP,0.0,0.0,0.0,FS-01,1787.7,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+89,P-0310,B-10-02,Residential,12,2.09,GAP,0.0,0.0,0.0,FS-02,1896.3,0,PRIORITY: beyond 6-minute coverage — station/unit siting review
+90,P-0169,B-05-07,Residential,11,2.07,GAP,0.0,0.0,44.6,FS-02,905.3,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+91,P-0172,B-05-07,Residential,11,2.09,GAP,0.0,0.0,4.4,FS-02,977.4,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+92,P-0295,B-09-06,Residential,11,3.13,GAP,0.0,0.0,0.0,FS-02,1043.0,0,PRIORITY: beyond 6-minute coverage — station/unit siting review
+93,P-0205,B-07-01,Residential,11,3.17,GAP,0.0,0.0,0.0,EMS-03,1116.0,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+94,P-0068,B-02-06,Residential,11,3.14,GAP,0.0,0.0,0.0,FS-01,1401.5,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+95,P-0325,B-10-06,Residential,11,3.14,GAP,0.0,0.0,0.0,FS-02,1433.7,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+96,P-0331,B-10-07,Residential,11,3.14,GAP,0.0,0.0,0.0,FS-02,1721.1,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+97,P-0279,B-09-02,Residential,11,3.13,GAP,0.0,0.0,0.0,FS-02,1792.1,0,PRIORITY: beyond 6-minute coverage — station/unit siting review
+98,P-0070,B-02-07,Residential,11,3.14,GAP,0.0,0.0,0.0,FS-01,1836.9,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+99,P-0038,B-01-07,Residential,11,2.05,GAP,0.0,0.0,0.0,FS-01,1907.0,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+100,P-0094,B-03-05,Residential,10,3.1,GAP,0.0,0.0,14.5,FS-01,959.4,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+101,P-0062,B-02-05,Residential,10,3.14,GAP,0.0,0.0,0.0,FS-01,1109.9,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+102,P-0272,B-08-07,Residential,10,3.16,GAP,0.0,0.0,0.0,FS-02,1153.6,0,PRIORITY: beyond 6-minute coverage — station/unit siting review
+103,P-0322,B-10-05,Residential,10,3.13,GAP,0.0,0.0,0.0,FS-02,1410.5,0,PRIORITY: beyond 6-minute coverage — station/unit siting review
+104,P-0242,B-08-01,Residential,10,2.07,GAP,0.0,0.0,0.0,EMS-03,1520.9,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+105,P-0247,B-08-02,Residential,10,2.09,GAP,0.0,0.0,0.0,EMS-03,1528.8,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+106,P-0285,B-09-03,Residential,10,2.08,GAP,0.0,0.0,0.0,FS-02,1539.6,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+107,P-0329,B-10-07,Residential,10,3.12,GAP,0.0,0.0,0.0,FS-02,1557.2,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+108,P-0035,B-01-07,Residential,10,2.05,GAP,0.0,0.0,0.0,FS-01,1800.6,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+109,P-0309,B-10-02,Residential,10,2.09,GAP,0.0,0.0,0.0,FS-02,2011.4,0,PRIORITY: beyond 6-minute coverage — station/unit siting review
+110,P-0270,B-08-07,Residential,9,3.11,GAP,0.0,0.0,0.0,FS-02,1038.3,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+111,P-0028,B-01-05,Residential,9,2.09,GAP,0.0,0.0,0.0,FS-01,1221.8,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+112,P-0003,B-01-01,Residential,9,2.06,GAP,0.0,0.0,0.0,FS-01,1230.3,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+113,P-0284,B-09-03,Residential,9,2.05,GAP,0.0,0.0,0.0,FS-02,1336.7,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+114,P-0106,B-03-07,Residential,9,3.12,GAP,0.0,0.0,0.0,FS-02,1473.2,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+115,P-0326,B-10-06,Residential,9,3.12,GAP,0.0,0.0,0.0,FS-02,1476.7,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+116,P-0280,B-09-02,Residential,9,3.16,GAP,0.0,0.0,0.0,FS-02,1661.9,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+117,P-0332,B-10-07,Residential,9,3.12,GAP,0.0,0.0,0.0,FS-02,1797.9,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+118,P-0275,B-09-01,Residential,9,3.11,GAP,0.0,0.0,0.0,EMS-03,1905.4,0,PRIORITY: beyond 6-minute coverage — station/unit siting review
+119,P-0015,B-01-03,Residential,8,2.09,GAP,0.0,0.0,47.5,FS-01,901.2,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+120,P-0251,B-08-03,Residential,8,2.09,GAP,0.0,0.0,0.0,FS-02,1171.8,0,PRIORITY: beyond 6-minute coverage — station/unit siting review
+121,P-0135,B-04-07,Residential,8,3.13,GAP,0.0,0.0,0.0,FS-02,1190.4,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+122,P-0065,B-02-06,Residential,8,3.13,GAP,0.0,0.0,0.0,FS-01,1301.5,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+123,P-0001,B-01-01,Residential,8,2.09,GAP,0.0,0.0,0.0,FS-01,1321.7,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+124,P-0323,B-10-05,Residential,8,3.14,GAP,0.0,0.0,0.0,FS-02,1596.5,0,PRIORITY: beyond 6-minute coverage — station/unit siting review
+125,P-0104,B-03-07,Residential,8,3.15,GAP,0.0,0.0,0.0,FS-02,1623.8,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+126,P-0308,B-10-02,Residential,8,2.06,GAP,0.0,0.0,0.0,FS-02,1802.5,0,PRIORITY: beyond 6-minute coverage — station/unit siting review
+127,P-0014,B-01-03,Residential,7,2.09,GAP,0.0,0.0,0.0,FS-01,1029.7,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+128,P-0288,B-09-04,Residential,7,3.12,GAP,0.0,0.0,0.0,FS-02,1071.9,0,PRIORITY: beyond 6-minute coverage — station/unit siting review
+129,P-0206,B-07-01,Residential,7,3.14,GAP,0.0,0.0,0.0,EMS-03,1092.1,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+130,P-0238,B-08-01,Residential,7,2.08,GAP,0.0,0.0,0.0,EMS-03,1281.3,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+131,P-0136,B-04-07,Residential,7,3.12,GAP,0.0,0.0,0.0,FS-02,1298.3,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+132,P-0302,B-09-07,Residential,7,3.16,GAP,0.0,0.0,0.0,FS-02,1456.3,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+133,P-0316,B-10-03,Residential,7,3.14,GAP,0.0,0.0,0.0,FS-02,1762.9,0,PRIORITY: beyond 6-minute coverage — station/unit siting review
+134,P-0207,B-07-02,Residential,6,3.12,GAP,0.0,0.0,34.9,EMS-03,924.6,0,PRIORITY: beyond 6-minute coverage — station/unit siting review
+135,P-0006,B-01-01,Residential,6,2.07,GAP,0.0,0.0,0.0,FS-01,1022.6,0,PRIORITY: beyond 6-minute coverage — station/unit siting review
+136,P-0020,B-01-04,Residential,6,3.13,GAP,0.0,0.0,0.0,FS-01,1128.3,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+137,P-0293,B-09-05,Residential,6,3.13,GAP,0.0,0.0,0.0,FS-02,1198.7,0,PRIORITY: beyond 6-minute coverage — station/unit siting review
+138,P-0281,B-09-03,Commercial,6,2.02,GAP,0.0,0.0,0.0,FS-02,1358.0,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+139,P-0029,B-01-06,Residential,6,3.14,GAP,0.0,0.0,0.0,FS-01,1525.1,0,PRIORITY: beyond 6-minute coverage — station/unit siting review
+140,P-0278,B-09-02,Commercial,6,3.14,GAP,0.0,0.0,0.0,FS-02,1538.1,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+141,P-0103,B-03-07,Residential,6,3.14,GAP,0.0,0.0,0.0,FS-02,1539.5,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+142,P-0069,B-02-07,Residential,6,3.13,GAP,0.0,0.0,0.0,FS-01,1668.0,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+143,P-0273,B-09-01,Commercial,6,3.13,GAP,0.0,0.0,0.0,EMS-03,1726.4,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+144,P-0307,B-10-02,Residential,6,2.11,GAP,0.0,0.0,0.0,FS-02,1923.6,0,PRIORITY: beyond 6-minute coverage — station/unit siting review
+145,P-0311,B-10-02,Residential,6,2.07,GAP,0.0,0.0,0.0,FS-02,2102.3,0,PRIORITY: beyond 6-minute coverage — station/unit siting review
+146,P-0016,B-01-03,Commercial,5,2.09,GAP,0.0,0.0,39.0,FS-01,911.0,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+147,P-0211,B-07-03,Commercial,5,2.05,GAP,0.0,0.0,16.8,FS-02,956.5,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+148,P-0131,B-04-06,Commercial,5,3.13,GAP,0.0,0.0,0.0,FS-02,1024.1,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+149,P-0249,B-08-03,Commercial,4,2.07,GAP,0.0,0.0,0.0,FS-02,1103.9,0,PRIORITY: beyond 6-minute coverage — station/unit siting review
+150,P-0244,B-08-02,Commercial,4,2.07,GAP,0.0,0.0,0.0,FS-02,1297.3,0,PRIORITY: beyond 6-minute coverage — station/unit siting review
+151,P-0067,B-02-06,Commercial,3,3.14,GAP,0.0,0.0,0.0,FS-01,1229.7,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+152,P-0101,B-03-06,Commercial,2,2.07,GAP,0.0,0.0,0.0,FS-01,1160.3,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+153,P-0269,B-08-07,Vacant,0,3.12,GAP,0.0,0.0,48.6,FS-02,898.9,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+154,P-0236,B-07-07,Vacant,0,2.1,GAP,0.0,0.0,24.4,FS-02,939.4,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+155,P-0291,B-09-05,Vacant,0,3.14,GAP,0.0,0.0,0.0,FS-02,1020.2,0,PRIORITY: beyond 6-minute coverage — station/unit siting review
+156,P-0132,B-04-06,Vacant,0,3.14,GAP,0.0,0.0,0.0,FS-02,1083.6,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+157,P-0099,B-03-06,Vacant,0,2.08,GAP,0.0,0.0,0.0,FS-01,1164.9,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+158,P-0025,B-01-05,Vacant,0,2.1,GAP,0.0,0.0,0.0,FS-01,1177.9,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+159,P-0253,B-08-03,Commercial,0,2.06,GAP,0.0,0.0,0.0,FS-02,1247.5,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+160,P-0298,B-09-06,Civic,0,3.14,GAP,0.0,0.0,0.0,FS-02,1268.9,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+161,P-0023,B-01-05,Vacant,0,2.08,GAP,0.0,0.0,0.0,FS-01,1272.2,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+162,P-0024,B-01-05,Civic,0,2.06,GAP,0.0,0.0,0.0,FS-01,1386.7,0,PRIORITY: beyond 6-minute coverage — station/unit siting review
+163,P-0321,B-10-05,Vacant,0,3.14,GAP,0.0,0.0,0.0,FS-02,1417.4,0,PRIORITY: beyond 6-minute coverage — station/unit siting review
+164,P-0314,B-10-03,Vacant,0,3.14,GAP,0.0,0.0,0.0,FS-02,1601.4,0,PRIORITY: beyond 6-minute coverage — station/unit siting review
+165,P-0071,B-02-07,Civic,0,3.17,GAP,0.0,0.0,0.0,FS-01,1613.3,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+166,P-0320,B-10-04,Civic,0,3.17,GAP,0.0,0.0,0.0,FS-02,1630.7,0,PRIORITY: beyond 6-minute coverage — station/unit siting review
+167,P-0328,B-10-06,Civic,0,3.15,GAP,0.0,0.0,0.0,FS-02,1649.6,1,PRIORITY: beyond 6-minute coverage — station/unit siting review
+168,P-0263,B-08-06,Residential,24,2.05,6-MIN,0.0,18.0,100.0,FS-02,635.0,0,Marginal: 6-minute edge of coverage — review with mutual aid
+169,P-0157,B-05-04,Residential,24,3.13,6-MIN,0.0,6.7,100.0,FS-02,677.7,1,Marginal: 6-minute edge of coverage — review with mutual aid
+170,P-0017,B-01-03,Residential,24,2.06,6-MIN,0.0,0.0,100.0,FS-01,781.0,0,Marginal: 6-minute edge of coverage — review with mutual aid
+171,P-0018,B-01-03,Residential,24,2.07,6-MIN,0.0,0.0,100.0,FS-01,792.0,0,Marginal: 6-minute edge of coverage — review with mutual aid
+172,P-0042,B-02-01,Residential,23,2.08,6-MIN,0.0,0.0,93.8,FS-01,828.1,0,Marginal: 6-minute edge of coverage — review with mutual aid
+173,P-0200,B-06-07,Residential,23,3.15,6-MIN,0.0,0.0,71.3,FS-02,861.1,1,Marginal: 6-minute edge of coverage — review with mutual aid
+174,P-0075,B-03-01,Residential,22,2.08,6-MIN,0.0,11.2,100.0,EMS-03,646.0,0,Marginal: 6-minute edge of coverage — review with mutual aid
+175,P-0199,B-06-07,Residential,22,3.16,6-MIN,0.0,3.0,100.0,FS-02,686.4,1,Marginal: 6-minute edge of coverage — review with mutual aid
+176,P-0055,B-02-04,Residential,22,2.07,6-MIN,0.0,0.0,100.0,FS-01,716.7,0,Marginal: 6-minute edge of coverage — review with mutual aid
+177,P-0233,B-07-07,Residential,22,2.07,6-MIN,0.0,0.0,100.0,FS-02,725.2,1,Marginal: 6-minute edge of coverage — review with mutual aid
+178,P-0168,B-05-06,Residential,21,3.13,6-MIN,0.0,46.3,100.0,FS-02,600.8,1,Marginal: 6-minute edge of coverage — review with mutual aid
+179,P-0049,B-02-03,Residential,21,2.05,6-MIN,0.0,29.4,100.0,FS-01,621.5,0,Marginal: 6-minute edge of coverage — review with mutual aid
+180,P-0231,B-07-07,Residential,21,2.08,6-MIN,0.0,2.6,100.0,FS-02,683.9,0,Marginal: 6-minute edge of coverage — review with mutual aid
+181,P-0127,B-04-05,Residential,20,3.14,6-MIN,0.0,0.0,100.0,FS-01,788.1,1,Marginal: 6-minute edge of coverage — review with mutual aid
+182,P-0256,B-08-04,Residential,19,3.18,6-MIN,0.0,0.6,100.0,FS-02,708.2,0,Marginal: 6-minute edge of coverage — review with mutual aid
+183,P-0264,B-08-06,Residential,19,2.07,6-MIN,0.0,0.0,100.0,FS-02,727.7,0,Marginal: 6-minute edge of coverage — review with mutual aid
+184,P-0177,B-06-01,Residential,19,3.13,6-MIN,0.0,0.0,100.0,EMS-03,731.0,0,Marginal: 6-minute edge of coverage — review with mutual aid
+185,P-0184,B-06-03,Residential,19,3.09,6-MIN,0.0,0.0,100.0,FS-02,783.0,1,Marginal: 6-minute edge of coverage — review with mutual aid
+186,P-0267,B-08-06,Residential,19,2.09,6-MIN,0.0,0.0,82.9,FS-02,860.9,0,Marginal: 6-minute edge of coverage — review with mutual aid
+187,P-0186,B-06-03,Residential,18,3.15,6-MIN,0.0,0.0,100.0,FS-02,760.1,0,Marginal: 6-minute edge of coverage — review with mutual aid
+188,P-0095,B-03-05,Residential,18,3.12,6-MIN,0.0,0.0,100.0,FS-01,760.4,1,Marginal: 6-minute edge of coverage — review with mutual aid
+189,P-0181,B-06-02,Residential,17,3.11,6-MIN,0.0,0.0,100.0,EMS-03,708.6,1,Marginal: 6-minute edge of coverage — review with mutual aid
+190,P-0058,B-02-04,Residential,17,2.08,6-MIN,0.0,0.0,100.0,FS-01,735.6,1,Marginal: 6-minute edge of coverage — review with mutual aid
+191,P-0214,B-07-03,Residential,17,2.08,6-MIN,0.0,0.0,97.0,FS-02,816.7,1,Marginal: 6-minute edge of coverage — review with mutual aid
+192,P-0266,B-08-06,Residential,17,2.09,6-MIN,0.0,0.0,96.5,FS-02,827.4,1,Marginal: 6-minute edge of coverage — review with mutual aid
+193,P-0133,B-04-06,Residential,17,3.12,6-MIN,0.0,0.0,78.1,FS-02,851.0,1,Marginal: 6-minute edge of coverage — review with mutual aid
+194,P-0201,B-06-07,Residential,16,3.11,6-MIN,0.0,14.5,100.0,FS-02,659.9,0,Marginal: 6-minute edge of coverage — review with mutual aid
+195,P-0154,B-05-03,Residential,16,2.08,6-MIN,0.0,0.0,100.0,EMS-03,805.7,1,Marginal: 6-minute edge of coverage — review with mutual aid
+196,P-0230,B-07-06,Residential,15,2.05,6-MIN,0.0,42.2,100.0,FS-02,607.9,0,Marginal: 6-minute edge of coverage — review with mutual aid
+197,P-0159,B-05-05,Residential,15,2.08,6-MIN,0.0,17.1,100.0,FS-02,635.2,0,Marginal: 6-minute edge of coverage — review with mutual aid
+198,P-0050,B-02-03,Residential,14,2.06,6-MIN,0.0,16.5,100.0,FS-01,635.8,0,Marginal: 6-minute edge of coverage — review with mutual aid
+199,P-0060,B-02-04,Residential,14,2.09,6-MIN,0.0,10.5,100.0,FS-01,659.9,1,Marginal: 6-minute edge of coverage — review with mutual aid
+200,P-0021,B-01-04,Residential,14,3.13,6-MIN,0.0,0.0,57.0,FS-01,886.7,0,Marginal: 6-minute edge of coverage — review with mutual aid
+201,P-0011,B-01-02,Residential,14,2.07,6-MIN,0.0,0.0,52.2,FS-01,895.5,0,Marginal: 6-minute edge of coverage — review with mutual aid
+202,P-0073,B-03-01,Residential,13,2.08,6-MIN,0.0,0.0,100.0,EMS-03,758.7,0,Marginal: 6-minute edge of coverage — review with mutual aid
+203,P-0258,B-08-04,Residential,13,3.17,6-MIN,0.0,0.0,68.6,FS-02,867.8,0,Marginal: 6-minute edge of coverage — review with mutual aid
+204,P-0126,B-04-04,Residential,12,3.13,6-MIN,0.0,10.5,100.0,FS-01,666.2,1,Marginal: 6-minute edge of coverage — review with mutual aid
+205,P-0261,B-08-05,Residential,12,3.14,6-MIN,0.0,0.0,99.6,FS-02,802.2,0,Marginal: 6-minute edge of coverage — review with mutual aid
+206,P-0129,B-04-05,Residential,12,3.1,6-MIN,0.0,0.0,100.0,FS-02,822.1,0,Marginal: 6-minute edge of coverage — review with mutual aid
+207,P-0012,B-01-02,Residential,12,2.05,6-MIN,0.0,0.0,99.4,FS-01,823.1,0,Marginal: 6-minute edge of coverage — review with mutual aid
+208,P-0076,B-03-01,Residential,11,2.08,6-MIN,0.0,49.3,100.0,EMS-03,602.8,1,Marginal: 6-minute edge of coverage — review with mutual aid
+209,P-0259,B-08-05,Residential,11,3.11,6-MIN,0.0,33.2,100.0,FS-02,626.2,0,Marginal: 6-minute edge of coverage — review with mutual aid
+210,P-0178,B-06-01,Residential,11,3.13,6-MIN,0.0,0.0,100.0,EMS-03,692.6,1,Marginal: 6-minute edge of coverage — review with mutual aid
+211,P-0166,B-05-06,Residential,11,3.16,6-MIN,0.0,0.0,100.0,FS-02,735.9,1,Marginal: 6-minute edge of coverage — review with mutual aid
+212,P-0182,B-06-02,Residential,11,3.12,6-MIN,0.0,0.0,100.0,EMS-03,769.0,0,Marginal: 6-minute edge of coverage — review with mutual aid
+213,P-0171,B-05-07,Residential,11,2.08,6-MIN,0.0,0.0,94.0,FS-02,827.9,1,Marginal: 6-minute edge of coverage — review with mutual aid
+214,P-0212,B-07-03,Residential,10,2.07,6-MIN,0.0,0.0,100.0,FS-02,781.3,0,Marginal: 6-minute edge of coverage — review with mutual aid
+215,P-0262,B-08-05,Residential,10,3.15,6-MIN,0.0,0.0,100.0,FS-02,791.3,0,Marginal: 6-minute edge of coverage — review with mutual aid
+216,P-0216,B-07-03,Residential,10,2.05,6-MIN,0.0,0.0,69.5,FS-02,868.5,1,Marginal: 6-minute edge of coverage — review with mutual aid
+217,P-0260,B-08-05,Residential,9,3.14,6-MIN,0.0,42.3,100.0,FS-02,611.2,0,Marginal: 6-minute edge of coverage — review with mutual aid
+218,P-0183,B-06-03,Residential,9,3.14,6-MIN,0.0,0.0,100.0,EMS-03,756.7,1,Marginal: 6-minute edge of coverage — review with mutual aid
+219,P-0093,B-03-05,Residential,9,3.17,6-MIN,0.0,0.0,100.0,FS-01,783.7,1,Marginal: 6-minute edge of coverage — review with mutual aid
+220,P-0219,B-07-04,Residential,8,3.15,6-MIN,0.0,10.6,100.0,FS-02,666.3,1,Marginal: 6-minute edge of coverage — review with mutual aid
+221,P-0155,B-05-04,Residential,8,3.15,6-MIN,0.0,0.5,100.0,FS-01,708.2,1,Marginal: 6-minute edge of coverage — review with mutual aid
+222,P-0152,B-05-03,Residential,8,2.05,6-MIN,0.0,0.0,100.0,FS-01,713.3,1,Marginal: 6-minute edge of coverage — review with mutual aid
+223,P-0265,B-08-06,Residential,8,2.05,6-MIN,0.0,0.0,100.0,FS-02,747.0,0,Marginal: 6-minute edge of coverage — review with mutual aid
+224,P-0043,B-02-01,Residential,8,2.06,6-MIN,0.0,0.0,51.2,EMS-03,912.2,0,Marginal: 6-minute edge of coverage — review with mutual aid
+225,P-0255,B-08-04,Residential,7,3.12,6-MIN,0.0,0.0,94.8,FS-02,815.0,1,Marginal: 6-minute edge of coverage — review with mutual aid
+226,P-0202,B-06-07,Residential,7,3.16,6-MIN,0.0,0.0,82.6,FS-02,840.0,0,Marginal: 6-minute edge of coverage — review with mutual aid
+227,P-0232,B-07-07,Residential,7,2.05,6-MIN,0.0,0.0,73.2,FS-02,859.0,0,Marginal: 6-minute edge of coverage — review with mutual aid
+228,P-0057,B-02-04,Residential,6,2.1,6-MIN,0.0,33.6,100.0,FS-01,616.0,0,Marginal: 6-minute edge of coverage — review with mutual aid
+229,P-0153,B-05-03,Commercial,6,2.07,6-MIN,0.0,19.6,100.0,EMS-03,644.8,1,Marginal: 6-minute edge of coverage — review with mutual aid
+230,P-0165,B-05-06,Commercial,6,3.15,6-MIN,0.0,20.6,100.0,FS-02,645.0,1,Marginal: 6-minute edge of coverage — review with mutual aid
+231,P-0045,B-02-02,Commercial,6,3.12,6-MIN,0.0,0.0,100.0,FS-01,736.4,0,Marginal: 6-minute edge of coverage — review with mutual aid
+232,P-0046,B-02-02,Commercial,4,3.14,6-MIN,0.0,21.0,100.0,FS-01,644.4,0,Marginal: 6-minute edge of coverage — review with mutual aid
+233,P-0130,B-04-05,Commercial,4,3.12,6-MIN,0.0,0.0,99.2,FS-02,811.1,1,Marginal: 6-minute edge of coverage — review with mutual aid
+234,P-0056,B-02-04,Commercial,4,2.07,6-MIN,0.0,0.0,97.1,FS-01,821.6,1,Marginal: 6-minute edge of coverage — review with mutual aid
+235,P-0074,B-03-01,Commercial,3,2.07,6-MIN,0.0,0.2,100.0,FS-01,696.4,1,Marginal: 6-minute edge of coverage — review with mutual aid
+236,P-0047,B-02-02,Commercial,2,3.13,6-MIN,0.0,45.9,100.0,FS-01,601.3,1,Marginal: 6-minute edge of coverage — review with mutual aid
+237,P-0235,B-07-07,Commercial,2,2.05,6-MIN,0.0,0.0,100.0,FS-02,782.1,1,Marginal: 6-minute edge of coverage — review with mutual aid
+238,P-0063,B-02-05,Commercial,2,3.14,6-MIN,0.0,0.0,71.6,FS-01,863.9,1,Marginal: 6-minute edge of coverage — review with mutual aid
+239,P-0180,B-06-02,Civic,0,3.12,6-MIN,0.0,38.8,100.0,EMS-03,613.1,1,Marginal: 6-minute edge of coverage — review with mutual aid
+240,P-0160,B-05-05,Civic,0,2.06,6-MIN,0.0,29.4,100.0,FS-02,621.4,1,Marginal: 6-minute edge of coverage — review with mutual aid
+241,P-0156,B-05-04,Civic,0,3.13,6-MIN,0.0,3.1,100.0,FS-02,690.6,1,Marginal: 6-minute edge of coverage — review with mutual aid
+242,P-0044,B-02-01,Vacant,0,2.09,6-MIN,0.0,0.0,100.0,FS-01,761.9,1,Marginal: 6-minute edge of coverage — review with mutual aid
+243,P-0173,B-05-07,Commercial,0,2.08,6-MIN,0.0,0.0,100.0,FS-02,761.9,1,Marginal: 6-minute edge of coverage — review with mutual aid
+244,P-0185,B-06-03,Vacant,0,3.15,6-MIN,0.0,0.0,75.8,EMS-03,889.0,0,Marginal: 6-minute edge of coverage — review with mutual aid
+245,P-0234,B-07-07,Vacant,0,2.06,6-MIN,0.0,0.0,53.7,FS-02,892.7,1,Marginal: 6-minute edge of coverage — review with mutual aid
+246,P-0146,B-05-02,Residential,24,2.07,4-MIN,0.8,100.0,100.0,EMS-03,394.1,1,Covered: 4-minute response ring — monitor growth load
+247,P-0218,B-07-04,Residential,24,3.14,4-MIN,0.0,100.0,100.0,FS-02,417.1,1,Covered: 4-minute response ring — monitor growth load
+248,P-0119,B-04-03,Residential,23,2.07,4-MIN,43.9,100.0,100.0,FS-01,302.4,0,Covered: 4-minute response ring — monitor growth load
+249,P-0161,B-05-05,Residential,23,2.08,4-MIN,0.0,99.9,100.0,FS-02,519.5,0,Covered: 4-minute response ring — monitor growth load
+250,P-0220,B-07-04,Residential,23,3.13,4-MIN,0.0,89.9,100.0,FS-02,530.4,0,Covered: 4-minute response ring — monitor growth load
+251,P-0190,B-06-04,Residential,22,3.13,4-MIN,13.5,100.0,100.0,FS-02,360.1,1,Covered: 4-minute response ring — monitor growth load
+252,P-0107,B-04-01,Residential,22,2.06,4-MIN,0.0,100.0,100.0,EMS-03,399.9,0,Covered: 4-minute response ring — monitor growth load
+253,P-0229,B-07-06,Residential,22,2.08,4-MIN,0.0,100.0,100.0,FS-02,494.3,0,Covered: 4-minute response ring — monitor growth load
+254,P-0088,B-03-04,Residential,22,2.07,4-MIN,0.0,59.2,100.0,FS-01,583.4,1,Covered: 4-minute response ring — monitor growth load
+255,P-0108,B-04-01,Residential,21,2.08,4-MIN,23.8,100.0,100.0,EMS-03,325.1,0,Covered: 4-minute response ring — monitor growth load
+256,P-0089,B-03-04,Residential,21,2.04,4-MIN,6.0,100.0,100.0,FS-01,373.8,0,Covered: 4-minute response ring — monitor growth load
+257,P-0148,B-05-02,Residential,21,2.09,4-MIN,0.0,100.0,100.0,EMS-03,467.4,1,Covered: 4-minute response ring — monitor growth load
+258,P-0176,B-06-01,Residential,21,3.14,4-MIN,0.0,97.5,100.0,EMS-03,513.5,1,Covered: 4-minute response ring — monitor growth load
+259,P-0114,B-04-02,Residential,20,3.13,4-MIN,24.4,100.0,100.0,FS-01,334.1,0,Covered: 4-minute response ring — monitor growth load
+260,P-0091,B-03-04,Residential,20,2.06,4-MIN,14.2,100.0,100.0,FS-01,361.2,0,Covered: 4-minute response ring — monitor growth load
+261,P-0198,B-06-06,Residential,20,3.12,4-MIN,0.0,100.0,100.0,FS-02,439.7,0,Covered: 4-minute response ring — monitor growth load
+262,P-0228,B-07-06,Residential,20,2.02,4-MIN,0.0,92.2,100.0,FS-02,532.4,0,Covered: 4-minute response ring — monitor growth load
+263,P-0158,B-05-04,Residential,20,3.15,4-MIN,0.0,82.8,100.0,FS-02,546.2,0,Covered: 4-minute response ring — monitor growth load
+264,P-0195,B-06-06,Residential,19,3.12,4-MIN,31.2,100.0,100.0,FS-02,321.7,1,Covered: 4-minute response ring — monitor growth load
+265,P-0079,B-03-02,Residential,19,3.14,4-MIN,0.0,100.0,100.0,FS-01,479.7,1,Covered: 4-minute response ring — monitor growth load
+266,P-0196,B-06-06,Residential,19,3.13,4-MIN,0.0,100.0,100.0,FS-02,479.7,1,Covered: 4-minute response ring — monitor growth load
+267,P-0124,B-04-04,Residential,19,3.14,4-MIN,0.0,60.8,100.0,FS-01,579.4,1,Covered: 4-minute response ring — monitor growth load
+268,P-0081,B-03-02,Residential,18,3.11,4-MIN,0.0,100.0,100.0,FS-01,439.9,1,Covered: 4-minute response ring — monitor growth load
+269,P-0052,B-02-03,Residential,18,2.08,4-MIN,0.0,99.9,100.0,FS-01,519.0,1,Covered: 4-minute response ring — monitor growth load
+270,P-0167,B-05-06,Residential,17,3.11,4-MIN,0.0,99.8,100.0,FS-02,485.1,0,Covered: 4-minute response ring — monitor growth load
+271,P-0113,B-04-02,Residential,16,3.14,4-MIN,26.1,100.0,100.0,EMS-03,331.8,0,Covered: 4-minute response ring — monitor growth load
+272,P-0175,B-06-01,Residential,16,3.14,4-MIN,0.0,70.8,100.0,EMS-03,563.7,0,Covered: 4-minute response ring — monitor growth load
+273,P-0109,B-04-01,Residential,14,2.07,4-MIN,38.1,100.0,100.0,EMS-03,312.4,1,Covered: 4-minute response ring — monitor growth load
+274,P-0147,B-05-02,Residential,14,2.06,4-MIN,5.9,100.0,100.0,EMS-03,358.0,1,Covered: 4-minute response ring — monitor growth load
+275,P-0164,B-05-05,Residential,14,2.1,4-MIN,0.0,100.0,100.0,FS-02,382.1,0,Covered: 4-minute response ring — monitor growth load
+276,P-0077,B-03-01,Residential,14,2.07,4-MIN,0.0,94.2,100.0,EMS-03,537.1,0,Covered: 4-minute response ring — monitor growth load
+277,P-0217,B-07-04,Residential,14,3.12,4-MIN,0.0,60.8,100.0,FS-02,579.6,1,Covered: 4-minute response ring — monitor growth load
+278,P-0120,B-04-03,Residential,13,2.09,4-MIN,19.8,100.0,100.0,FS-01,331.6,0,Covered: 4-minute response ring — monitor growth load
+279,P-0144,B-05-02,Residential,13,2.06,4-MIN,19.6,100.0,100.0,EMS-03,349.8,1,Covered: 4-minute response ring — monitor growth load
+280,P-0116,B-04-02,Residential,13,3.14,4-MIN,13.9,100.0,100.0,EMS-03,357.5,1,Covered: 4-minute response ring — monitor growth load
+281,P-0141,B-05-01,Residential,13,3.12,4-MIN,7.2,100.0,100.0,EMS-03,376.3,0,Covered: 4-minute response ring — monitor growth load
+282,P-0048,B-02-02,Residential,13,3.15,4-MIN,0.0,99.7,100.0,FS-01,486.2,0,Covered: 4-minute response ring — monitor growth load
+283,P-0187,B-06-04,Residential,13,3.14,4-MIN,0.0,64.6,100.0,FS-02,572.8,1,Covered: 4-minute response ring — monitor growth load
+284,P-0087,B-03-04,Residential,12,2.06,4-MIN,0.0,100.0,100.0,FS-01,421.6,0,Covered: 4-minute response ring — monitor growth load
+285,P-0179,B-06-02,Residential,12,3.14,4-MIN,0.0,87.1,100.0,EMS-03,534.9,1,Covered: 4-minute response ring — monitor growth load
+286,P-0090,B-03-04,Residential,12,2.08,4-MIN,0.0,78.6,100.0,FS-01,548.8,1,Covered: 4-minute response ring — monitor growth load
+287,P-0051,B-02-03,Residential,11,2.09,4-MIN,0.0,100.0,100.0,FS-01,501.9,1,Covered: 4-minute response ring — monitor growth load
+288,P-0227,B-07-06,Residential,10,2.09,4-MIN,0.1,100.0,100.0,FS-02,397.0,0,Covered: 4-minute response ring — monitor growth load
+289,P-0151,B-05-03,Residential,10,2.04,4-MIN,0.0,52.4,100.0,EMS-03,594.7,0,Covered: 4-minute response ring — monitor growth load
+290,P-0188,B-06-04,Residential,9,3.16,4-MIN,0.4,100.0,100.0,FS-02,407.6,0,Covered: 4-minute response ring — monitor growth load
+291,P-0189,B-06-04,Residential,9,3.14,4-MIN,0.0,82.2,100.0,FS-02,540.4,0,Covered: 4-minute response ring — monitor growth load
+292,P-0163,B-05-05,Residential,8,2.06,4-MIN,0.0,100.0,100.0,FS-02,405.0,0,Covered: 4-minute response ring — monitor growth load
+293,P-0225,B-07-06,Residential,7,2.07,4-MIN,36.5,100.0,100.0,FS-02,316.0,1,Covered: 4-minute response ring — monitor growth load
+294,P-0224,B-07-05,Residential,6,3.15,4-MIN,0.0,100.0,100.0,FS-02,392.0,0,Covered: 4-minute response ring — monitor growth load
+295,P-0150,B-05-03,Residential,6,2.08,4-MIN,0.0,51.1,100.0,FS-01,596.2,1,Covered: 4-minute response ring — monitor growth load
+296,P-0092,B-03-04,Commercial,4,2.07,4-MIN,0.0,83.2,100.0,FS-01,539.9,1,Covered: 4-minute response ring — monitor growth load
+297,P-0078,B-03-01,Commercial,2,2.07,4-MIN,0.0,100.0,100.0,EMS-03,484.1,0,Covered: 4-minute response ring — monitor growth load
+298,P-0053,B-02-03,Commercial,1,2.1,4-MIN,0.0,100.0,100.0,FS-01,382.1,1,Covered: 4-minute response ring — monitor growth load
+299,P-0125,B-04-04,Commercial,1,3.14,4-MIN,0.0,89.5,100.0,FS-01,531.0,1,Covered: 4-minute response ring — monitor growth load
+300,P-0080,B-03-02,Civic,0,3.15,4-MIN,31.0,100.0,100.0,FS-01,322.0,0,Covered: 4-minute response ring — monitor growth load
+301,P-0054,B-02-03,Vacant,0,2.08,4-MIN,0.0,100.0,100.0,FS-01,405.3,1,Covered: 4-minute response ring — monitor growth load
+302,P-0223,B-07-05,Vacant,0,3.13,4-MIN,0.0,100.0,100.0,FS-02,414.2,0,Covered: 4-minute response ring — monitor growth load
+303,P-0123,B-04-04,Civic,0,3.15,4-MIN,0.0,100.0,100.0,FS-01,417.4,0,Covered: 4-minute response ring — monitor growth load
+304,P-0121,B-04-03,Vacant,0,2.08,4-MIN,0.0,100.0,100.0,FS-01,422.1,0,Covered: 4-minute response ring — monitor growth load
+305,P-0122,B-04-03,Civic,0,2.07,4-MIN,0.0,100.0,100.0,FS-01,442.4,0,Covered: 4-minute response ring — monitor growth load
+306,P-0226,B-07-06,Civic,0,2.07,4-MIN,0.0,100.0,100.0,FS-02,475.2,0,Covered: 4-minute response ring — monitor growth load
+307,P-0162,B-05-05,Vacant,0,2.08,4-MIN,0.0,100.0,100.0,FS-02,501.5,0,Covered: 4-minute response ring — monitor growth load
+308,P-0059,B-02-04,Vacant,0,2.07,4-MIN,0.0,96.5,100.0,FS-01,523.1,0,Covered: 4-minute response ring — monitor growth load
+309,P-0149,B-05-03,Vacant,0,2.07,4-MIN,0.0,88.4,100.0,EMS-03,565.8,0,Covered: 4-minute response ring — monitor growth load
+310,P-0139,B-05-01,Residential,24,3.1,2-MIN,69.1,100.0,100.0,EMS-03,263.9,1,Covered: 2-minute response ring — maintain service
+311,P-0194,B-06-05,Residential,23,3.15,2-MIN,100.0,100.0,100.0,FS-02,40.9,1,Covered: 2-minute response ring — maintain service
+312,P-0086,B-03-03,Residential,23,3.14,2-MIN,100.0,100.0,100.0,FS-01,139.5,0,Covered: 2-minute response ring — maintain service
+313,P-0082,B-03-02,Residential,23,3.13,2-MIN,70.3,100.0,100.0,FS-01,259.7,0,Covered: 2-minute response ring — maintain service
+314,P-0083,B-03-03,Residential,21,3.14,2-MIN,99.8,100.0,100.0,FS-01,193.9,1,Covered: 2-minute response ring — maintain service
+315,P-0115,B-04-02,Residential,21,3.14,2-MIN,98.9,100.0,100.0,EMS-03,193.9,1,Covered: 2-minute response ring — maintain service
+316,P-0110,B-04-01,Residential,19,2.04,2-MIN,100.0,100.0,100.0,EMS-03,208.7,0,Covered: 2-minute response ring — maintain service
+317,P-0142,B-05-01,Residential,18,3.13,2-MIN,50.0,100.0,100.0,EMS-03,295.4,1,Covered: 2-minute response ring — maintain service
+318,P-0145,B-05-02,Residential,16,2.07,2-MIN,81.9,100.0,100.0,EMS-03,256.6,1,Covered: 2-minute response ring — maintain service
+319,P-0193,B-06-05,Residential,15,3.13,2-MIN,100.0,100.0,100.0,FS-02,140.7,1,Covered: 2-minute response ring — maintain service
+320,P-0118,B-04-03,Residential,14,2.08,2-MIN,95.3,100.0,100.0,FS-01,228.2,0,Covered: 2-minute response ring — maintain service
+321,P-0140,B-05-01,Residential,13,3.15,2-MIN,100.0,100.0,100.0,EMS-03,125.1,1,Covered: 2-minute response ring — maintain service
+322,P-0191,B-06-05,Residential,12,3.15,2-MIN,86.6,100.0,100.0,FS-02,236.5,0,Covered: 2-minute response ring — maintain service
+323,P-0111,B-04-01,Residential,10,2.09,2-MIN,76.6,100.0,100.0,EMS-03,252.6,1,Covered: 2-minute response ring — maintain service
+324,P-0112,B-04-01,Residential,9,2.07,2-MIN,100.0,100.0,100.0,EMS-03,100.3,1,Covered: 2-minute response ring — maintain service
+325,P-0117,B-04-03,Residential,9,2.07,2-MIN,100.0,100.0,100.0,FS-01,185.4,0,Covered: 2-minute response ring — maintain service
+326,P-0221,B-07-05,Commercial,3,3.15,2-MIN,77.5,100.0,100.0,FS-02,252.2,1,Covered: 2-minute response ring — maintain service
+327,P-0143,B-05-02,Commercial,1,2.07,2-MIN,100.0,100.0,100.0,EMS-03,179.6,1,Covered: 2-minute response ring — maintain service
+328,P-0085,B-03-03,Civic,0,3.14,2-MIN,100.0,100.0,100.0,FS-01,41.8,0,Covered: 2-minute response ring — maintain service
+329,P-0192,B-06-05,Civic,0,3.09,2-MIN,99.8,100.0,100.0,FS-02,194.3,1,Covered: 2-minute response ring — maintain service
+330,P-0222,B-07-05,Vacant,0,3.12,2-MIN,96.6,100.0,100.0,FS-02,213.4,1,Covered: 2-minute response ring — maintain service
+331,P-0084,B-03-03,Vacant,0,3.1,2-MIN,87.0,100.0,100.0,FS-01,236.4,1,Covered: 2-minute response ring — maintain service
+332,P-0197,B-06-06,Vacant,0,3.13,2-MIN,70.3,100.0,100.0,FS-02,259.8,1,Covered: 2-minute response ring — maintain service

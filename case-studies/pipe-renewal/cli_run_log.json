@@ -1,0 +1,58 @@
+{
+  "qgis_cli": "/Users/charlesdenzelsegovia/.local/bin/qgis-pp-cli",
+  "input_segments": 292,
+  "input_critical_facilities": 16,
+  "input_parcels": 268,
+  "total_pipeline_sec": 32.76,
+  "steps": [
+    {
+      "label": "Buffer Critical Facilities (150 m protection zone, dissolved)",
+      "cmd": "qgis-pp-cli run native:buffer INPUT=/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/pipe-renewal/data/critical_facilities.geojson DISTANCE=150 SEGMENTS=24 END_CAP_STYLE=0 JOIN_STYLE=0 DISSOLVE=true OUTPUT=/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/pipe-renewal/after/critical_buffer_150m.gpkg",
+      "returncode": 0,
+      "elapsed_sec": 14.29,
+      "stdout": "OUTPUT               /Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/pipe-renewal/after/critical_buffer_150m.gpkg",
+      "stderr": ""
+    },
+    {
+      "label": "Intersect Water Mains x 150 m Critical Zone",
+      "cmd": "qgis-pp-cli run native:intersection INPUT=/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/pipe-renewal/data/water_mains.geojson OVERLAY=/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/pipe-renewal/after/critical_buffer_150m.gpkg OUTPUT=/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/pipe-renewal/after/mains_critical_zone.gpkg",
+      "returncode": 0,
+      "elapsed_sec": 4.6,
+      "stdout": "OUTPUT               /Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/pipe-renewal/after/mains_critical_zone.gpkg",
+      "stderr": ""
+    },
+    {
+      "label": "Field Calculator: pipe length_m ($length)",
+      "cmd": "qgis-pp-cli run native:fieldcalculator INPUT=/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/pipe-renewal/data/water_mains.geojson FORMULA=$length FIELD_NAME=length_m FIELD_TYPE=0 FIELD_LENGTH=12 FIELD_PRECISION=1 OUTPUT=/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/pipe-renewal/after/water_mains_length.gpkg",
+      "returncode": 0,
+      "elapsed_sec": 4.06,
+      "stdout": "OUTPUT               /Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/pipe-renewal/after/water_mains_length.gpkg",
+      "stderr": ""
+    },
+    {
+      "label": "Field Calculator: pipe age_yr (2026 - install_year)",
+      "cmd": "qgis-pp-cli run native:fieldcalculator INPUT=/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/pipe-renewal/after/water_mains_length.gpkg FORMULA=2026 - \"install_year\" FIELD_NAME=age_yr FIELD_TYPE=0 FIELD_LENGTH=4 FIELD_PRECISION=0 OUTPUT=/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/pipe-renewal/after/water_mains_age.gpkg",
+      "returncode": 0,
+      "elapsed_sec": 5.39,
+      "stdout": "OUTPUT               /Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/pipe-renewal/after/water_mains_age.gpkg",
+      "stderr": ""
+    },
+    {
+      "label": "Intersect Parcels x 150 m Critical Zone",
+      "cmd": "qgis-pp-cli run native:intersection INPUT=/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/pipe-renewal/data/parcels.geojson OVERLAY=/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/pipe-renewal/after/critical_buffer_150m.gpkg OUTPUT=/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/pipe-renewal/after/parcels_critical_zone.gpkg",
+      "returncode": 0,
+      "elapsed_sec": 4.41,
+      "stdout": "OUTPUT               /Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/pipe-renewal/after/parcels_critical_zone.gpkg",
+      "stderr": ""
+    }
+  ],
+  "report_step": {
+    "label": "Run PyQGIS scoring: risk score, P1-P4 tiers, ranked CSV, styled maps, A4 PDF, metrics.json",
+    "cmd": "qgis-pp-cli py script render_qgis_report.py",
+    "returncode": 0,
+    "elapsed_sec": 4.28,
+    "stdout": "PYQGIS_DONE {\"qgis_version\": \"4.4.0-Auckland\", \"study_area\": \"Cedar Hollow Water District (EPSG:3857, 4.8 km x 3.0 km synthetic service area)\", \"data_note\": \"Synthetic-but-realistic demo dataset (not a real utility)\", \"total_segments\": 292, \"total_network_km\": 93.83, \"total_breaks_5yr\": 77, \"avg_age_yr_km_weighted\": 33.3, \"critical_facilities\": 16, \"segments_in_critical_zone\": 40, \"tier_thresholds\": {\"P1\": 55, \"P2\": 40, \"P3\": 25}, \"priority_tiers\": {\"P1\": {\"segments\": 19, \"km\": 6.02, \"pct_network\": 6.4, \"est_cost_usd\": 3327455}, \"P2\": {\"segments\": 33, \"km\": 10.6, \"pct_network\": 11.3, \"est_cost_usd\": 6587112}, \"P3\": {\"segments\": 53, \"km\": 17.36, \"pct_network\": 18.5, \"est_cost_usd\": 11897941}, \"P4\": {\"segments\": 187, \"km\": 59.84, \"pct_network\": 63.8, \"est_cost_usd\": 42741934}}, \"top_priority_segments\": 19, \"top_priority_km\": 6.02, \"top_priority_pct_network\": 6.4, \"top_priority_cost_usd\": 3327455, \"total_renewal_cost_usd\": 64554442, \"total_pipeline_sec\": 32.76, \"pyqgis_render_sec\": 1.68, \"total_runtime_sec\": 34.44, \"outputs\": {\"csv\": \"/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/pipe-renewal/after/pipe_renewal_register.csv\", \"gpkg\": \"/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/pipe-renewal/after/pipe_renewal_scored.gpkg\", \"qgs\": \"/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/pipe-renewal/after/pipe_renewal.qgs\", \"pdf\": \"/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/pipe-renewal/after/pipe-renewal_report.pdf\", \"before_png\": \"/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/pipe-renewal/after/before_raw_network.png\", \"after_png\": \"/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/pipe-renewal/after/after_renewal_priority.png\", \"layout_png\": \"/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/pipe-renewal/after/after_report_layout.png\"}}",
+    "stderr": "/Applications/QGIS-final-4_4_0.app/Contents/Frameworks/lib/python3.12/site-packages/pyproj/__init__.py:96: UserWarning: Valid PROJ data directory not found. Either set the path using the environmental variable PROJ_DATA (PROJ 9.1+) | PROJ_LIB (PROJ<9.1) or with `pyproj.datadir.set_data_dir`.\n  warnings.warn(str(err))\nqt.qpa.fonts: Populating font family aliases took 83 ms. Replace uses of missing font family \"Open Sans\" with one that exists to avoid this cost. \nWarning 3: Cannot find tms_NZTM2000.json (GDAL_DATA is not defined)\n/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/pipe-renewal/render_qgis_report.py:486: DeprecationWarning: QgsLayoutItemLegend.setAutoUpdateModel() is deprecated: Since 4.0. Use setSyncMode() instead.\n  legend.setAutoUpdateModel(False)\n/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/pipe-renewal/render_qgis_report.py:494: DeprecationWarning: QgsLayoutItemLegend.setStyleFont() is deprecated: Since 3.40. Use QgsLegendStyle.setTextFormat() from style() instead.\n  legend.setStyleFont(QgsLegendStyle.Title, QFont(\"Helvetica Neue\", 8, QFont.Weight.Bold))\n/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/pipe-renewal/render_qgis_report.py:495: DeprecationWarning: QgsLayoutItemLegend.setStyleFont() is deprecated: Since 3.40. Use QgsLegendStyle.setTextFormat() from style() instead.\n  legend.setStyleFont(QgsLegendStyle.Subgroup, QFont(\"Helvetica Neue\", 7))\n/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/pipe-renewal/render_qgis_report.py:496: DeprecationWarning: QgsLayoutItemLegend.setStyleFont() is deprecated: Since 3.40. Use QgsLegendStyle.setTextFormat() from style() instead.\n  legend.setStyleFont(QgsLegendStyle.SymbolLabel, QFont(\"Helvetica Neue\", 7))\n/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/pipe-renewal/render_qgis_report.py:540: DeprecationWarning: QgsLayoutItemScaleBar.setFillColor() is deprecated: Since 3.40. Use setFillSymbol() instead.\n  scalebar.setFillColor(QColor(\"#0EA5E9\"))\n/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/pipe-renewal/render_qgis_report.py:541: DeprecationWarning: QgsLayoutItemScaleBar.setFillColor2() is deprecated: Since 3.40. Use setAlternateFillSymbol() instead.\n  scalebar.setFillColor2(QColor(\"#E2E8F0\"))\n/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/pipe-renewal/render_qgis_report.py:542: DeprecationWarning: QgsLayoutItemScaleBar.setLineColor() is deprecated: Since 3.40. Use setLineSymbol() instead.\n  scalebar.setLineColor(QColor(\"#0B1220\"))\nERROR 6: The PNG driver does not support update access to existing datasets."
+  },
+  "total_runtime_sec": 34.44
+}

@@ -1,0 +1,38 @@
+{
+  "input_parcels": 126,
+  "total_pipeline_sec": 30.19,
+  "steps": [
+    {
+      "label": "Dissolve Parcels by Owner (same-owner holdings)",
+      "cmd": "qgis-pp-cli run native:dissolve INPUT=/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/land-assembly/data/parcels.geojson FIELD=owner_id OUTPUT=/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/land-assembly/after/same_owner_holdings.gpkg",
+      "returncode": 0,
+      "elapsed_sec": 7.19,
+      "stdout": "OUTPUT               /Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/land-assembly/after/same_owner_holdings.gpkg",
+      "stderr": ""
+    },
+    {
+      "label": "Extract Vacant Parcels (assembly candidates)",
+      "cmd": "qgis-pp-cli run native:extractbyexpression INPUT=/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/land-assembly/data/parcels.geojson EXPRESSION=\"vacant\" = 1 OUTPUT=/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/land-assembly/after/vacant_parcels.gpkg",
+      "returncode": 0,
+      "elapsed_sec": 7.58,
+      "stdout": "OUTPUT               /Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/land-assembly/after/vacant_parcels.gpkg",
+      "stderr": ""
+    },
+    {
+      "label": "Buffer Vacant Parcels 1m (adjacency tolerance)",
+      "cmd": "qgis-pp-cli run native:buffer INPUT=/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/land-assembly/after/vacant_parcels.gpkg DISTANCE=1 SEGMENTS=1 END_CAP_STYLE=2 JOIN_STYLE=2 OUTPUT=/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/land-assembly/after/vacant_buffer_1m.gpkg",
+      "returncode": 0,
+      "elapsed_sec": 7.69,
+      "stdout": "OUTPUT               /Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/land-assembly/after/vacant_buffer_1m.gpkg",
+      "stderr": ""
+    },
+    {
+      "label": "Spatial Join Adjacency (buffer-intersect pairs)",
+      "cmd": "qgis-pp-cli run native:joinattributesbylocation INPUT=/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/land-assembly/after/vacant_buffer_1m.gpkg JOIN=/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/land-assembly/after/vacant_parcels.gpkg PREDICATE=0 METHOD=0 PREFIX=adj_ OUTPUT=/Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/land-assembly/after/vacant_adjacency_pairs.gpkg",
+      "returncode": 0,
+      "elapsed_sec": 7.73,
+      "stdout": "JOINED_COUNT         165\nOUTPUT               /Users/charlesdenzelsegovia/.hermes/cache/scratch/qgis-batch2/land-assembly/after/vacant_adjacency_pairs.gpkg",
+      "stderr": ""
+    }
+  ]
+}
