@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>QGIS Automation Lab — automated GIS pipelines</title>
+<meta name="description" content="Headless QGIS 4 + PyQGIS automation: flood-zone parcel screening, solar site suitability, parcel atlases, utility corridor conflicts and drainage analysis — finished map layouts and PDF reports in seconds. Free sample run.">
+<style>
+:root{--bg:#0b1220;--panel:#0f1b2d;--panel2:#111f33;--line:#1e3a5f;--cy:#38bdf8;--gr:#34d399;--am:#f59e0b;--rd:#ef4444;--tx:#e2e8f0;--mut:#94a3b8}
+*{box-sizing:border-box}
+body{margin:0;background:#0b1220;color:#e2e8f0;font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+a{color:#38bdf8}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+header.hero{background:#0f1b2d;border-bottom:1px solid #1e3a5f;padding:26px 0 30px}
+.hero-grid{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
+.brand{display:flex;gap:14px;align-items:center}
+.brand img{width:64px;height:64px;border-radius:14px}
+h1{font-size:34px;margin:0;letter-spacing:.2px}
+.sub{color:#94a3b8;margin:4px 0 0}
+.badges{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.badge{border:1px solid #38bdf8;color:#38bdf8;border-radius:999px;padding:3px 12px;font-size:13px;font-weight:600}
+.badge.g{border-color:#34d399;color:#34d399}
+.badge.a{border-color:#f59e0b;color:#f59e0b}
+section{padding:44px 0;border-bottom:1px solid #16283f}
+h2{font-size:26px;margin:0 0 6px}
+.lede{color:#94a3b8;margin:0 0 22px;max-width:860px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.card{background:#0f1b2d;border:1px solid #1e3a5f;border-radius:14px;padding:18px}
+.card h3{margin:0 0 8px;font-size:18px}
+.card p{margin:0;color:#cbd5e1;font-size:14.5px}
+.case{background:#0f1b2d;border:1px solid #1e3a5f;border-radius:16px;padding:22px;margin-bottom:24px}
+.case h3{margin:0 0 4px;font-size:23px}
+.case .meta{color:#94a3b8;font-size:14px;margin:0 0 14px}
+.case .runtime{color:#34d399;font-weight:700}
+.case-grid{display:grid;grid-template-columns:minmax(280px,420px) 1fr;gap:20px;align-items:start}
+@media(max-width:900px){.case-grid{grid-template-columns:1fr}}
+video{width:100%;border-radius:12px;border:1px solid #1e3a5f;background:#000}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 12px}
+.chip{background:#111f33;border:1px solid #1e3a5f;border-radius:8px;padding:5px 10px;font-size:13px;color:#cbd5e1}
+ul.deliv{margin:6px 0 12px;padding-left:18px;color:#cbd5e1;font-size:14.5px}
+.files{display:flex;flex-wrap:wrap;gap:8px;font-size:13.5px}
+.files a{background:#0b1729;border:1px solid #1e3a5f;border-radius:8px;padding:4px 10px;text-decoration:none}
+.cta{background:linear-gradient(135deg,#0f2a44,#0e1b2e);border:1px solid #38bdf8;border-radius:16px;padding:26px;display:flex;gap:24px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+.cta h2{margin:0 0 6px}
+.cta p{margin:0;color:#cbd5e1;max-width:640px}
+.btn{display:inline-block;background:#38bdf8;color:#08111e;font-weight:700;border-radius:10px;padding:12px 20px;text-decoration:none}
+footer{padding:26px 0;color:#94a3b8;font-size:14px}
+code{background:#111f33;border:1px solid #1e3a5f;border-radius:6px;padding:1px 6px;font-size:13px;word-break:break-all}
+</style>
+
+<link rel="canonical" href="https://selrach84.github.io/qgis-automation-lab/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="QGIS Automation Lab">
+<meta property="og:title" content="QGIS Automation Lab — automated GIS pipelines">
+<meta property="og:description" content="Headless QGIS 4 + PyQGIS automation: flood-zone parcel screening, solar site suitability, parcel atlases, utility corridors and drainage analysis — map layout PDFs and CSV reports in seconds. Free sample run.">
+<meta property="og:image" content="https://selrach84.github.io/qgis-automation-lab/brand/channel_banner.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="QGIS Automation Lab — automated GIS pipelines">
+<meta name="twitter:description" content="Headless QGIS 4 + PyQGIS automation: flood-zone parcel screening, solar site suitability, parcel atlases, utility corridors and drainage analysis — map layout PDFs and CSV reports in seconds. Free sample run.">
+<meta name="twitter:image" content="https://selrach84.github.io/qgis-automation-lab/brand/channel_banner.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://selrach84.github.io/qgis-automation-lab/#org", "name": "QGIS Automation Lab", "description": "Headless QGIS 4 + PyQGIS geoprocessing pipelines: flood-zone parcel screening, solar site suitability, parcel atlases, utility corridor conflict screening and drainage analysis, delivered as map layout PDFs, CSVs and GeoPackages.", "url": "https://selrach84.github.io/qgis-automation-lab/", "logo": "https://selrach84.github.io/qgis-automation-lab/brand/channel_logo.png", "sameAs": ["https://www.youtube.com/@QGISAutomationLab"], "email": "csegovai3409702@gmail.com"}, {"@type": "ItemList", "name": "QGIS Automation Lab case studies", "itemListElement": [{"@type": "ListItem", "position": 1, "url": "https://youtu.be/_kC2b9mzKRo", "name": "Automated Flood-Zone Parcel Screening in 9.6 Seconds (QGIS CLI + PyQGIS)"}, {"@type": "ListItem", "position": 2, "url": "https://youtu.be/kQG3JYkVcwU", "name": "Automated Solar Site Suitability Screening in QGIS 4 (60 parcels, 54.7 MW)"}, {"@type": "ListItem", "position": 3, "url": "https://youtu.be/CXOmXCQgi8o", "name": "Automated Parcel Atlas — 80 parcels to 15 print-ready QGIS sheets"}, {"@type": "ListItem", "position": 4, "url": "https://youtu.be/96OJeGtUNSY", "name": "Automated Utility Corridor Conflict Screening in 28.9 Seconds"}, {"@type": "ListItem", "position": 5, "url": "https://youtu.be/1faQTlHiho4", "name": "Automated Drainage Analysis — watershed, streams and culvert risk"}, {"@type": "ListItem", "position": 6, "url": "https://www.youtube.com/shorts/1IeUC-S3MQM", "name": "4 Major Real-World Applications of GIS — automated in seconds"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can QGIS geoprocessing run without opening the desktop app?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. qgis-pp-cli wraps qgis_process and PyQGIS, so buffering, intersecting, spatial joins, slope and flow analysis and print-layout export all run headless from one command line."}}, {"@type": "Question", "name": "How fast is an automated QGIS parcel screening?", "acceptedAnswer": {"@type": "Answer", "text": "In the QGIS Automation Lab demos, 114 parcels were flood-screened in 9.6 seconds, 60 parcels were scored for solar suitability in 33.8 seconds, 80 parcels became a 15-page parcel atlas in 39 seconds, and a 2.45 km corridor was conflict-screened in 28.9 seconds — versus roughly 4-6 hours of manual desktop GIS work."}}, {"@type": "Question", "name": "What deliverables does a QGIS Automation Lab run produce?", "acceptedAnswer": {"@type": "Answer", "text": "A print-ready A4 map layout PDF, a ranked CSV report, a clean GeoPackage, an editable QGIS project (.qgs), a 1920x1080 map PNG and the exact CLI command log with timings."}}, {"@type": "Question", "name": "Is there a free sample run?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Send one sample dataset (parcel polygons, DEM or corridor line) and get a screened map layout plus CSV report back at no cost. Fixed-price packages start at a sample price of $280 per study area."}}]}]}</script>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div class="brand">
+      <img src="brand/channel_logo.png" alt="QGIS Automation Lab logo">
+      <div>
+        <h1>QGIS Automation Lab</h1>
+        <p class="sub">Turn hours of manual GIS into 10-second automated reports — real qgis-pp-cli + PyQGIS runs on free public-style data.</p>
+        <p class="sub"><a href="services.html">Sample services (4 fixed-price packages) →</a> &nbsp;·&nbsp; <a href="https://www.youtube.com/shorts/1IeUC-S3MQM">Watch the Short ↗</a></p>
+      </div>
+    </div>
+    <div class="badges">
+      <span class="badge">QGIS 4.4 CLI</span>
+      <span class="badge g">PyQGIS</span>
+      <span class="badge a">Batch PDF &amp; CSV</span>
+      <span class="badge g">Before / After proof</span>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+
+<section id="what">
+  <h2>What this lab does</h2>
+  <p class="lede">One niche: repeatable, headless QGIS geoprocessing that turns raw parcel, DEM and utility layers into client-ready outputs — ranked CSVs, print-ready A4 map layouts, GeoPackages and editable QGIS projects — without clicking through the desktop GUI.</p>
+  <div class="grid">
+    <div class="card"><h3>Fixed-price outputs</h3><p>One map layout PDF + ranked CSV register + clean GeoPackage + editable QGIS project. Scope agreed up front, price fixed per package, delivered as files.</p></div>
+    <div class="card"><h3>Before / After evidence</h3><p>Every case study starts from raw free public-style layers (parcels, DEM, utilities, roads) and ends with a finished, print-ready map and metrics computed by the pipeline itself.</p></div>
+    <div class="card"><h3>Speed over raw code</h3><p>The CLI does the work: buffers, intersects, spatial joins, slope and flow analysis, layout export. Every run is timed and the command log ships with the deliverable.</p></div>
+  </div>
+</section>
+
+<section id="case-studies">
+  <h2>Flagship case studies</h2>
+  <p class="lede">Five before/after runs, each recorded from the real CLI workflow with the finished map layout and PDF report shown as proof. Watch the 30–60 second capture, then open the full PDF report linked beside it.</p>
+
+<article class="case" id="flood-screening">
+  <h3>Flood-Zone Parcel Screening</h3>
+  <p class="meta">114 parcels scored, mapped and exported in 9.6 seconds &nbsp;·&nbsp; <span class="runtime">runtime 9.6 s</span> &nbsp;·&nbsp; rendered natively in QGIS 4.4.0</p>
+  <div class="case-grid">
+    <div>
+      <video controls preload="metadata" poster="case-studies/flood-screening/thumbnail.png">
+        <source src="case-studies/flood-screening/flood-screening_demo.mp4" type="video/mp4">
+      </video>
+    </div>
+    <div>
+      <div class="chips"><span class="chip">114 parcels screened</span><span class="chip">46 high risk (Zone AE) - $32.57M exposed</span><span class="chip">41 moderate (Zone X500) - $22.84M</span><span class="chip">District exposure $69.47M</span></div>
+      <strong>Deliverables</strong>
+      <ul class="deliv"><li>Print-ready A4 map layout PDF</li><li>Ranked CSV risk register</li><li>Styled GeoPackage + editable QGIS project</li><li>High-res PNG map</li></ul>
+      <div class="files"><a href="case-studies/flood-screening/flood-screening_report.pdf">Report PDF</a><a href="case-studies/flood-screening/before.png">Before PNG</a><a href="case-studies/flood-screening/parcel_risk_report.csv">CSV</a><a href="case-studies/flood-screening/parcels_screened.gpkg">GeoPackage</a><a href="case-studies/flood-screening/after.png">After PNG</a><a href="case-studies/flood-screening/flood-screening_demo.mp4">Video MP4</a><a href="case-studies/flood-screening/metrics.json">metrics.json</a><a href="case-studies/flood-screening/cli_run_log.json">cli_run_log.json</a></div>
+    </div>
+  </div>
+</article>
+<article class="case" id="solar-suitability">
+  <h3>Solar Site Suitability Screening</h3>
+  <p class="meta">60 candidate parcels -&gt; 15 Tier-A sites (54.7 MW) in 33.8 seconds &nbsp;·&nbsp; <span class="runtime">runtime 33.8 s</span> &nbsp;·&nbsp; rendered natively in QGIS 4.4.0</p>
+  <div class="case-grid">
+    <div>
+      <video controls preload="metadata" poster="case-studies/solar-suitability/thumbnail.png">
+        <source src="case-studies/solar-suitability/solar-suitability_demo.mp4" type="video/mp4">
+      </video>
+    </div>
+    <div>
+      <div class="chips"><span class="chip">60 parcels screened</span><span class="chip">15 suitable (Tier A) - 156.2 ha usable</span><span class="chip">54.7 MW capacity estimate @ 0.35 MW/ha</span><span class="chip">Avg Tier-A slope 1.9 deg</span></div>
+      <strong>Deliverables</strong>
+      <ul class="deliv"><li>Suitability map layout PDF</li><li>Ranked suitability CSV</li><li>Screened parcels GeoPackage</li><li>Slope / buffer layers</li></ul>
+      <div class="files"><a href="case-studies/solar-suitability/solar-suitability_report.pdf">Report PDF</a><a href="case-studies/solar-suitability/before.png">Before PNG</a><a href="case-studies/solar-suitability/parcel_suitability_ranked.csv">CSV</a><a href="case-studies/solar-suitability/after.png">After PNG</a><a href="case-studies/solar-suitability/solar-suitability_demo.mp4">Video MP4</a><a href="case-studies/solar-suitability/metrics.json">metrics.json</a><a href="case-studies/solar-suitability/cli_run_log.json">cli_run_log.json</a></div>
+    </div>
+  </div>
+</article>
+<article class="case" id="parcel-atlas">
+  <h3>Parcel Atlas</h3>
+  <p class="meta">80 parcels -&gt; 15 print-ready atlas sheets in 39.4 seconds &nbsp;·&nbsp; <span class="runtime">runtime 39.4 s</span> &nbsp;·&nbsp; rendered natively in QGIS 4.4.0</p>
+  <div class="case-grid">
+    <div>
+      <video controls preload="metadata" poster="case-studies/parcel-atlas/thumbnail.png">
+        <source src="case-studies/parcel-atlas/parcel-atlas_demo.mp4" type="video/mp4">
+      </video>
+    </div>
+    <div>
+      <div class="chips"><span class="chip">80 parcels zoned across 4 districts</span><span class="chip">15 featured atlas sheets (15 PDF pages)</span><span class="chip">Total lot area 371,721 sqm</span><span class="chip">76.1% avg buildable retention</span></div>
+      <strong>Deliverables</strong>
+      <ul class="deliv"><li>15-page atlas PDF (one featured parcel per sheet)</li><li>Zoning + setback + abutter ring GeoPackages</li><li>Coverage layer + editable QGIS project</li></ul>
+      <div class="files"><a href="case-studies/parcel-atlas/parcel-atlas_report.pdf">Report PDF</a><a href="case-studies/parcel-atlas/before.png">Before PNG</a><a href="case-studies/parcel-atlas/after.png">After PNG</a><a href="case-studies/parcel-atlas/parcel-atlas_demo.mp4">Video MP4</a><a href="case-studies/parcel-atlas/metrics.json">metrics.json</a><a href="case-studies/parcel-atlas/cli_run_log.json">cli_run_log.json</a></div>
+    </div>
+  </div>
+</article>
+<article class="case" id="utility-corridors">
+  <h3>Utility Corridor Conflict Screening</h3>
+  <p class="meta">2.45 km corridor, 90 parcels, 11 utility crossings in 28.9 seconds &nbsp;·&nbsp; <span class="runtime">runtime 28.9 s</span> &nbsp;·&nbsp; rendered natively in QGIS 4.4.0</p>
+  <div class="case-grid">
+    <div>
+      <video controls preload="metadata" poster="case-studies/utility-corridors/thumbnail.png">
+        <source src="case-studies/utility-corridors/utility-corridors_demo.mp4" type="video/mp4">
+      </video>
+    </div>
+    <div>
+      <div class="chips"><span class="chip">12 parcels crossed by the 28 m ROW ($9.57M assessed)</span><span class="chip">24 parcels touched by the 60 m safety corridor ($22.65M)</span><span class="chip">11 utility crossings (Sewer 4, Power 4, Gas 3)</span><span class="chip">14 constraint conflicts (9 trees, 5 culverts), 6 inside the ROW</span></div>
+      <strong>Deliverables</strong>
+      <ul class="deliv"><li>Corridor conflict map layout PDF</li><li>Per-parcel conflict register CSV</li><li>Crossing + impact GeoPackages</li><li>Editable QGIS project</li></ul>
+      <div class="files"><a href="case-studies/utility-corridors/utility-corridors_report.pdf">Report PDF</a><a href="case-studies/utility-corridors/before.png">Before PNG</a><a href="case-studies/utility-corridors/corridor_conflict_register.csv">CSV</a><a href="case-studies/utility-corridors/after.png">After PNG</a><a href="case-studies/utility-corridors/utility-corridors_demo.mp4">Video MP4</a><a href="case-studies/utility-corridors/metrics.json">metrics.json</a><a href="case-studies/utility-corridors/cli_run_log.json">cli_run_log.json</a></div>
+    </div>
+  </div>
+</article>
+<article class="case" id="drainage-analysis">
+  <h3>Drainage &amp; Culvert Risk Analysis</h3>
+  <p class="meta">18.2 km2 watershed, 38 km of streams, 16 road crossings in 28.2 seconds &nbsp;·&nbsp; <span class="runtime">runtime 28.2 s</span> &nbsp;·&nbsp; rendered natively in QGIS 4.4.0</p>
+  <div class="case-grid">
+    <div>
+      <video controls preload="metadata" poster="case-studies/drainage-analysis/thumbnail.png">
+        <source src="case-studies/drainage-analysis/drainage_demo.mp4" type="video/mp4">
+      </video>
+    </div>
+    <div>
+      <div class="chips"><span class="chip">Watershed 18.19 km2 (116,430 DEM cells)</span><span class="chip">Drainage length 38.02 km (2,501 stream cells)</span><span class="chip">26.0% of watershed steeper than 15 deg</span><span class="chip">16 stream-road crossings, 7 flagged at-risk</span></div>
+      <strong>Deliverables</strong>
+      <ul class="deliv"><li>Drainage layout PDF (before/after, legend, KPI table)</li><li>Streams + watershed polygon GeoPackages</li><li>Stream-road crossing layer</li><li>Editable QGIS project</li></ul>
+      <div class="files"><a href="case-studies/drainage-analysis/drainage-analysis_report.pdf">Report PDF</a><a href="case-studies/drainage-analysis/before.png">Before PNG</a><a href="case-studies/drainage-analysis/after.png">After PNG</a><a href="case-studies/drainage-analysis/drainage_demo.mp4">Video MP4</a><a href="case-studies/drainage-analysis/metrics.json">metrics.json</a><a href="case-studies/drainage-analysis/cli_run_log.json">cli_run_log.json</a></div>
+    </div>
+  </div>
+</article>
+</section>
+
+<section id="sample-run">
+  <div class="cta">
+    <div>
+      <h2>Free sample run</h2>
+      <p>Send one sample dataset (parcel polygons / DEM / corridor line) and get a screened map layout + CSV report back at no cost. If it is useful, the same pipeline runs on your full project at a fixed price.</p>
+    </div>
+    <a class="btn" href="mailto:csegovai3409702@gmail.com?subject=QGIS%20Automation%20Lab%20-%20free%20sample%20run">Request a free sample run</a>
+  </div>
+</section>
+
+<section id="walkthrough">
+  <h2>Complete walkthrough</h2>
+  <p class="lede">This page is the complete walkthrough — one link to share:</p>
+  <p><code>https://selrach84.github.io/qgis-automation-lab/</code></p>
+  <p class="lede">Each case study folder holds its video, thumbnail, report PDF, before/after maps, metrics and the exact CLI command log (see <code>cli_run_log.json</code> in each folder).</p>
+</section>
+
+<footer>
+  <div class="wrap" style="padding:0">
+    QGIS Automation Lab · headless QGIS 4.4.0 + PyQGIS pipelines · contact csegovai3409702@gmail.com
+  </div>
+</footer>
+</div>
+</body>
+</html>

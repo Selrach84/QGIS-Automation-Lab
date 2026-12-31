@@ -1,0 +1,33 @@
+{
+  "title": "Automated Drainage Analysis \u2014 QGIS 4.4 + qgis-pp-cli (Watershed, Streams & Culvert Risk)",
+  "description": "A raw 480 x 300 elevation model (12.5 m, 22.5 km2) becomes a complete drainage and stream-crossing risk package in one automated qgis-pp-cli + PyQGIS run.\n\nKPIs (computed, not estimated):\n- Watershed area: 18.192 km2 (delineated from pour point OUT-01)\n- Drainage length: 38.02 km of streams (flow accumulation >= 600 cells = 0.0938 km2)\n- Steep slope >= 15 deg: 26.0% of the watershed (max 30.28 deg)\n- Stream-road crossings: 16 total, 7 at-risk (contributing area >= 1.0 km2 AND road slope at crossing >= 10 deg)\n- End-to-end runtime: 28.19 s\n\nDeliverables:\n- after/drainage_report.pdf \u2014 A4 landscape layout: title block, legend, scale bar, north arrow, KPI table, BEFORE inset\n- after/before_raw_dem.png \u2014 1920x1080 raw DEM hillshade + raw inputs\n- after/after_drainage_map.png \u2014 1920x1080 styled slope classes, flow accumulation, streams, watershed, crossings\n- after/metrics.json + after/cli_run_log.json \u2014 every KPI and every qgis-pp-cli command with timings\n- streams.gpkg, watershed_polys.gpkg, stream_road_crossings.gpkg, drainage_analysis.qgs \u2014 reusable GIS layers\n\nFREE SAMPLE RUN: send a sample elevation or access-road dataset and get your first drainage map + report.\n\nCopy & paste this local file URI to view the complete walkthrough:\nfile:///Users/charlesdenzelsegovia/projects/qgis-automation-lab/index.html",
+  "tags": [
+    "QGIS",
+    "qgis-pp-cli",
+    "PyQGIS",
+    "hydrology",
+    "drainage analysis",
+    "watershed",
+    "flow accumulation",
+    "D8 flow direction",
+    "stream crossings",
+    "GIS automation",
+    "QGIS print layout",
+    "slope analysis"
+  ],
+  "thumbnail": "/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-watershed-demo/drainage_thumbnail.png",
+  "video": "/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-watershed-demo/drainage_demo.mp4",
+  "duration_sec": 55.42,
+  "runtime_sec": 28.19,
+  "kpis": {
+    "watershed_area_km2": 18.192,
+    "drainage_length_km": 38.02,
+    "steep_slope_pct": 26.0,
+    "mean_slope_deg": 11.47,
+    "max_slope_deg": 30.28,
+    "stream_road_crossings": 16,
+    "at_risk_crossings": 7,
+    "stream_threshold_km2": 0.0938,
+    "runtime_sec": 28.19
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "input_parcels": 80,
+  "featured_parcels": 15,
+  "total_pipeline_sec": 11.16,
+  "steps": [
+    {
+      "label": "Spatial Join: Assign Zoning to Parcels",
+      "cmd": "qgis-pp-cli run native:joinattributesbylocation INPUT=/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-atlas-demo/data/parcels_raw.geojson JOIN=/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-atlas-demo/data/zoning_districts.geojson PREDICATE=0 METHOD=2 DISCARD_NONMATCHING=false OUTPUT=/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-atlas-demo/after/parcels_zoned.gpkg",
+      "returncode": 0,
+      "elapsed_sec": 2.32,
+      "stdout": "JOINED_COUNT         80\nOUTPUT               /Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-atlas-demo/after/parcels_zoned.gpkg",
+      "stderr": ""
+    },
+    {
+      "label": "Extract 15 Featured Atlas Parcels",
+      "cmd": "qgis-pp-cli run native:extractbyattribute INPUT=/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-atlas-demo/after/parcels_zoned.gpkg FIELD=is_featured OPERATOR=0 VALUE=1 OUTPUT=/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-atlas-demo/after/featured_parcels.gpkg",
+      "returncode": 0,
+      "elapsed_sec": 2.27,
+      "stdout": "OUTPUT               /Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-atlas-demo/after/featured_parcels.gpkg",
+      "stderr": ""
+    },
+    {
+      "label": "Compute Parcel Centroids (15 Featured)",
+      "cmd": "qgis-pp-cli run native:centroids INPUT=/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-atlas-demo/after/featured_parcels.gpkg ALL_PARTS=false OUTPUT=/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-atlas-demo/after/featured_centroids.gpkg",
+      "returncode": 0,
+      "elapsed_sec": 2.18,
+      "stdout": "OUTPUT               /Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-atlas-demo/after/featured_centroids.gpkg",
+      "stderr": ""
+    },
+    {
+      "label": "Buffer 35m Abutter Context Rings",
+      "cmd": "qgis-pp-cli run native:buffer INPUT=/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-atlas-demo/after/featured_parcels.gpkg DISTANCE=35 SEGMENTS=24 END_CAP_STYLE=0 JOIN_STYLE=0 DISSOLVE=false OUTPUT=/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-atlas-demo/after/abutter_rings_35m.gpkg",
+      "returncode": 0,
+      "elapsed_sec": 2.17,
+      "stdout": "OUTPUT               /Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-atlas-demo/after/abutter_rings_35m.gpkg",
+      "stderr": ""
+    },
+    {
+      "label": "Buffer Zoning Setback Envelopes (Data-Defined)",
+      "cmd": "qgis-pp-cli run native:buffer INPUT=/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-atlas-demo/after/featured_parcels.gpkg DISTANCE=field:neg_setback_m SEGMENTS=8 END_CAP_STYLE=2 JOIN_STYLE=1 MITER_LIMIT=2 DISSOLVE=false OUTPUT=/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-atlas-demo/after/setback_envelopes.gpkg",
+      "returncode": 0,
+      "elapsed_sec": 2.22,
+      "stdout": "OUTPUT               /Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-atlas-demo/after/setback_envelopes.gpkg",
+      "stderr": ""
+    },
+    {
+      "label": "Export 15-Sheet Atlas PDF (qgis-pp-cli project atlas)",
+      "cmd": "qgis-pp-cli project atlas /Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-atlas-demo/after/parcel_atlas.qgs --layout Parcel Atlas --format pdf --out /Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-atlas-demo/after/parcel-atlas_report.pdf --yes",
+      "returncode": 0,
+      "elapsed_sec": 23.36,
+      "stdout": "Parcel Atlas -> /Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-atlas-demo/after/parcel-atlas_report.pdf (5830808 bytes)",
+      "stderr": ""
+    }
+  ],
+  "atlas_export_sec": 23.36
+}

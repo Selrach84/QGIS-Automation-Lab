@@ -1,0 +1,53 @@
+{
+  "title": "Automated Parcel Atlas \u2014 80 Parcels to 15 Print-Ready QGIS Sheets in 39 Seconds",
+  "description": "80 municipal parcels spatially joined to 4 zoning districts, 15 featured development lots paginated into a print-ready 15-page A4 landscape atlas PDF \u2014 in 39.36 seconds with qgis-pp-cli + PyQGIS (QGIS 4.4.0-Auckland).\n\nKPIs (all computed from real GeoPackage geometry):\n\u2022 80 parcels zoned (371,721.5 sqm) \u2014 R-1 74,066.8 sqm (16), R-2 71,630.5 sqm (16), MU-1 151,652.6 sqm (32), C-2 74,372.0 sqm (16)\n\u2022 15 featured atlas sheets = 15 PDF pages (one per featured parcel)\n\u2022 Setback envelopes 53,792.7 sqm, 76.1% avg buildable retention; 35m abutter rings 273,540.1 sqm; avg lot coverage 53.3%\n\u2022 Runtime 39.36 s = 11.16 s qgis-pp-cli pipeline + 4.84 s PyQGIS render + 23.36 s atlas PDF export\n\nDeliverables:\n- /Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-atlas-demo/after/parcel-atlas_report.pdf \u2014 15-page A4 landscape atlas (title block, zoning label, parcel KPI table, legend, scale bar, north arrow, setback envelope + abutter ring per sheet)\n- /Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-atlas-demo/after/before_raw_parcels.png and /Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-atlas-demo/after/after_zoning_atlas.png \u2014 1920x1080 before/after maps\n- /Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-atlas-demo/after/atlas_coverage.gpkg, parcels_zoned.gpkg, featured_parcels.gpkg, abutter_rings_35m.gpkg, setback_envelopes.gpkg\n- /Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-atlas-demo/after/parcel_atlas.qgs \u2014 QGIS 4 project with live atlas layout\n- /Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-atlas-demo/after/metrics.json and /Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-atlas-demo/after/cli_run_log.json \u2014 computed KPIs and full command log\n\nFREE SAMPLE RUN: send a sample parcel file and get your first atlas sheets + map PDF back at no cost.\n\nCopy & paste this local file URI to view the complete walkthrough:\nfile:///Users/charlesdenzelsegovia/projects/qgis-automation-lab/index.html\n\nDemo note: synthetic municipal cadastre dataset generated for portfolio showcase; no real client data.\n",
+  "tags": [
+    "qgis",
+    "pyqgis",
+    "qgis automation",
+    "gis automation",
+    "parcel atlas",
+    "cadastral mapping",
+    "zoning",
+    "setback envelope",
+    "map layout",
+    "pdf atlas",
+    "qgis-pp-cli",
+    "geospatial",
+    "municipal gis",
+    "cartography",
+    "before and after"
+  ],
+  "thumbnail": "/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-atlas-demo/parcel-atlas_thumbnail.png",
+  "video": "/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-atlas-demo/parcel-atlas_demo.mp4",
+  "duration_sec": 56.01,
+  "runtime_sec": 39.36,
+  "kpis": {
+    "total_parcels": 80,
+    "featured_parcels": 15,
+    "atlas_pdf_pages": 15,
+    "zoning_districts": 4,
+    "total_lot_area_sqm": 371721.5,
+    "zoning_area_sqm": {
+      "C-2": 74372.0,
+      "MU-1": 151652.6,
+      "R-1": 74066.8,
+      "R-2": 71630.5
+    },
+    "zoning_parcel_count": {
+      "C-2": 16,
+      "MU-1": 32,
+      "R-1": 16,
+      "R-2": 16
+    },
+    "featured_lot_area_sqm": 70556.4,
+    "setback_envelope_area_sqm": 53792.7,
+    "avg_buildable_retention_pct": 76.1,
+    "abutter_ring_area_sqm": 273540.1,
+    "avg_lot_coverage_pct": 53.3,
+    "pipeline_sec": 11.16,
+    "pyqgis_render_sec": 4.84,
+    "atlas_export_sec": 23.36,
+    "total_runtime_sec": 39.36
+  }
+}

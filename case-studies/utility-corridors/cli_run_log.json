@@ -1,0 +1,74 @@
+{
+  "qgis_cli": "/Users/charlesdenzelsegovia/.local/bin/qgis-pp-cli",
+  "corridor_length_m": 2448.9,
+  "input_utilities": 14,
+  "input_parcels": 90,
+  "input_constraints": 24,
+  "total_pipeline_sec": 15.05,
+  "steps": [
+    {
+      "label": "Buffer 14m ROW Corridor (28m total width)",
+      "cmd": "qgis-pp-cli run native:buffer INPUT=/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-corridor-demo/data/proposed_corridor.geojson DISTANCE=14 SEGMENTS=16 END_CAP_STYLE=1 JOIN_STYLE=0 DISSOLVE=true OUTPUT=/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-corridor-demo/after/row_buffer_14m.gpkg",
+      "returncode": 0,
+      "elapsed_sec": 2.27,
+      "stdout": "OUTPUT               /Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-corridor-demo/after/row_buffer_14m.gpkg",
+      "stderr": ""
+    },
+    {
+      "label": "Buffer 30m Safety & Protection Zone (60m total)",
+      "cmd": "qgis-pp-cli run native:buffer INPUT=/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-corridor-demo/data/proposed_corridor.geojson DISTANCE=30 SEGMENTS=16 END_CAP_STYLE=1 JOIN_STYLE=0 DISSOLVE=true OUTPUT=/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-corridor-demo/after/safety_buffer_30m.gpkg",
+      "returncode": 0,
+      "elapsed_sec": 2.2,
+      "stdout": "OUTPUT               /Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-corridor-demo/after/safety_buffer_30m.gpkg",
+      "stderr": ""
+    },
+    {
+      "label": "Line Intersections: Corridor x Existing Utilities",
+      "cmd": "qgis-pp-cli run native:lineintersections INPUT=/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-corridor-demo/data/proposed_corridor.geojson INTERSECT=/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-corridor-demo/data/existing_utilities.geojson INTERSECT_FIELDS_PREFIX=utl_ OUTPUT=/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-corridor-demo/after/utility_crossings.gpkg",
+      "returncode": 0,
+      "elapsed_sec": 2.17,
+      "stdout": "OUTPUT               /Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-corridor-demo/after/utility_crossings.gpkg",
+      "stderr": ""
+    },
+    {
+      "label": "Clip Existing Utilities to 30m Safety Zone",
+      "cmd": "qgis-pp-cli run native:clip INPUT=/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-corridor-demo/data/existing_utilities.geojson OVERLAY=/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-corridor-demo/after/safety_buffer_30m.gpkg OUTPUT=/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-corridor-demo/after/utilities_clipped_safety.gpkg",
+      "returncode": 0,
+      "elapsed_sec": 2.19,
+      "stdout": "OUTPUT               /Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-corridor-demo/after/utilities_clipped_safety.gpkg",
+      "stderr": ""
+    },
+    {
+      "label": "Clip Protected Trees & Culverts to 30m Safety Zone",
+      "cmd": "qgis-pp-cli run native:clip INPUT=/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-corridor-demo/data/constraints_points.geojson OVERLAY=/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-corridor-demo/after/safety_buffer_30m.gpkg OUTPUT=/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-corridor-demo/after/constraints_clipped_safety.gpkg",
+      "returncode": 0,
+      "elapsed_sec": 2.15,
+      "stdout": "OUTPUT               /Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-corridor-demo/after/constraints_clipped_safety.gpkg",
+      "stderr": ""
+    },
+    {
+      "label": "Intersect 90 Parcels x 14m ROW Corridor",
+      "cmd": "qgis-pp-cli run native:intersection INPUT=/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-corridor-demo/data/parcels_raw.geojson OVERLAY=/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-corridor-demo/after/row_buffer_14m.gpkg OUTPUT=/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-corridor-demo/after/parcels_row_intersect.gpkg",
+      "returncode": 0,
+      "elapsed_sec": 2.08,
+      "stdout": "OUTPUT               /Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-corridor-demo/after/parcels_row_intersect.gpkg",
+      "stderr": ""
+    },
+    {
+      "label": "Intersect 90 Parcels x 30m Safety Zone",
+      "cmd": "qgis-pp-cli run native:intersection INPUT=/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-corridor-demo/data/parcels_raw.geojson OVERLAY=/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-corridor-demo/after/safety_buffer_30m.gpkg OUTPUT=/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-corridor-demo/after/parcels_safety_intersect.gpkg",
+      "returncode": 0,
+      "elapsed_sec": 1.98,
+      "stdout": "OUTPUT               /Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-corridor-demo/after/parcels_safety_intersect.gpkg",
+      "stderr": ""
+    }
+  ],
+  "report_step": {
+    "label": "Run PyQGIS report: KPIs, styled before/after PNGs, A4 layout PDF, metrics.json",
+    "cmd": "qgis-pp-cli py script render_qgis_report.py",
+    "returncode": 0,
+    "elapsed_sec": 13.84,
+    "stdout": "PYQGIS_DONE {   \"qgis_version\": \"4.4.0-Auckland\",   \"corridor_id\": \"TRK-2026-A\",   \"corridor_name\": \"West-East Fiber & Water Trunkline\",   \"corridor_length_m\": 2448.9,   \"row_width_m\": 28,   \"safety_width_m\": 60,   \"total_parcels\": 90,   \"parcels_crossed_by_row\": 12,   \"parcels_touched_by_safety\": 24,   \"parcels_safety_edge_only\": 12,   \"parcels_unaffected\": 66,   \"utility_crossings\": 11,   \"utility_crossings_by_type\": {     \"Sewer\": 4,     \"Gas\": 3,     \"Power\": 4   },   \"utilities_in_safety_zone\": 12,   \"constraint_conflicts\": 14,   \"constraint_conflicts_in_row\": 6,   \"constraints_by_kind\": {     \"Protected Tree\": 9,     \"Culvert\": 5   },   \"row_easement_area_sqm\": 8357.2,   \"safety_zone_area_sqm\": 52285.5,   \"row_buffer_area_sqm\": 68569.7,   \"safety_buffer_area_sqm\": 146935.0,   \"row_assessed_value_usd\": 9570000,   \"safety_assessed_value_usd\": 22645000,   \"total_assessed_value_usd\": 78211000,   \"pyqgis_render_sec\": 4.67,   \"outputs\": {     \"gpkg\": \"/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-corridor-demo/after/parcels_corridor_impact.gpkg\",     \"csv\": \"/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-corridor-demo/after/corridor_conflict_register.csv\",     \"pdf\": \"/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-corridor-demo/after/utility-corridors_report.pdf\",     \"before_png\": \"/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-corridor-demo/after/before_raw_corridor.png\",     \"after_png\": \"/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-corridor-demo/after/after_corridor_impact.png\",     \"after_layout_png\": \"/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-corridor-demo/after/after_corridor_layout.png\"   } }",
+    "stderr": ""
+  }
+}

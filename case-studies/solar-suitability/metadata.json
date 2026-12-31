@@ -1,0 +1,28 @@
+{
+  "title": "Automated Solar Site Suitability Screening in QGIS 4 \u2014 60 Parcels Screened in Seconds",
+  "description": "Solar Site Suitability & Slope Screening \u2014 built with QGIS 4.4.0, qgis-pp-cli and PyQGIS.\n\nKPIs (real computed results):\n- 60 candidate parcels screened; 15 suitable (Tier A), 9 conditional, 36 excluded\n- 156.2 ha usable (<=5 deg slope pixels) -> 54.7 MW estimated capacity @ 0.35 MW/ha\n- Average slope on suitable parcels: 1.9 deg; study area 35.4% <=5 deg\n- Total runtime: 33.81 sec (28.0 sec qgis-pp-cli pipeline + 5.81 sec PyQGIS render)\n\nDeliverables: solar_report.pdf (A4 landscape layout with legend, scale bar, north arrow, KPI table), before/after_*.png maps, parcel_suitability_ranked.csv, parcels_screened.gpkg, solar_screening.qgs, metrics.json, cli_run_log.json.\n\nFREE SAMPLE RUN: send a sample parcel file and get your first screened map + CSV report.\n\nCopy & paste this local file URI to view the complete walkthrough:\nfile:///Users/charlesdenzelsegovia/projects/qgis-automation-lab/index.html",
+  "tags": [
+    "QGIS",
+    "PyQGIS",
+    "solar",
+    "site suitability",
+    "GIS automation",
+    "slope analysis",
+    "GeoPackage",
+    "qgis-pp-cli"
+  ],
+  "thumbnail": "/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-solar-demo/solar_thumbnail.png",
+  "video": "/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-solar-demo/solar_demo.mp4",
+  "duration_sec": 56.24,
+  "runtime_sec": 33.81,
+  "kpis": {
+    "parcels_screened": 60,
+    "suitable_parcels": 15,
+    "conditional_parcels": 9,
+    "excluded_parcels": 36,
+    "usable_area_ha": 156.2,
+    "total_mw_estimate": 54.7,
+    "avg_slope_suitable_deg": 1.9,
+    "total_runtime_sec": 33.81
+  }
+}

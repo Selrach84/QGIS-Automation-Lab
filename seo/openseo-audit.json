@@ -1,0 +1,44 @@
+{
+  "origin": "https://qgis-automation-lab.local",
+  "offline": true,
+  "inputs": {
+    "/Users/charlesdenzelsegovia/projects/qgis-automation-lab/index.html": "9d987973e84b3ae5e7db63975b9af7f8506042f9ea7685e3db10e6050ec68219",
+    "/Users/charlesdenzelsegovia/projects/qgis-automation-lab/services.html": "a8f1f92a3d7775f457210a935f3580abe0ec4ef33e875d8bfbbceedbe05e5ed2"
+  },
+  "pages": [
+    {
+      "path": "/",
+      "words": 725,
+      "title": "QGIS Automation Lab — automated GIS pipelines",
+      "description": "Headless QGIS 4 + PyQGIS automation: flood-zone parcel screening, solar site suitability, parcel atlases, utility corridor conflicts and drainage analysis — finished map layouts and PDF reports in seconds. Free sample run.",
+      "h1": "QGIS Automation Lab",
+      "issues": [],
+      "external_hosts": [
+        "www.youtube.com"
+      ]
+    },
+    {
+      "path": "/services.html",
+      "words": 599,
+      "title": "Sample Services — QGIS Automation Lab",
+      "description": "Four fixed-price QGIS automation services modelled on the 4 major real-world applications of GIS: urban planning & infrastructure, environmental & disaster management, precision agriculture, logistics & supply chain.",
+      "h1": "Sample Services",
+      "issues": [],
+      "external_hosts": [
+        "www.youtube.com"
+      ]
+    }
+  ],
+  "keywords": {
+    "distinct": 0,
+    "matched": 0,
+    "basis": "Saved suggestions only. Exact normalized metadata coverage, no volume or demand estimates.",
+    "rows": []
+  },
+  "rank_research": {
+    "status": "unavailable"
+  },
+  "backlinks": {
+    "status": "unavailable"
+  }
+}

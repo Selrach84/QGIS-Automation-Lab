@@ -1,0 +1,38 @@
+{
+  "input_parcels": 114,
+  "total_pipeline_sec": 8.64,
+  "steps": [
+    {
+      "label": "Buffer 100-yr Floodplain (Zone AE, 110m)",
+      "cmd": "qgis-pp-cli run native:buffer INPUT=/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-flood-demo/data/river_centerline.geojson DISTANCE=110 SEGMENTS=16 END_CAP_STYLE=0 JOIN_STYLE=0 DISSOLVE=true OUTPUT=/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-flood-demo/after/flood_zone_ae.gpkg",
+      "returncode": 0,
+      "elapsed_sec": 2.21,
+      "stdout": "OUTPUT               /Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-flood-demo/after/flood_zone_ae.gpkg",
+      "stderr": ""
+    },
+    {
+      "label": "Buffer 500-yr Floodplain (Zone X500, 235m)",
+      "cmd": "qgis-pp-cli run native:buffer INPUT=/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-flood-demo/data/river_centerline.geojson DISTANCE=235 SEGMENTS=16 END_CAP_STYLE=0 JOIN_STYLE=0 DISSOLVE=true OUTPUT=/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-flood-demo/after/flood_zone_x500.gpkg",
+      "returncode": 0,
+      "elapsed_sec": 2.15,
+      "stdout": "OUTPUT               /Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-flood-demo/after/flood_zone_x500.gpkg",
+      "stderr": ""
+    },
+    {
+      "label": "Intersect Parcels x Zone AE (100-yr)",
+      "cmd": "qgis-pp-cli run native:intersection INPUT=/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-flood-demo/data/parcels_raw.geojson OVERLAY=/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-flood-demo/after/flood_zone_ae.gpkg OUTPUT=/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-flood-demo/after/intersect_ae.gpkg",
+      "returncode": 0,
+      "elapsed_sec": 2.15,
+      "stdout": "OUTPUT               /Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-flood-demo/after/intersect_ae.gpkg",
+      "stderr": ""
+    },
+    {
+      "label": "Intersect Parcels x Zone X500 (500-yr)",
+      "cmd": "qgis-pp-cli run native:intersection INPUT=/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-flood-demo/data/parcels_raw.geojson OVERLAY=/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-flood-demo/after/flood_zone_x500.gpkg OUTPUT=/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-flood-demo/after/intersect_x500.gpkg",
+      "returncode": 0,
+      "elapsed_sec": 2.13,
+      "stdout": "OUTPUT               /Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-flood-demo/after/intersect_x500.gpkg",
+      "stderr": ""
+    }
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "slug": "drainage-analysis",
+  "qgis_version": "4.4.0-Auckland",
+  "dem_pixels": [
+    480,
+    300
+  ],
+  "resolution_m": 12.5,
+  "domain_area_km2": 22.5,
+  "elevation_min_m": 118.0,
+  "elevation_max_m": 833.2,
+  "relief_m": 715.2,
+  "watershed_area_km2": 18.192,
+  "pour_point_contributing_km2": 18.1921875,
+  "drainage_length_km": 38.02,
+  "stream_threshold_cells": 600,
+  "stream_threshold_km2": 0.0938,
+  "stream_cells": 2501,
+  "stream_links": 104,
+  "mean_slope_deg": 11.47,
+  "max_slope_deg": 30.28,
+  "steep_slope_pct": 26.0,
+  "slope_class_cells": {
+    "1": 13529,
+    "2": 72638,
+    "3": 29242,
+    "4": 1021
+  },
+  "stream_road_crossings": 16,
+  "major_crossings_ge_1km2": 13,
+  "at_risk_crossings": 7,
+  "at_risk_rule": "contributing area >= 1.0 km2 AND road slope at crossing >= 10 deg",
+  "steepest_road": {
+    "road_id": "RD-02",
+    "name": "Upper Ridge Access Rd",
+    "class": "Collector",
+    "length_km": 5.75,
+    "mean_slope_deg": 13.0,
+    "max_slope_deg": 26.7,
+    "length_above_15deg_km": 2.29,
+    "steep_km": 2.29
+  },
+  "road_stats": [
+    {
+      "road_id": "RD-01",
+      "name": "Lower Valley Highway",
+      "class": "Arterial",
+      "length_km": 5.84,
+      "mean_slope_deg": 8.84,
+      "max_slope_deg": 18.98,
+      "length_above_15deg_km": 0.0
+    },
+    {
+      "road_id": "RD-02",
+      "name": "Upper Ridge Access Rd",
+      "class": "Collector",
+      "length_km": 5.75,
+      "mean_slope_deg": 13.0,
+      "max_slope_deg": 26.7,
+      "length_above_15deg_km": 2.29
+    },
+    {
+      "road_id": "RD-03",
+      "name": "West Creek Connector",
+      "class": "Local",
+      "length_km": 3.4,
+      "mean_slope_deg": 12.76,
+      "max_slope_deg": 27.76,
+      "length_above_15deg_km": 0.77
+    }
+  ],
+  "crossings": [
+    {
+      "road_id": "RD-03",
+      "road_name": "West Creek Connector",
+      "stream_id": 6,
+      "contributing_area_km2": 0.81,
+      "road_slope_at_crossing_deg": 12.1,
+      "at_risk": false
+    },
+    {
+      "road_id": "RD-03",
+      "road_name": "West Creek Connector",
+      "stream_id": 17,
+      "contributing_area_km2": 1.84,
+      "road_slope_at_crossing_deg": 17.8,
+      "at_risk": true
+    },
+    {
+      "road_id": "RD-02",
+      "road_name": "Upper Ridge Access Rd",
+      "stream_id": 27,
+      "contributing_area_km2": 0.36,
+      "road_slope_at_crossing_deg": 7.1,
+      "at_risk": false
+    },
+    {
+      "road_id": "RD-02",
+      "road_name": "Upper Ridge Access Rd",
+      "stream_id": 27,
+      "contributing_area_km2": 0.36,
+      "road_slope_at_crossing_deg": 5.4,
+      "at_risk": false
+    },
+    {
+      "road_id": "RD-02",
+      "road_name": "Upper Ridge Access Rd",
+      "stream_id": 30,
+      "contributing_area_km2": 1.93,
+      "road_slope_at_crossing_deg": 12.1,
+      "at_risk": true
+    },
+    {
+      "road_id": "RD-02",
+      "road_name": "Upper Ridge Access Rd",
+      "stream_id": 31,
+      "contributing_area_km2": 1.93,
+      "road_slope_at_crossing_deg": 0.0,
+      "at_risk": false
+    },
+    {
+      "road_id": "RD-02",
+      "road_name": "Upper Ridge Access Rd",
+      "stream_id": 34,
+      "contributing_area_km2": 3.87,
+      "road_slope_at_crossing_deg": 18.6,
+      "at_risk": true
+    },
+    {
+      "road_id": "RD-03",
+      "road_name": "West Creek Connector",
+      "stream_id": 57,
+      "contributing_area_km2": 2.83,
+      "road_slope_at_crossing_deg": 13.8,
+      "at_risk": true
+    },
+    {
+      "road_id": "RD-01",
+      "road_name": "Lower Valley Highway",
+      "stream_id": 61,
+      "contributing_area_km2": 17.58,
+      "road_slope_at_crossing_deg": 9.9,
+      "at_risk": false
+    },
+    {
+      "road_id": "RD-03",
+      "road_name": "West Creek Connector",
+      "stream_id": 62,
+      "contributing_area_km2": 3.03,
+      "road_slope_at_crossing_deg": 13.0,
+      "at_risk": true
+    },
+    {
+      "road_id": "RD-03",
+      "road_name": "West Creek Connector",
+      "stream_id": 68,
+      "contributing_area_km2": 2.83,
+      "road_slope_at_crossing_deg": 9.7,
+      "at_risk": false
+    },
+    {
+      "road_id": "RD-01",
+      "road_name": "Lower Valley Highway",
+      "stream_id": 72,
+      "contributing_area_km2": 17.84,
+      "road_slope_at_crossing_deg": 11.9,
+      "at_risk": true
+    },
+    {
+      "road_id": "RD-01",
+      "road_name": "Lower Valley Highway",
+      "stream_id": 77,
+      "contributing_area_km2": 16.99,
+      "road_slope_at_crossing_deg": 17.0,
+      "at_risk": true
+    },
+    {
+      "road_id": "RD-01",
+      "road_name": "Lower Valley Highway",
+      "stream_id": 80,
+      "contributing_area_km2": 16.8,
+      "road_slope_at_crossing_deg": 0.0,
+      "at_risk": false
+    },
+    {
+      "road_id": "RD-01",
+      "road_name": "Lower Valley Highway",
+      "stream_id": 81,
+      "contributing_area_km2": 16.55,
+      "road_slope_at_crossing_deg": 0.0,
+      "at_risk": false
+    },
+    {
+      "road_id": "RD-03",
+      "road_name": "West Creek Connector",
+      "stream_id": 87,
+      "contributing_area_km2": 1.5,
+      "road_slope_at_crossing_deg": 9.0,
+      "at_risk": false
+    }
+  ],
+  "pipeline_sec": 25.59,
+  "pyqgis_render_sec": 2.6,
+  "total_runtime_sec": 28.19,
+  "outputs": {
+    "pdf": "/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-watershed-demo/after/drainage_report.pdf",
+    "before_png": "/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-watershed-demo/after/before_raw_dem.png",
+    "after_png": "/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-watershed-demo/after/after_drainage_map.png",
+    "layout_png": "/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-watershed-demo/after/after_drainage_layout.png",
+    "qgs": "/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-watershed-demo/after/drainage_analysis.qgs"
+  }
+}

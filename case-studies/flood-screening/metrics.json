@@ -1,0 +1,20 @@
+{
+  "qgis_version": "4.4.0-Auckland",
+  "total_parcels": 114,
+  "high_risk": 46,
+  "moderate_risk": 41,
+  "clear": 27,
+  "high_exposure_usd": 32567000,
+  "moderate_exposure_usd": 22839000,
+  "total_exposure_usd": 69473000,
+  "pyqgis_render_sec": 0.96,
+  "outputs": {
+    "csv": "/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-flood-demo/after/parcel_risk_report.csv",
+    "gpkg": "/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-flood-demo/after/parcels_screened.gpkg",
+    "qgs": "/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-flood-demo/after/flood_screening.qgs",
+    "pdf": "/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-flood-demo/after/flood_screening_report.pdf",
+    "before_png": "/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-flood-demo/after/before_raw_parcels.png",
+    "after_png": "/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-flood-demo/after/after_risk_map.png",
+    "after_raw_png": "/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-flood-demo/after/after_risk_map_raw.png"
+  }
+}

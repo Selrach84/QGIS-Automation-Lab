@@ -1,0 +1,44 @@
+{
+  "slug": "flood-screening",
+  "title": "Automated Flood-Zone Parcel Screening in 9.6 Seconds | QGIS CLI + PyQGIS (Before & After)",
+  "description": "Flood-zone parcel screening on 114 parcels - scored, mapped, and exported to PDF + CSV + GeoPackage in 9.6 seconds with headless QGIS 4 (qgis-pp-cli + PyQGIS). No GUI clicking.\n\nBEFORE: raw municipal parcel polygons, road lines and a meandering river channel. An analyst normally spends 4-6 hours buffering flood zones, intersecting every lot and laying out a report.\nAFTER: every parcel colour-coded by risk tier, high-risk lots labelled, and an executive print-ready PDF map generated automatically.\n\nRESULTS (synthetic demo district, real geoprocessing):\n- 114 parcels screened\n- 46 high risk (100-yr Zone AE) - $32,567,000 assessed exposure\n- 41 moderate (500-yr Zone X500) - $22,839,000\n- 27 clear - total district exposure $69,473,000\n- Runtime: 8.64 s geoprocessing + 0.96 s PyQGIS map render = 9.6 s total\n  (buffer 110 m and 235 m -> intersect parcels -> score -> PyQGIS layout -> PDF/PNG/CSV/GPKG)\n\nDELIVERABLES INCLUDED:\n- flood_screening_report.pdf - print-ready executive map layout (legend, scale bar, KPI table)\n- parcel_risk_report.csv - ranked table with % flooded and action tier\n- parcels_screened.gpkg - clean GeoPackage for any GIS\n- flood_screening.qgs - fully styled editable QGIS project\n- after_risk_map.png - high-res map graphic for decks and permits\n\nFREE SAMPLE RUN: send one sample parcel/DEM dataset and get a screened map + CSV report back at no cost. Fixed-price outputs.\n\nCopy & paste this local file URI into your browser to view the complete walkthrough:\nfile:///Users/charlesdenzelsegovia/projects/qgis-automation-lab/index.html\n\n#QGIS #PyQGIS #GIS #FloodZone #Automation #GeoPackage",
+  "tags": [
+    "qgis automation",
+    "qgis cli",
+    "pyqgis",
+    "qgis_process",
+    "gis automation",
+    "flood zone",
+    "flood risk screening",
+    "parcel screening",
+    "floodplain mapping",
+    "geoprocessing",
+    "geopackage",
+    "qgis print layout",
+    "batch gis",
+    "gis portfolio",
+    "qgis python"
+  ],
+  "privacy": "unlisted",
+  "category": "Science & Technology",
+  "video": "/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-flood-demo/portfolio_flood_screening_demo.mp4",
+  "thumbnail": "/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-flood-demo/flood_thumbnail.png",
+  "duration_sec": 85.3,
+  "runtime_sec": 9.6,
+  "kpis": {
+    "parcels": 114,
+    "high_risk": 46,
+    "moderate": 41,
+    "clear": 27,
+    "high_exposure_usd": 32567000,
+    "moderate_exposure_usd": 22839000,
+    "total_exposure_usd": 69473000,
+    "pipeline_sec": 8.64
+  },
+  "local_file_uri": "file:///Users/charlesdenzelsegovia/projects/qgis-automation-lab/index.html",
+  "runtime_breakdown": {
+    "pipeline_sec": 8.64,
+    "pyqgis_render_sec": 0.96,
+    "total_sec": 9.6
+  }
+}

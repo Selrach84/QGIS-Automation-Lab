@@ -1,0 +1,27 @@
+{
+  "qgis_version": "4.4.0-Auckland",
+  "study_area": "Highland Valley Solar Corridor (EPSG:3857, 4.2 km x 2.6 km, 10 m DEM)",
+  "total_parcels": 60,
+  "suitable_parcels": 15,
+  "conditional_parcels": 9,
+  "excluded_parcels": 36,
+  "total_area_ha": 635.0,
+  "suitable_area_ha": 156.5,
+  "usable_area_ha": 156.2,
+  "mw_per_ha": 0.35,
+  "total_mw_estimate": 54.7,
+  "avg_slope_suitable_deg": 1.9,
+  "pct_area_le5_deg": 35.4,
+  "total_pipeline_sec": 28.0,
+  "pyqgis_render_sec": 5.81,
+  "total_runtime_sec": 33.81,
+  "outputs": {
+    "csv": "/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-solar-demo/after/parcel_suitability_ranked.csv",
+    "gpkg": "/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-solar-demo/after/parcels_screened.gpkg",
+    "qgs": "/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-solar-demo/after/solar_screening.qgs",
+    "pdf": "/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-solar-demo/after/solar_report.pdf",
+    "before_png": "/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-solar-demo/after/before_raw_parcels.png",
+    "after_png": "/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-solar-demo/after/after_suitability_map.png",
+    "after_raw_png": "/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-solar-demo/after/after_suitability_map_raw.png"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "title": "Automated Utility Corridor Conflict Screening in 28.9 Seconds — QGIS 4 + PyQGIS (Case Study 04)",
+  "description": "Automated Utility & Road Corridor Conflict Screening — QGIS 4 + PyQGIS case study.\n\nA 2,449 m proposed trunkline, 90 parcels, 14 existing utility lines and 24 constraint points are screened for conflicts headless in one command-line run.\n\nKEY NUMBERS (computed from the GeoPackage outputs):\n• 12 parcels crossed by the 28m ROW easement (8,357 m², $9,570,000 assessed)\n• 24 parcels touched by the 60m safety corridor ($22,645,000 assessed)\n• 11 utility crossings flagged (Sewer 4, Power 4, Gas 3)\n• 14 constraint conflicts in the safety zone (6 inside the ROW) — 9 protected trees, 5 culverts\n• Total runtime: 28.88 s headless (7 qgis-pp-cli algorithms + PyQGIS render)\n\nDELIVERABLES:\n• utility-corridors_report.pdf — A4 landscape map layout: title block, legend, scale bar, north arrow, KPI table, Before/After framing\n• parcels_corridor_impact.gpkg — per-parcel ROW easement & safety-zone areas with impact tier and recommended action\n• corridor_conflict_register.csv — ranked impact register for right-of-way teams\n• before_raw_corridor.png / after_corridor_impact.png — 1920x1080 map renders\n\nFREE SAMPLE RUN: send a sample parcel + utility file and get your first corridor conflict map and register back, free.\n\nCopy & paste this local file URI to view the complete walkthrough:\nfile:///Users/charlesdenzelsegovia/projects/qgis-automation-lab/index.html",
+  "tags": [
+    "qgis",
+    "qgis 4",
+    "pyqgis",
+    "gis automation",
+    "qgis-pp-cli",
+    "utility corridor",
+    "right-of-way",
+    "easement",
+    "utility crossings",
+    "geopackage",
+    "python gis",
+    "corridor conflict check",
+    "case study"
+  ],
+  "thumbnail": "/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-corridor-demo/utility-corridors_thumbnail.png",
+  "video": "/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-corridor-demo/utility-corridors_demo.mp4",
+  "duration_sec": 55.76,
+  "runtime_sec": 28.88,
+  "kpis": {
+    "corridor_length_m": 2448.9,
+    "total_parcels": 90,
+    "parcels_crossed_by_row": 12,
+    "parcels_touched_by_safety": 24,
+    "parcels_safety_edge_only": 12,
+    "parcels_unaffected": 66,
+    "utility_crossings": 11,
+    "utility_crossings_by_type": {
+      "Sewer": 4,
+      "Gas": 3,
+      "Power": 4
+    },
+    "constraint_conflicts": 14,
+    "constraint_conflicts_in_row": 6,
+    "row_easement_area_sqm": 8357.2,
+    "safety_zone_area_sqm": 52285.5,
+    "row_assessed_value_usd": 9570000,
+    "safety_assessed_value_usd": 22645000
+  }
+}

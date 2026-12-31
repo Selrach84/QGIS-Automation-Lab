@@ -1,0 +1,42 @@
+{
+  "qgis_version": "4.4.0-Auckland",
+  "corridor_id": "TRK-2026-A",
+  "corridor_name": "West-East Fiber & Water Trunkline",
+  "corridor_length_m": 2448.9,
+  "row_width_m": 28,
+  "safety_width_m": 60,
+  "total_parcels": 90,
+  "parcels_crossed_by_row": 12,
+  "parcels_touched_by_safety": 24,
+  "parcels_safety_edge_only": 12,
+  "parcels_unaffected": 66,
+  "utility_crossings": 11,
+  "utility_crossings_by_type": {
+    "Sewer": 4,
+    "Gas": 3,
+    "Power": 4
+  },
+  "utilities_in_safety_zone": 12,
+  "constraint_conflicts": 14,
+  "constraint_conflicts_in_row": 6,
+  "constraints_by_kind": {
+    "Protected Tree": 9,
+    "Culvert": 5
+  },
+  "row_easement_area_sqm": 8357.2,
+  "safety_zone_area_sqm": 52285.5,
+  "row_buffer_area_sqm": 68569.7,
+  "safety_buffer_area_sqm": 146935.0,
+  "row_assessed_value_usd": 9570000,
+  "safety_assessed_value_usd": 22645000,
+  "total_assessed_value_usd": 78211000,
+  "pyqgis_render_sec": 4.67,
+  "outputs": {
+    "gpkg": "/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-corridor-demo/after/parcels_corridor_impact.gpkg",
+    "csv": "/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-corridor-demo/after/corridor_conflict_register.csv",
+    "pdf": "/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-corridor-demo/after/utility-corridors_report.pdf",
+    "before_png": "/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-corridor-demo/after/before_raw_corridor.png",
+    "after_png": "/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-corridor-demo/after/after_corridor_impact.png",
+    "after_layout_png": "/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-corridor-demo/after/after_corridor_layout.png"
+  }
+}

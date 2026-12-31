@@ -1,0 +1,54 @@
+{
+  "input_parcels": 60,
+  "total_pipeline_sec": 28.0,
+  "steps": [
+    {
+      "label": "Compute Terrain Slope (degrees)",
+      "cmd": "qgis-pp-cli run gdal:slope INPUT=/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-solar-demo/data/dem_elevation.tif BAND=1 SCALE=1.0 AS_PERCENT=false COMPUTE_EDGES=true OUTPUT=/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-solar-demo/after/slope_deg.tif",
+      "returncode": 0,
+      "elapsed_sec": 4.43,
+      "stdout": "OUTPUT               /Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-solar-demo/after/slope_deg.tif",
+      "stderr": ""
+    },
+    {
+      "label": "Generate DEM Hillshade Relief",
+      "cmd": "qgis-pp-cli run gdal:hillshade INPUT=/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-solar-demo/data/dem_elevation.tif BAND=1 Z_FACTOR=1.5 SCALE=1.0 AZIMUTH=315 ALTITUDE=40 COMPUTE_EDGES=true OUTPUT=/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-solar-demo/after/hillshade.tif",
+      "returncode": 0,
+      "elapsed_sec": 4.79,
+      "stdout": "OUTPUT               /Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-solar-demo/after/hillshade.tif",
+      "stderr": ""
+    },
+    {
+      "label": "Extract 20m Elevation Contours",
+      "cmd": "qgis-pp-cli run gdal:contour INPUT=/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-solar-demo/data/dem_elevation.tif BAND=1 INTERVAL=20 FIELD_NAME=ELEV OUTPUT=/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-solar-demo/after/contours_20m.gpkg",
+      "returncode": 0,
+      "elapsed_sec": 5.49,
+      "stdout": "OUTPUT               /Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-solar-demo/after/contours_20m.gpkg",
+      "stderr": ""
+    },
+    {
+      "label": "Buffer Grid Substations (1,200m tie-in zone)",
+      "cmd": "qgis-pp-cli run native:buffer INPUT=/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-solar-demo/data/substations.geojson DISTANCE=1200 SEGMENTS=24 END_CAP_STYLE=0 JOIN_STYLE=0 DISSOLVE=true OUTPUT=/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-solar-demo/after/substation_buffer_1200m.gpkg",
+      "returncode": 0,
+      "elapsed_sec": 5.09,
+      "stdout": "OUTPUT               /Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-solar-demo/after/substation_buffer_1200m.gpkg",
+      "stderr": ""
+    },
+    {
+      "label": "Buffer Transmission Lines (600m corridor)",
+      "cmd": "qgis-pp-cli run native:buffer INPUT=/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-solar-demo/data/transmission_lines.geojson DISTANCE=600 SEGMENTS=16 END_CAP_STYLE=0 JOIN_STYLE=0 DISSOLVE=true OUTPUT=/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-solar-demo/after/tx_corridor_600m.gpkg",
+      "returncode": 0,
+      "elapsed_sec": 3.91,
+      "stdout": "OUTPUT               /Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-solar-demo/after/tx_corridor_600m.gpkg",
+      "stderr": ""
+    },
+    {
+      "label": "Zonal Slope Stats per Parcel (mean/min/max)",
+      "cmd": "qgis-pp-cli run native:zonalstatisticsfb INPUT=/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-solar-demo/data/candidate_parcels.geojson INPUT_RASTER=/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-solar-demo/after/slope_deg.tif RASTER_BAND=1 COLUMN_PREFIX=slp_ STATISTICS=2,5,6 OUTPUT=/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-solar-demo/after/parcels_slope_stats.gpkg",
+      "returncode": 0,
+      "elapsed_sec": 4.29,
+      "stdout": "OUTPUT               /Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-solar-demo/after/parcels_slope_stats.gpkg",
+      "stderr": ""
+    }
+  ]
+}

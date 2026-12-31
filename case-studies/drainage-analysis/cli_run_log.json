@@ -1,0 +1,78 @@
+{
+  "slug": "drainage-analysis",
+  "total_pipeline_sec": 25.59,
+  "steps": [
+    {
+      "label": "Generate Raw DEM Hillshade (BEFORE base)",
+      "cmd": "qgis-pp-cli run gdal:hillshade INPUT=/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-watershed-demo/data/dem_raw.tif BAND=1 Z_FACTOR=1.5 AZIMUTH=315 ALTITUDE=45 COMPUTE_EDGES=true OUTPUT=/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-watershed-demo/after/hillshade_raw.tif",
+      "returncode": 0,
+      "elapsed_sec": 4.64,
+      "stdout": "OUTPUT               /Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-watershed-demo/after/hillshade_raw.tif",
+      "stderr": ""
+    },
+    {
+      "label": "Fill Sinks (Wang & Liu) - filled DEM + flow dirs",
+      "cmd": "qgis-pp-cli run native:fillsinkswangliu INPUT=/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-watershed-demo/data/dem_raw.tif MIN_SLOPE=0.01 OUTPUT_FILLED_DEM=/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-watershed-demo/after/filled_dem.tif OUTPUT_FLOW_DIRECTIONS=/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-watershed-demo/after/flow_dir_sinks.tif OUTPUT_WATERSHED_BASINS=/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-watershed-demo/after/watershed_basins.tif",
+      "returncode": 0,
+      "elapsed_sec": 4.1,
+      "stdout": "OUTPUT_FILLED_DEM    /Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-watershed-demo/after/filled_dem.tif\nOUTPUT_FLOW_DIRECTIONS /Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-watershed-demo/after/flow_dir_sinks.tif\nOUTPUT_WATERSHED_BASINS /Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-watershed-demo/after/watershed_basins.tif",
+      "stderr": ""
+    },
+    {
+      "label": "D8 Flow Direction (filled DEM)",
+      "cmd": "qgis-pp-cli run native:flowdirection INPUT=/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-watershed-demo/after/filled_dem.tif OUTPUT=/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-watershed-demo/after/flow_dir_d8.tif",
+      "returncode": 0,
+      "elapsed_sec": 3.59,
+      "stdout": "OUTPUT               /Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-watershed-demo/after/flow_dir_d8.tif",
+      "stderr": ""
+    },
+    {
+      "label": "Terrain Slope (degrees)",
+      "cmd": "qgis-pp-cli run native:slope INPUT=/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-watershed-demo/after/filled_dem.tif Z_FACTOR=1.0 OUTPUT=/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-watershed-demo/after/slope_deg.tif",
+      "returncode": 0,
+      "elapsed_sec": 3.63,
+      "stdout": "OUTPUT               /Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-watershed-demo/after/slope_deg.tif",
+      "stderr": ""
+    },
+    {
+      "label": "Slope Classes (0-5 / 5-15 / 15-25 / 25+ deg)",
+      "cmd": "qgis-pp-cli run native:reclassifybytable INPUT_RASTER=/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-watershed-demo/after/slope_deg.tif RASTER_BAND=1 TABLE=0,5,1,5,15,2,15,25,3,25,90,4 NODATA_FOR_MISSING=true NO_DATA=0 OUTPUT=/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-watershed-demo/after/slope_classes.tif",
+      "returncode": 0,
+      "elapsed_sec": 3.44,
+      "stdout": "OUTPUT               /Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-watershed-demo/after/slope_classes.tif",
+      "stderr": ""
+    },
+    {
+      "label": "Flow Accumulation, Streams (>=600 cells) & Watershed Mask",
+      "cmd": "qgis-pp-cli py script /Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-watershed-demo/hydrology_analyze.py",
+      "returncode": 0,
+      "elapsed_sec": 0.44,
+      "stdout": "HYDROLOGY_ANALYSIS {\"flow_direction_encoding\": \"0=N,1=NE,2=E,3=SE,4=S,5=SW,6=W,7=NW\", \"routed_cells\": 142444, \"uphill_routing_violations\": 0, \"max_acc_cells\": 119269, \"max_acc_area_km2\": 18.636, \"max_acc_cell_rowcol\": [299, 381], \"stream_threshold_cells\": 600, \"stream_threshold_km2\": 0.0938, \"stream_cells\": 2501, \"stream_chain_count\": 104, \"drainage_length_m\": 38016.8, \"drainage_length_km\": 38.02, \"pour_point\": {\"name\": \"Valley Outlet Pour Point\", \"xy\": [13474620.0, 1830225.0], \"snapped_cell\": [284, 367], \"acc_at_pour_cells\": 116430}, \"watershed_cells\": 116430, \"watershed_area_km2\": 18.192}",
+      "stderr": "Warning 3: Cannot find tms_NZTM2000.json (GDAL_DATA is not defined)"
+    },
+    {
+      "label": "Polygonize Watershed Mask",
+      "cmd": "qgis-pp-cli run gdal:polygonize INPUT=/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-watershed-demo/after/watershed_mask.tif BAND=1 FIELD=ws_id EIGHT_CONNECTEDNESS=false OUTPUT=/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-watershed-demo/after/watershed_polys.gpkg",
+      "returncode": 0,
+      "elapsed_sec": 2.95,
+      "stdout": "OUTPUT               /Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-watershed-demo/after/watershed_polys.gpkg",
+      "stderr": ""
+    },
+    {
+      "label": "Stream x Road Crossings (culvert risk points)",
+      "cmd": "qgis-pp-cli run native:lineintersections INPUT=/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-watershed-demo/after/streams.gpkg INTERSECT=/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-watershed-demo/data/access_roads.geojson OUTPUT=/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-watershed-demo/after/stream_road_crossings.gpkg",
+      "returncode": 0,
+      "elapsed_sec": 2.8,
+      "stdout": "OUTPUT               /Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-watershed-demo/after/stream_road_crossings.gpkg",
+      "stderr": ""
+    },
+    {
+      "label": "Render styled maps, A4 PDF report & metrics (PyQGIS)",
+      "cmd": "qgis-pp-cli py script /Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-watershed-demo/render_qgis_report.py",
+      "returncode": 0,
+      "elapsed_sec": 4.32,
+      "stdout": "PYQGIS_DONE {\"slug\": \"drainage-analysis\", \"qgis_version\": \"4.4.0-Auckland\", \"dem_pixels\": [480, 300], \"resolution_m\": 12.5, \"domain_area_km2\": 22.5, \"elevation_min_m\": 118.0, \"elevation_max_m\": 833.2, \"relief_m\": 715.2, \"watershed_area_km2\": 18.192, \"pour_point_contributing_km2\": 18.1921875, \"drainage_length_km\": 38.02, \"stream_threshold_cells\": 600, \"stream_threshold_km2\": 0.0938, \"stream_cells\": 2501, \"stream_links\": 104, \"mean_slope_deg\": 11.47, \"max_slope_deg\": 30.28, \"steep_slope_pct\": 26.0, \"slope_class_cells\": {\"1\": 13529, \"2\": 72638, \"3\": 29242, \"4\": 1021}, \"stream_road_crossings\": 16, \"major_crossings_ge_1km2\": 13, \"at_risk_crossings\": 7, \"at_risk_rule\": \"contributing area >= 1.0 km2 AND road slope at crossing >= 10 deg\", \"steepest_road\": {\"road_id\": \"RD-02\", \"name\": \"Upper Ridge Access Rd\", \"class\": \"Collector\", \"length_km\": 5.75, \"mean_slope_deg\": 13.0, \"max_slope_deg\": 26.7, \"length_above_15deg_km\": 2.29, \"steep_km\": 2.29}, \"pipeline_sec\": 25.59, \"pyqgis_render_sec\": 2.6, \"total_runtime_sec\": 28.19, \"outputs\": {\"pdf\": \"/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-watershed-demo/after/drainage_report.pdf\", \"before_png\": \"/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-watershed-demo/after/before_raw_dem.png\", \"after_png\": \"/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-watershed-demo/after/after_drainage_map.png\", \"layout_png\": \"/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-watershed-demo/after/after_drainage_layout.png\", \"qgs\": \"/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-watershed-demo/after/drainage_analysis.qgs\"}}",
+      "stderr": "/Applications/QGIS-final-4_4_0.app/Contents/Frameworks/lib/python3.12/site-packages/osgeo/gdal.py:606: FutureWarning: Neither gdal.UseExceptions() nor gdal.DontUseExceptions() has been explicitly called. In GDAL 4.0, exceptions will be enabled by default.\n  warnings.warn(\nqt.qpa.fonts: Populating font family aliases took 47 ms. Replace uses of missing font family \"Open Sans\" with one that exists to avoid this cost. \n/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-watershed-demo/render_qgis_report.py:385: DeprecationWarning: QgsLayoutItemScaleBar.setFillColor() is deprecated: Since 3.40. Use setFillSymbol() instead.\n  sb.setFillColor(QColor(\"#38BDF8\"))\n/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-watershed-demo/render_qgis_report.py:386: DeprecationWarning: QgsLayoutItemScaleBar.setFillColor2() is deprecated: Since 3.40. Use setAlternateFillSymbol() instead.\n  sb.setFillColor2(QColor(\"#E2E8F0\"))\n/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-watershed-demo/render_qgis_report.py:387: DeprecationWarning: QgsLayoutItemScaleBar.setLineColor() is deprecated: Since 3.40. Use setLineSymbol() instead.\n  sb.setLineColor(QColor(\"#0B1220\"))\n/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-watershed-demo/render_qgis_report.py:445: DeprecationWarning: QgsLayoutItemLegend.setAutoUpdateModel() is deprecated: Since 4.0. Use setSyncMode() instead.\n  legend.setAutoUpdateModel(False)\n/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-watershed-demo/render_qgis_report.py:450: DeprecationWarning: QgsLayoutItemLegend.setStyleFont() is deprecated: Since 3.40. Use QgsLegendStyle.setTextFormat() from style() instead.\n  legend.setStyleFont(QgsLegendStyle.Title, QFont(\"Helvetica Neue\", 9, QFont.Weight.Bold))\n/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-watershed-demo/render_qgis_report.py:451: DeprecationWarning: QgsLayoutItemLegend.setStyleFont() is deprecated: Since 3.40. Use QgsLegendStyle.setTextFormat() from style() instead.\n  legend.setStyleFont(QgsLegendStyle.Subgroup, QFont(\"Helvetica Neue\", 7))\n/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-watershed-demo/render_qgis_report.py:452: DeprecationWarning: QgsLayoutItemLegend.setStyleFont() is deprecated: Since 3.40. Use QgsLegendStyle.setTextFormat() from style() instead.\n  legend.setStyleFont(QgsLegendStyle.SymbolLabel, QFont(\"Helvetica Neue\", 7))\nERROR 6: The PNG driver does not support update access to existing datasets."
+    }
+  ]
+}

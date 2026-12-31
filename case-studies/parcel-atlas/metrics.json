@@ -1,0 +1,38 @@
+{
+  "qgis_version": "4.4.0-Auckland",
+  "total_parcels": 80,
+  "featured_parcels": 15,
+  "atlas_pages": 15,
+  "zoning_districts": 4,
+  "zoning_area_sqm": {
+    "C-2": 74372.0,
+    "MU-1": 151652.6,
+    "R-1": 74066.8,
+    "R-2": 71630.5
+  },
+  "zoning_parcel_count": {
+    "C-2": 16,
+    "MU-1": 32,
+    "R-1": 16,
+    "R-2": 16
+  },
+  "total_lot_area_sqm": 371721.5,
+  "featured_lot_area_sqm": 70556.4,
+  "setback_envelope_area_sqm": 53792.7,
+  "avg_buildable_retention_pct": 76.1,
+  "abutter_ring_area_sqm": 273540.1,
+  "avg_lot_coverage_pct": 53.3,
+  "buildings": 73,
+  "roads": 11,
+  "pipeline_sec": 11.16,
+  "pyqgis_render_sec": 4.84,
+  "outputs": {
+    "pdf": "/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-atlas-demo/after/parcel-atlas_report.pdf",
+    "qgs": "/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-atlas-demo/after/parcel_atlas.qgs",
+    "coverage_gpkg": "/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-atlas-demo/after/atlas_coverage.gpkg",
+    "before_png": "/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-atlas-demo/after/before_raw_parcels.png",
+    "after_png": "/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-atlas-demo/after/after_zoning_atlas.png"
+  },
+  "atlas_export_sec": 23.36,
+  "total_runtime_sec": 39.36
+}

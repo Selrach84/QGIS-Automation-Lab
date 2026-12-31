@@ -1,0 +1,91 @@
+parcel_id,block_tier,owner,land_use,assessed_usd,total_area_sqm,row_easement_sqm,safety_zone_sqm,row_pct,safety_pct,impact_status,recommended_action
+COR-073,N1,Bridgeway Corp #75,Commercial,710000,9568.1,1156.9,3427.1,12.09,35.82,ROW_CROSSED,Compensate 28m Easement + Utility Relocation Plan
+COR-004,S1,Harborview Realty #42,Residential,328000,10422.2,1065.0,3382.5,10.22,32.45,ROW_CROSSED,Compensate 28m Easement + Utility Relocation Plan
+COR-031,N1,Harborview Realty #14,Mixed Use,534000,9971.0,897.6,3187.4,9.0,31.97,ROW_CROSSED,Compensate 28m Easement + Utility Relocation Plan
+COR-061,N1,Westport Properties #61,Mixed Use,1033000,10247.0,848.7,3081.0,8.28,30.07,ROW_CROSSED,Compensate 28m Easement + Utility Relocation Plan
+COR-013,N1,Eastgate Dev #81,Civic / Park,672000,10217.9,763.6,3048.3,7.47,29.83,ROW_CROSSED,Compensate 28m Easement + Utility Relocation Plan
+COR-001,N1,Delta Civic #86,Industrial,912000,9963.6,736.6,3058.3,7.39,30.69,ROW_CROSSED,Compensate 28m Easement + Utility Relocation Plan
+COR-034,S1,Cedarline LLC #30,Industrial,1855000,9311.6,540.3,2809.1,5.8,30.17,ROW_CROSSED,Compensate 28m Easement + Utility Relocation Plan
+COR-064,S1,Arden Holdings #55,Residential,283000,8886.2,499.7,2686.7,5.62,30.23,ROW_CROSSED,Compensate 28m Easement + Utility Relocation Plan
+COR-043,N1,Oakridge LLC #23,Mixed Use,607000,10214.0,574.3,2884.5,5.62,28.24,ROW_CROSSED,Compensate 28m Easement + Utility Relocation Plan
+COR-052,S1,Greenfield Partners #35,Industrial,1435000,9405.8,495.0,2749.8,5.26,29.24,ROW_CROSSED,Compensate 28m Easement + Utility Relocation Plan
+COR-022,S1,Metro Estates #44,Commercial,728000,8872.4,422.2,2625.7,4.76,29.59,ROW_CROSSED,Compensate 28m Easement + Utility Relocation Plan
+COR-082,S1,Northside Capital #58,Residential,473000,9813.8,357.1,2583.7,3.64,26.33,ROW_CROSSED,Compensate 28m Easement + Utility Relocation Plan
+COR-067,N1,Northside Capital #15,Industrial,1483000,9319.2,0.0,2147.8,0.0,23.05,SAFETY_EDGE,Construction Notice + 60m Safety Buffer Flag
+COR-085,N1,Eastgate Dev #47,Commercial,1506000,9411.8,0.0,1623.0,0.0,17.24,SAFETY_EDGE,Construction Notice + 60m Safety Buffer Flag
+COR-055,N1,Delta Civic #26,Commercial,1130000,9708.5,0.0,1648.4,0.0,16.98,SAFETY_EDGE,Construction Notice + 60m Safety Buffer Flag
+COR-016,S1,Ironwood Group #56,Civic / Park,605000,9647.3,0.0,1619.5,0.0,16.79,SAFETY_EDGE,Construction Notice + 60m Safety Buffer Flag
+COR-037,N1,Eastgate Dev #22,Commercial,1532000,9723.6,0.0,1605.0,0.0,16.51,SAFETY_EDGE,Construction Notice + 60m Safety Buffer Flag
+COR-028,S1,Arden Holdings #13,Industrial,1559000,8979.2,0.0,1348.7,0.0,15.02,SAFETY_EDGE,Construction Notice + 60m Safety Buffer Flag
+COR-058,S1,Bridgeway Corp #32,Commercial,1351000,10049.8,0.0,1358.5,0.0,13.52,SAFETY_EDGE,Construction Notice + 60m Safety Buffer Flag
+COR-025,N1,Bridgeway Corp #63,Industrial,1391000,10858.1,0.0,1427.9,0.0,13.15,SAFETY_EDGE,Construction Notice + 60m Safety Buffer Flag
+COR-076,S1,Northside Capital #48,Mixed Use,730000,9742.5,0.0,1217.2,0.0,12.49,SAFETY_EDGE,Construction Notice + 60m Safety Buffer Flag
+COR-007,N1,Greenfield Partners #56,Residential,477000,10469.0,0.0,1297.8,0.0,12.4,SAFETY_EDGE,Construction Notice + 60m Safety Buffer Flag
+COR-046,S1,Bridgeway Corp #97,Commercial,1012000,9355.0,0.0,716.2,0.0,7.66,SAFETY_EDGE,Construction Notice + 60m Safety Buffer Flag
+COR-088,S1,Greenfield Partners #92,Residential,299000,9994.8,0.0,751.3,0.0,7.52,SAFETY_EDGE,Construction Notice + 60m Safety Buffer Flag
+COR-002,N2,Ironwood Group #85,Residential,476000,10173.8,0.0,0.0,0.0,0.0,UNAFFECTED,No Impact — Monitor Only
+COR-003,N3,Bridgeway Corp #67,Commercial,987000,9363.5,0.0,0.0,0.0,0.0,UNAFFECTED,No Impact — Monitor Only
+COR-005,S2,Westport Properties #75,Residential,345000,10810.8,0.0,0.0,0.0,0.0,UNAFFECTED,No Impact — Monitor Only
+COR-006,S3,Eastgate Dev #68,Commercial,1256000,10127.4,0.0,0.0,0.0,0.0,UNAFFECTED,No Impact — Monitor Only
+COR-008,N2,Bridgeway Corp #64,Industrial,1450000,10289.8,0.0,0.0,0.0,0.0,UNAFFECTED,No Impact — Monitor Only
+COR-009,N3,Metro Estates #43,Residential,377000,11334.8,0.0,0.0,0.0,0.0,UNAFFECTED,No Impact — Monitor Only
+COR-010,S1,Arden Holdings #83,Civic / Park,495000,9638.3,0.0,0.0,0.0,0.0,UNAFFECTED,No Impact — Monitor Only
+COR-011,S2,Oakridge LLC #23,Commercial,1434000,9101.6,0.0,0.0,0.0,0.0,UNAFFECTED,No Impact — Monitor Only
+COR-012,S3,Bridgeway Corp #90,Commercial,1626000,8762.5,0.0,0.0,0.0,0.0,UNAFFECTED,No Impact — Monitor Only
+COR-014,N2,Westport Properties #71,Residential,421000,11669.1,0.0,0.0,0.0,0.0,UNAFFECTED,No Impact — Monitor Only
+COR-015,N3,Arden Holdings #14,Commercial,1570000,11191.3,0.0,0.0,0.0,0.0,UNAFFECTED,No Impact — Monitor Only
+COR-017,S2,Ironwood Group #65,Residential,383000,8490.0,0.0,0.0,0.0,0.0,UNAFFECTED,No Impact — Monitor Only
+COR-018,S3,Bridgeway Corp #66,Industrial,1167000,8268.6,0.0,0.0,0.0,0.0,UNAFFECTED,No Impact — Monitor Only
+COR-019,N1,Harborview Realty #71,Residential,510000,10237.3,0.0,0.0,0.0,0.0,UNAFFECTED,No Impact — Monitor Only
+COR-020,N2,Delta Civic #62,Industrial,1230000,11320.3,0.0,0.0,0.0,0.0,UNAFFECTED,No Impact — Monitor Only
+COR-021,N3,Metro Estates #20,Commercial,1163000,12094.1,0.0,0.0,0.0,0.0,UNAFFECTED,No Impact — Monitor Only
+COR-023,S2,Northside Capital #83,Commercial,1015000,8811.6,0.0,0.0,0.0,0.0,UNAFFECTED,No Impact — Monitor Only
+COR-024,S3,Cedarline LLC #79,Residential,442000,8120.1,0.0,0.0,0.0,0.0,UNAFFECTED,No Impact — Monitor Only
+COR-026,N2,Eastgate Dev #74,Mixed Use,1066000,11734.9,0.0,0.0,0.0,0.0,UNAFFECTED,No Impact — Monitor Only
+COR-027,N3,Arden Holdings #23,Residential,295000,11818.6,0.0,0.0,0.0,0.0,UNAFFECTED,No Impact — Monitor Only
+COR-029,S2,Bridgeway Corp #73,Residential,331000,9000.6,0.0,0.0,0.0,0.0,UNAFFECTED,No Impact — Monitor Only
+COR-030,S3,Metro Estates #36,Mixed Use,587000,8404.4,0.0,0.0,0.0,0.0,UNAFFECTED,No Impact — Monitor Only
+COR-032,N2,Arden Holdings #67,Commercial,1263000,10884.3,0.0,0.0,0.0,0.0,UNAFFECTED,No Impact — Monitor Only
+COR-033,N3,Arden Holdings #26,Residential,430000,10412.8,0.0,0.0,0.0,0.0,UNAFFECTED,No Impact — Monitor Only
+COR-035,S2,Bridgeway Corp #59,Commercial,1250000,9360.9,0.0,0.0,0.0,0.0,UNAFFECTED,No Impact — Monitor Only
+COR-036,S3,Harborview Realty #46,Commercial,1212000,9113.6,0.0,0.0,0.0,0.0,UNAFFECTED,No Impact — Monitor Only
+COR-038,N2,Oakridge LLC #52,Civic / Park,634000,9698.2,0.0,0.0,0.0,0.0,UNAFFECTED,No Impact — Monitor Only
+COR-039,N3,Arden Holdings #55,Industrial,1588000,10132.1,0.0,0.0,0.0,0.0,UNAFFECTED,No Impact — Monitor Only
+COR-040,S1,Delta Civic #24,Mixed Use,989000,9540.9,0.0,0.0,0.0,0.0,UNAFFECTED,No Impact — Monitor Only
+COR-041,S2,Northside Capital #47,Mixed Use,951000,9726.2,0.0,0.0,0.0,0.0,UNAFFECTED,No Impact — Monitor Only
+COR-042,S3,Bridgeway Corp #65,Commercial,1516000,9928.8,0.0,0.0,0.0,0.0,UNAFFECTED,No Impact — Monitor Only
+COR-044,N2,Greenfield Partners #30,Industrial,1136000,9827.7,0.0,0.0,0.0,0.0,UNAFFECTED,No Impact — Monitor Only
+COR-045,N3,Eastgate Dev #63,Residential,491000,9223.7,0.0,0.0,0.0,0.0,UNAFFECTED,No Impact — Monitor Only
+COR-047,S2,Ironwood Group #87,Industrial,1165000,10907.5,0.0,0.0,0.0,0.0,UNAFFECTED,No Impact — Monitor Only
+COR-048,S3,Northside Capital #37,Commercial,1112000,10304.2,0.0,0.0,0.0,0.0,UNAFFECTED,No Impact — Monitor Only
+COR-049,N1,Metro Estates #97,Commercial,1080000,9953.5,0.0,0.0,0.0,0.0,UNAFFECTED,No Impact — Monitor Only
+COR-050,N2,Arden Holdings #65,Commercial,1554000,9751.6,0.0,0.0,0.0,0.0,UNAFFECTED,No Impact — Monitor Only
+COR-051,N3,Bridgeway Corp #48,Residential,444000,9572.3,0.0,0.0,0.0,0.0,UNAFFECTED,No Impact — Monitor Only
+COR-053,S2,Bridgeway Corp #14,Commercial,1342000,10115.3,0.0,0.0,0.0,0.0,UNAFFECTED,No Impact — Monitor Only
+COR-054,S3,Arden Holdings #64,Residential,424000,9310.3,0.0,0.0,0.0,0.0,UNAFFECTED,No Impact — Monitor Only
+COR-056,N2,Metro Estates #60,Mixed Use,831000,9808.1,0.0,0.0,0.0,0.0,UNAFFECTED,No Impact — Monitor Only
+COR-057,N3,Metro Estates #71,Commercial,698000,10874.7,0.0,0.0,0.0,0.0,UNAFFECTED,No Impact — Monitor Only
+COR-059,S2,Eastgate Dev #53,Civic / Park,495000,9636.4,0.0,0.0,0.0,0.0,UNAFFECTED,No Impact — Monitor Only
+COR-060,S3,Arden Holdings #90,Residential,424000,9175.3,0.0,0.0,0.0,0.0,UNAFFECTED,No Impact — Monitor Only
+COR-062,N2,Eastgate Dev #53,Mixed Use,844000,10173.3,0.0,0.0,0.0,0.0,UNAFFECTED,No Impact — Monitor Only
+COR-063,N3,Ironwood Group #96,Residential,368000,10282.5,0.0,0.0,0.0,0.0,UNAFFECTED,No Impact — Monitor Only
+COR-065,S2,Oakridge LLC #32,Mixed Use,991000,9470.1,0.0,0.0,0.0,0.0,UNAFFECTED,No Impact — Monitor Only
+COR-066,S3,Westport Properties #22,Mixed Use,577000,8342.5,0.0,0.0,0.0,0.0,UNAFFECTED,No Impact — Monitor Only
+COR-068,N2,Oakridge LLC #94,Civic / Park,496000,10281.3,0.0,0.0,0.0,0.0,UNAFFECTED,No Impact — Monitor Only
+COR-069,N3,Greenfield Partners #80,Commercial,1464000,10550.4,0.0,0.0,0.0,0.0,UNAFFECTED,No Impact — Monitor Only
+COR-070,S1,Cedarline LLC #47,Residential,460000,8555.6,0.0,0.0,0.0,0.0,UNAFFECTED,No Impact — Monitor Only
+COR-071,S2,Westport Properties #90,Commercial,1096000,8777.3,0.0,0.0,0.0,0.0,UNAFFECTED,No Impact — Monitor Only
+COR-072,S3,Metro Estates #31,Residential,358000,8459.7,0.0,0.0,0.0,0.0,UNAFFECTED,No Impact — Monitor Only
+COR-074,N2,Bridgeway Corp #57,Mixed Use,1020000,10931.1,0.0,0.0,0.0,0.0,UNAFFECTED,No Impact — Monitor Only
+COR-075,N3,Bridgeway Corp #51,Residential,309000,10843.6,0.0,0.0,0.0,0.0,UNAFFECTED,No Impact — Monitor Only
+COR-077,S2,Metro Estates #41,Industrial,934000,8920.2,0.0,0.0,0.0,0.0,UNAFFECTED,No Impact — Monitor Only
+COR-078,S3,Bridgeway Corp #18,Residential,404000,8552.6,0.0,0.0,0.0,0.0,UNAFFECTED,No Impact — Monitor Only
+COR-079,N1,Delta Civic #31,Residential,451000,9674.4,0.0,0.0,0.0,0.0,UNAFFECTED,No Impact — Monitor Only
+COR-080,N2,Westport Properties #94,Residential,494000,10088.8,0.0,0.0,0.0,0.0,UNAFFECTED,No Impact — Monitor Only
+COR-081,N3,Delta Civic #98,Commercial,1543000,9819.8,0.0,0.0,0.0,0.0,UNAFFECTED,No Impact — Monitor Only
+COR-083,S2,Harborview Realty #44,Residential,446000,9545.6,0.0,0.0,0.0,0.0,UNAFFECTED,No Impact — Monitor Only
+COR-084,S3,Eastgate Dev #28,Commercial,1607000,8738.6,0.0,0.0,0.0,0.0,UNAFFECTED,No Impact — Monitor Only
+COR-086,N2,Greenfield Partners #96,Residential,394000,9946.7,0.0,0.0,0.0,0.0,UNAFFECTED,No Impact — Monitor Only
+COR-087,N3,Oakridge LLC #91,Mixed Use,802000,8888.4,0.0,0.0,0.0,0.0,UNAFFECTED,No Impact — Monitor Only
+COR-089,S2,Metro Estates #99,Mixed Use,497000,10726.8,0.0,0.0,0.0,0.0,UNAFFECTED,No Impact — Monitor Only
+COR-090,S3,Ironwood Group #71,Residential,356000,9785.7,0.0,0.0,0.0,0.0,UNAFFECTED,No Impact — Monitor Only

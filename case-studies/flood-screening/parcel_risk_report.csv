@@ -1,0 +1,115 @@
+parcel_id,block_id,owner,land_use,assessed_usd,total_area_sqm,zone_ae_sqm,zone_ae_pct,zone_x500_sqm,zone_x500_pct,risk_tier,recommended_action
+MRD-042,B3A,Northbridge Partners #44,Commercial,803000,5865.9,5865.8,100.0,5865.9,100.0,HIGH,Mandatory Flood Review & Elevation Cert
+MRD-052,B3F,Valley Civic #64,Residential,349000,9033.4,9033.4,100.0,9033.4,100.0,HIGH,Mandatory Flood Review & Elevation Cert
+MRD-053,B3F,Alder Holdings #87,Industrial,1591000,8719.9,8719.9,100.0,8719.9,100.0,HIGH,Mandatory Flood Review & Elevation Cert
+MRD-054,B3G,Oakwood Estates #14,Commercial,557000,5793.1,5793.1,100.0,5793.1,100.0,HIGH,Mandatory Flood Review & Elevation Cert
+MRD-055,B3G,Westport Logistics #53,Commercial,1270000,6298.2,6298.2,100.0,6298.2,100.0,HIGH,Mandatory Flood Review & Elevation Cert
+MRD-064,B4C,Alder Holdings #85,Residential,225000,8859.7,8859.7,100.0,8859.7,100.0,HIGH,Mandatory Flood Review & Elevation Cert
+MRD-065,B4D,Delta Properties #64,Residential,265000,5941.5,5941.5,100.0,5941.5,100.0,HIGH,Mandatory Flood Review & Elevation Cert
+MRD-066,B4D,Northbridge Partners #18,Industrial,1343000,5607.3,5607.3,100.0,5607.3,100.0,HIGH,Mandatory Flood Review & Elevation Cert
+MRD-067,B4D,Eastgate Realty #66,Commercial,1147000,5979.8,5979.6,100.0,5979.8,100.0,HIGH,Mandatory Flood Review & Elevation Cert
+MRD-081,B5C,Delta Properties #63,Residential,223000,5734.1,5734.1,100.0,5734.1,100.0,HIGH,Mandatory Flood Review & Elevation Cert
+MRD-082,B5C,Riverbend Group #80,Commercial,1251000,6027.6,6027.6,100.0,6027.6,100.0,HIGH,Mandatory Flood Review & Elevation Cert
+MRD-100,B6C,Summit Capital #71,Commercial,1191000,8867.0,8867.0,100.0,8867.0,100.0,HIGH,Mandatory Flood Review & Elevation Cert
+MRD-101,B6C,Westport Logistics #17,Mixed Use,935000,8718.6,8718.6,100.0,8718.6,100.0,HIGH,Mandatory Flood Review & Elevation Cert
+MRD-021,B2A,Summit Capital #43,Industrial,986000,9045.2,9018.6,99.7,9045.2,100.0,HIGH,Mandatory Flood Review & Elevation Cert
+MRD-075,B4H,Harborline Corp #49,Commercial,652000,5714.7,5646.2,98.8,5714.7,100.0,HIGH,Mandatory Flood Review & Elevation Cert
+MRD-056,B3G,Eastgate Realty #84,Residential,392000,5792.3,5487.7,94.7,5792.3,100.0,HIGH,Mandatory Flood Review & Elevation Cert
+MRD-051,B3E,Bayfront Dev #88,Mixed Use,507000,5656.7,5304.2,93.8,5656.7,100.0,HIGH,Mandatory Flood Review & Elevation Cert
+MRD-063,B4B,Oakwood Estates #39,Mixed Use,533000,5851.2,5233.4,89.4,5851.2,100.0,HIGH,Mandatory Flood Review & Elevation Cert
+MRD-043,B3B,Bayfront Dev #70,Commercial,977000,9075.1,8107.1,89.3,9075.1,100.0,HIGH,Mandatory Flood Review & Elevation Cert
+MRD-068,B4E,Delta Properties #27,Residential,271000,9069.2,7888.1,87.0,9069.2,100.0,HIGH,Mandatory Flood Review & Elevation Cert
+MRD-050,B3E,Westport Logistics #21,Industrial,1847000,5865.4,5005.4,85.3,5865.4,100.0,HIGH,Mandatory Flood Review & Elevation Cert
+MRD-041,B3A,Eastgate Realty #90,Commercial,1159000,5879.1,4881.8,83.0,5879.1,100.0,HIGH,Mandatory Flood Review & Elevation Cert
+MRD-049,B3E,Westport Logistics #60,Civic / Park,375000,5770.5,4317.2,74.8,5770.5,100.0,HIGH,Mandatory Flood Review & Elevation Cert
+MRD-062,B4B,Summit Capital #28,Residential,212000,5699.5,4124.5,72.4,5699.5,100.0,HIGH,Mandatory Flood Review & Elevation Cert
+MRD-057,B3H,Alder Holdings #48,Residential,202000,8811.9,6279.9,71.3,8811.9,100.0,HIGH,Mandatory Flood Review & Elevation Cert
+MRD-069,B4E,Harborline Corp #83,Commercial,592000,8931.7,6364.2,71.3,8931.7,100.0,HIGH,Mandatory Flood Review & Elevation Cert
+MRD-074,B4G,Eastgate Realty #59,Commercial,858000,8358.8,5785.9,69.2,8358.8,100.0,HIGH,Mandatory Flood Review & Elevation Cert
+MRD-022,B2A,Delta Properties #56,Civic / Park,523000,8803.4,6026.9,68.5,8803.4,100.0,HIGH,Mandatory Flood Review & Elevation Cert
+MRD-099,B6B,Westport Logistics #82,Mixed Use,713000,6048.1,3745.2,61.9,6048.1,100.0,HIGH,Mandatory Flood Review & Elevation Cert
+MRD-044,B3C,Alder Holdings #94,Residential,329000,5817.0,3454.6,59.4,5817.0,100.0,HIGH,Mandatory Flood Review & Elevation Cert
+MRD-048,B3D,Valley Civic #29,Residential,457000,8659.6,5037.4,58.2,8659.6,100.0,HIGH,Mandatory Flood Review & Elevation Cert
+MRD-061,B4B,Bayfront Dev #67,Mixed Use,703000,5899.5,3275.4,55.5,5899.5,100.0,HIGH,Mandatory Flood Review & Elevation Cert
+MRD-070,B4F,Eastgate Realty #53,Residential,211000,5832.1,3227.7,55.3,5832.1,100.0,HIGH,Mandatory Flood Review & Elevation Cert
+MRD-073,B4G,Summit Capital #93,Residential,435000,8749.3,4402.3,50.3,8749.3,100.0,HIGH,Mandatory Flood Review & Elevation Cert
+MRD-071,B4F,Bayfront Dev #32,Residential,395000,5818.9,2852.3,49.0,5818.9,100.0,HIGH,Mandatory Flood Review & Elevation Cert
+MRD-045,B3C,Westport Logistics #30,Commercial,1263000,5837.6,2800.1,48.0,5837.6,100.0,HIGH,Mandatory Flood Review & Elevation Cert
+MRD-047,B3D,Oakwood Estates #78,Commercial,1325000,8825.8,4013.5,45.5,8825.8,100.0,HIGH,Mandatory Flood Review & Elevation Cert
+MRD-072,B4F,Summit Capital #17,Commercial,1261000,5892.3,2649.1,45.0,5892.3,100.0,HIGH,Mandatory Flood Review & Elevation Cert
+MRD-046,B3C,Crestview LLC #59,Commercial,945000,5624.1,2527.6,44.9,5624.1,100.0,HIGH,Mandatory Flood Review & Elevation Cert
+MRD-058,B3H,Eastgate Realty #14,Commercial,1393000,8949.9,3744.6,41.8,8949.9,100.0,HIGH,Mandatory Flood Review & Elevation Cert
+MRD-083,B5D,Valley Civic #32,Residential,281000,8820.7,3452.0,39.1,8820.7,100.0,HIGH,Mandatory Flood Review & Elevation Cert
+MRD-094,B5H,Delta Properties #53,Residential,321000,8873.9,2927.6,33.0,8873.9,100.0,HIGH,Mandatory Flood Review & Elevation Cert
+MRD-080,B5B,Alder Holdings #46,Residential,229000,8832.3,1623.7,18.4,8832.3,100.0,HIGH,Mandatory Flood Review & Elevation Cert
+MRD-023,B2B,Northbridge Partners #96,Residential,370000,5747.3,912.7,15.9,5747.3,100.0,HIGH,Mandatory Flood Review & Elevation Cert
+MRD-060,B4A,Crestview LLC #79,Residential,456000,8664.3,1245.6,14.4,8664.3,100.0,HIGH,Mandatory Flood Review & Elevation Cert
+MRD-001,B1A,Valley Civic #99,Residential,244000,5944.4,521.0,8.8,5944.4,100.0,HIGH,Mandatory Flood Review & Elevation Cert
+MRD-093,B5H,Summit Capital #43,Residential,363000,8925.1,134.3,1.5,8900.5,99.7,MODERATE,Drainage Check & Insurance Advisory
+MRD-102,B6D,Delta Properties #45,Residential,321000,5652.6,65.2,1.2,5652.6,100.0,MODERATE,Drainage Check & Insurance Advisory
+MRD-024,B2B,Valley Civic #20,Civic / Park,522000,5888.3,5.5,0.1,5881.1,99.9,MODERATE,Drainage Check & Insurance Advisory
+MRD-097,B6B,Delta Properties #56,Residential,344000,5956.8,0.0,0.0,5956.8,100.0,MODERATE,Drainage Check & Insurance Advisory
+MRD-098,B6B,Riverbend Group #15,Residential,327000,5802.2,0.0,0.0,5802.2,100.0,MODERATE,Drainage Check & Insurance Advisory
+MRD-103,B6D,Harborline Corp #28,Residential,455000,5819.9,0.0,0.0,5819.9,100.0,MODERATE,Drainage Check & Insurance Advisory
+MRD-079,B5B,Crestview LLC #65,Residential,434000,9039.8,0.0,0.0,8943.6,98.9,MODERATE,Drainage Check & Insurance Advisory
+MRD-002,B1A,Westport Logistics #68,Commercial,1271000,5630.8,0.0,0.0,5558.4,98.7,MODERATE,Drainage Check & Insurance Advisory
+MRD-084,B5D,Oakwood Estates #42,Residential,410000,8849.1,0.0,0.0,8618.7,97.4,MODERATE,Drainage Check & Insurance Advisory
+MRD-035,B2F,Eastgate Realty #53,Commercial,850000,5906.1,0.0,0.0,5547.6,93.9,MODERATE,Drainage Check & Insurance Advisory
+MRD-059,B4A,Valley Civic #86,Residential,247000,8943.4,0.0,0.0,8296.3,92.8,MODERATE,Drainage Check & Insurance Advisory
+MRD-034,B2F,Riverbend Group #71,Commercial,1093000,5861.4,0.0,0.0,5414.8,92.4,MODERATE,Drainage Check & Insurance Advisory
+MRD-036,B2G,Delta Properties #49,Residential,299000,8938.7,0.0,0.0,8125.2,90.9,MODERATE,Drainage Check & Insurance Advisory
+MRD-033,B2F,Alder Holdings #54,Mixed Use,733000,5845.1,0.0,0.0,5113.7,87.5,MODERATE,Drainage Check & Insurance Advisory
+MRD-025,B2B,Valley Civic #83,Mixed Use,670000,5456.2,0.0,0.0,4509.4,82.6,MODERATE,Drainage Check & Insurance Advisory
+MRD-037,B2G,Westport Logistics #71,Mixed Use,519000,8924.8,0.0,0.0,7343.2,82.3,MODERATE,Drainage Check & Insurance Advisory
+MRD-032,B2E,Eastgate Realty #23,Residential,411000,9014.6,0.0,0.0,6904.8,76.6,MODERATE,Drainage Check & Insurance Advisory
+MRD-085,B5E,Riverbend Group #44,Mixed Use,619000,5837.0,0.0,0.0,4336.8,74.3,MODERATE,Drainage Check & Insurance Advisory
+MRD-003,B1A,Valley Civic #56,Residential,265000,5758.1,0.0,0.0,4100.7,71.2,MODERATE,Drainage Check & Insurance Advisory
+MRD-092,B5G,Riverbend Group #45,Residential,361000,5768.9,0.0,0.0,3908.6,67.8,MODERATE,Drainage Check & Insurance Advisory
+MRD-086,B5E,Harborline Corp #88,Residential,425000,5913.3,0.0,0.0,3835.8,64.9,MODERATE,Drainage Check & Insurance Advisory
+MRD-038,B2H,Oakwood Estates #23,Civic / Park,486000,5622.5,0.0,0.0,3616.3,64.3,MODERATE,Drainage Check & Insurance Advisory
+MRD-031,B2E,Valley Civic #15,Commercial,1247000,8638.4,0.0,0.0,5323.9,61.6,MODERATE,Drainage Check & Insurance Advisory
+MRD-104,B6D,Riverbend Group #38,Residential,371000,5795.6,0.0,0.0,3197.1,55.2,MODERATE,Drainage Check & Insurance Advisory
+MRD-087,B5E,Harborline Corp #56,Residential,400000,5473.7,0.0,0.0,2981.2,54.5,MODERATE,Drainage Check & Insurance Advisory
+MRD-114,B6H,Bayfront Dev #14,Residential,426000,5611.4,0.0,0.0,2926.6,52.2,MODERATE,Drainage Check & Insurance Advisory
+MRD-039,B2H,Summit Capital #48,Residential,230000,6093.9,0.0,0.0,2960.6,48.6,MODERATE,Drainage Check & Insurance Advisory
+MRD-026,B2C,Oakwood Estates #27,Residential,419000,8741.5,0.0,0.0,3993.2,45.7,MODERATE,Drainage Check & Insurance Advisory
+MRD-091,B5G,Valley Civic #85,Industrial,1593000,5470.2,0.0,0.0,2483.5,45.4,MODERATE,Drainage Check & Insurance Advisory
+MRD-030,B2D,Oakwood Estates #33,Residential,306000,5790.1,0.0,0.0,2611.8,45.1,MODERATE,Drainage Check & Insurance Advisory
+MRD-088,B5F,Riverbend Group #25,Commercial,880000,8882.6,0.0,0.0,3207.1,36.1,MODERATE,Drainage Check & Insurance Advisory
+MRD-029,B2D,Summit Capital #38,Mixed Use,721000,5488.8,0.0,0.0,1931.6,35.2,MODERATE,Drainage Check & Insurance Advisory
+MRD-090,B5G,Riverbend Group #26,Commercial,955000,5872.9,0.0,0.0,1881.6,32.0,MODERATE,Drainage Check & Insurance Advisory
+MRD-040,B2H,Delta Properties #90,Civic / Park,287000,5798.3,0.0,0.0,1718.9,29.6,MODERATE,Drainage Check & Insurance Advisory
+MRD-089,B5F,Harborline Corp #18,Industrial,1054000,9132.1,0.0,0.0,2572.4,28.2,MODERATE,Drainage Check & Insurance Advisory
+MRD-027,B2C,Valley Civic #45,Residential,257000,8613.0,0.0,0.0,2330.3,27.1,MODERATE,Drainage Check & Insurance Advisory
+MRD-028,B2D,Northbridge Partners #17,Residential,337000,5830.2,0.0,0.0,1532.5,26.3,MODERATE,Drainage Check & Insurance Advisory
+MRD-078,B5A,Northbridge Partners #74,Commercial,782000,5911.1,0.0,0.0,1177.4,19.9,MODERATE,Drainage Check & Insurance Advisory
+MRD-113,B6H,Bayfront Dev #32,Residential,422000,5599.2,0.0,0.0,995.6,17.8,MODERATE,Drainage Check & Insurance Advisory
+MRD-004,B1B,Alder Holdings #39,Residential,397000,8695.1,0.0,0.0,1525.1,17.5,MODERATE,Drainage Check & Insurance Advisory
+MRD-096,B6A,Harborline Corp #16,Civic / Park,330000,8750.9,0.0,0.0,540.3,6.2,MODERATE,Drainage Check & Insurance Advisory
+MRD-077,B5A,Northbridge Partners #56,Residential,308000,5539.1,0.0,0.0,51.4,0.9,CLEAR,Cleared for Standard Permitting
+MRD-005,B1B,Northbridge Partners #84,Commercial,1215000,8984.8,0.0,0.0,0.0,0.0,CLEAR,Cleared for Standard Permitting
+MRD-006,B1C,Alder Holdings #97,Civic / Park,568000,5685.7,0.0,0.0,0.0,0.0,CLEAR,Cleared for Standard Permitting
+MRD-007,B1C,Valley Civic #48,Residential,436000,5903.8,0.0,0.0,0.0,0.0,CLEAR,Cleared for Standard Permitting
+MRD-008,B1C,Summit Capital #20,Residential,255000,5572.4,0.0,0.0,0.0,0.0,CLEAR,Cleared for Standard Permitting
+MRD-009,B1D,Valley Civic #93,Residential,274000,8810.0,0.0,0.0,0.0,0.0,CLEAR,Cleared for Standard Permitting
+MRD-010,B1D,Oakwood Estates #37,Commercial,779000,8824.1,0.0,0.0,0.0,0.0,CLEAR,Cleared for Standard Permitting
+MRD-011,B1E,Westport Logistics #53,Commercial,576000,5951.5,0.0,0.0,0.0,0.0,CLEAR,Cleared for Standard Permitting
+MRD-012,B1E,Delta Properties #31,Residential,215000,5760.5,0.0,0.0,0.0,0.0,CLEAR,Cleared for Standard Permitting
+MRD-013,B1E,Delta Properties #17,Commercial,697000,5787.6,0.0,0.0,0.0,0.0,CLEAR,Cleared for Standard Permitting
+MRD-014,B1F,Delta Properties #84,Residential,430000,8920.3,0.0,0.0,0.0,0.0,CLEAR,Cleared for Standard Permitting
+MRD-015,B1F,Summit Capital #22,Residential,314000,8932.2,0.0,0.0,0.0,0.0,CLEAR,Cleared for Standard Permitting
+MRD-016,B1G,Valley Civic #23,Mixed Use,581000,5804.2,0.0,0.0,0.0,0.0,CLEAR,Cleared for Standard Permitting
+MRD-017,B1G,Eastgate Realty #15,Residential,304000,5712.1,0.0,0.0,0.0,0.0,CLEAR,Cleared for Standard Permitting
+MRD-018,B1G,Eastgate Realty #56,Residential,224000,5740.4,0.0,0.0,0.0,0.0,CLEAR,Cleared for Standard Permitting
+MRD-019,B1H,Northbridge Partners #13,Civic / Park,550000,8904.0,0.0,0.0,0.0,0.0,CLEAR,Cleared for Standard Permitting
+MRD-020,B1H,Harborline Corp #49,Residential,438000,8910.0,0.0,0.0,0.0,0.0,CLEAR,Cleared for Standard Permitting
+MRD-076,B5A,Bayfront Dev #47,Residential,227000,5426.4,0.0,0.0,0.0,0.0,CLEAR,Cleared for Standard Permitting
+MRD-095,B6A,Summit Capital #63,Residential,294000,8830.3,0.0,0.0,0.0,0.0,CLEAR,Cleared for Standard Permitting
+MRD-105,B6E,Valley Civic #17,Civic / Park,369000,9216.3,0.0,0.0,0.0,0.0,CLEAR,Cleared for Standard Permitting
+MRD-106,B6E,Westport Logistics #47,Residential,324000,8933.2,0.0,0.0,0.0,0.0,CLEAR,Cleared for Standard Permitting
+MRD-107,B6F,Eastgate Realty #33,Residential,314000,5791.9,0.0,0.0,0.0,0.0,CLEAR,Cleared for Standard Permitting
+MRD-108,B6F,Northbridge Partners #40,Industrial,688000,5618.1,0.0,0.0,0.0,0.0,CLEAR,Cleared for Standard Permitting
+MRD-109,B6F,Valley Civic #47,Mixed Use,803000,5786.7,0.0,0.0,0.0,0.0,CLEAR,Cleared for Standard Permitting
+MRD-110,B6G,Riverbend Group #67,Commercial,1252000,8908.4,0.0,0.0,0.0,0.0,CLEAR,Cleared for Standard Permitting
+MRD-111,B6G,Alder Holdings #68,Industrial,1201000,8718.2,0.0,0.0,0.0,0.0,CLEAR,Cleared for Standard Permitting
+MRD-112,B6H,Oakwood Estates #14,Residential,431000,5662.9,0.0,0.0,1.5,0.0,CLEAR,Cleared for Standard Permitting

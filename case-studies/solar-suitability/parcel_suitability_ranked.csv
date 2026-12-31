@@ -1,0 +1,61 @@
+rank,parcel_id,sector,owner,zoning,raw_area_ha,mean_slope_deg,pct_area_le5_deg,pct_area_le10_deg,usable_ha,dist_substation_m,dist_tx_line_m,dist_road_m,lease_usd_ha,suitability_score,tier,est_mw,recommended_action
+1,SOL-012,S2-B,Suncrest Holdings #73,Pasture / Range,10.79,1.92,100.0,100.0,10.79,0.0,0.0,45.2,1860,95.4,SUITABLE,3.78,Advance to feasibility & interconnection study
+2,SOL-013,S2-C,Clearwater Ranch #21,Pasture / Range,11.17,2.05,100.0,100.0,11.17,180.3,0.0,0.0,1610,95.2,SUITABLE,3.91,Advance to feasibility & interconnection study
+3,SOL-001,S1-A,Plains Energy Land #94,Scrub / Vacant,10.71,1.78,100.0,100.0,10.71,323.6,183.3,11.0,1040,94.2,SUITABLE,3.75,Advance to feasibility & interconnection study
+4,SOL-015,S2-E,Cedar Creek Agri #31,Pasture / Range,9.53,2.09,100.0,100.0,9.53,127.2,75.0,41.9,1560,94.2,SUITABLE,3.34,Advance to feasibility & interconnection study
+5,SOL-016,S2-F,South Fork Partners #71,Agricultural,9.58,1.84,100.0,100.0,9.58,274.9,144.3,0.0,1690,91.1,SUITABLE,3.35,Advance to feasibility & interconnection study
+6,SOL-017,S2-G,Plains Energy Land #61,Pasture / Range,11.13,2.2,100.0,100.0,11.13,427.9,146.1,57.1,1530,90.2,SUITABLE,3.9,Advance to feasibility & interconnection study
+7,SOL-002,S1-B,Prairie Gate Corp #37,Agricultural,10.18,2.17,100.0,100.0,10.18,153.2,153.2,19.0,2220,90.2,SUITABLE,3.56,Advance to feasibility & interconnection study
+8,SOL-014,S2-D,Cedar Creek Agri #13,Industrial,10.43,1.34,100.0,100.0,10.43,240.9,0.0,33.3,3190,89.7,SUITABLE,3.65,Advance to feasibility & interconnection study
+9,SOL-003,S1-C,South Fork Partners #32,Agricultural,9.01,1.32,100.0,100.0,9.01,261.2,224.5,0.0,2100,88.9,SUITABLE,3.15,Advance to feasibility & interconnection study
+10,SOL-008,S1-H,Mesa Verde Farms #93,Agricultural,10.52,2.46,97.5,100.0,10.26,610.2,0.0,0.0,1680,88.8,SUITABLE,3.59,Advance to feasibility & interconnection study
+11,SOL-011,S2-A,Ironwood Industrial #21,Industrial,10.18,2.24,100.0,100.0,10.18,274.4,0.0,59.0,3340,88.5,SUITABLE,3.56,Advance to feasibility & interconnection study
+12,SOL-007,S1-G,Timberline Estates #19,Pasture / Range,9.59,1.62,100.0,100.0,9.59,722.4,139.7,0.0,1840,87.2,SUITABLE,3.36,Advance to feasibility & interconnection study
+13,SOL-006,S1-F,Suncrest Holdings #87,Scrub / Vacant,11.23,2.39,100.0,100.0,11.23,576.2,491.7,0.0,1350,86.9,SUITABLE,3.93,Advance to feasibility & interconnection study
+14,SOL-004,S1-D,Prairie Gate Corp #61,Agricultural,10.56,1.43,100.0,100.0,10.56,552.6,345.2,40.2,2200,83.5,SUITABLE,3.7,Advance to feasibility & interconnection study
+15,SOL-005,S1-E,Redrock Trust #24,Agricultural,11.86,1.63,100.0,100.0,11.86,496.3,447.6,0.0,2300,83.1,SUITABLE,4.15,Advance to feasibility & interconnection study
+16,SOL-029,S3-I,Plains Energy Land #32,Pasture / Range,9.1,4.12,70.7,98.5,6.43,90.1,0.0,0.0,1870,84.9,CONDITIONAL,0.0,Partial grading / layout redesign review
+17,SOL-018,S2-H,Highland Ranch LLC #54,Agricultural,10.9,4.72,54.3,100.0,5.91,233.8,0.0,76.1,1850,75.6,CONDITIONAL,0.0,Partial grading / layout redesign review
+18,SOL-025,S3-E,Cedar Creek Agri #88,Pasture / Range,11.21,5.64,44.3,100.0,4.97,0.0,0.0,56.2,1890,75.6,CONDITIONAL,0.0,Partial grading / layout redesign review
+19,SOL-023,S3-C,Highland Ranch LLC #25,Scrub / Vacant,10.06,6.91,37.2,77.7,3.74,397.9,134.5,0.0,1380,71.1,CONDITIONAL,0.0,Partial grading / layout redesign review
+20,SOL-026,S3-F,Redrock Trust #72,Industrial,10.35,5.08,45.3,99.6,4.69,257.7,0.0,11.4,3390,70.1,CONDITIONAL,0.0,Partial grading / layout redesign review
+21,SOL-030,S3-J,Highland Ranch LLC #71,Agricultural,11.95,5.28,49.2,94.2,5.88,466.9,0.0,169.7,1940,69.6,CONDITIONAL,0.0,Partial grading / layout redesign review
+22,SOL-021,S3-A,Ironwood Industrial #60,Agricultural,10.88,4.93,53.4,100.0,5.81,423.4,227.0,173.0,1770,69.2,CONDITIONAL,0.0,Partial grading / layout redesign review
+23,SOL-034,S4-D,Suncrest Holdings #42,Agricultural,9.17,5.56,42.6,100.0,3.91,443.0,290.8,0.0,2130,66.1,CONDITIONAL,0.0,Partial grading / layout redesign review
+24,SOL-042,S5-B,Prairie Gate Corp #47,Scrub / Vacant,10.25,6.5,35.2,84.2,3.61,1124.0,1021.9,131.0,1020,51.1,CONDITIONAL,0.0,Partial grading / layout redesign review
+25,SOL-028,S3-H,Highland Ranch LLC #37,Pasture / Range,9.8,7.3,14.1,90.6,1.38,0.0,0.0,122.8,1820,64.2,EXCLUDED,0.0,Terrain or access constraint - exclude
+26,SOL-027,S3-G,Mesa Verde Farms #93,Pasture / Range,10.74,5.54,25.0,99.9,2.69,366.7,0.0,237.3,1400,63.8,EXCLUDED,0.0,Terrain or access constraint - exclude
+27,SOL-035,S4-E,Redrock Trust #10,Industrial,10.65,6.22,25.3,100.0,2.69,343.3,0.0,0.0,3200,63.1,EXCLUDED,0.0,Terrain or access constraint - exclude
+28,SOL-024,S3-D,Suncrest Holdings #51,Scrub / Vacant,10.88,8.07,6.7,84.7,0.73,206.7,20.7,152.2,1160,61.9,EXCLUDED,0.0,Terrain or access constraint - exclude
+29,SOL-009,S1-I,Prairie Gate Corp #35,Scrub / Vacant,10.62,9.63,12.5,44.3,1.33,630.4,224.1,0.0,1380,59.0,EXCLUDED,0.0,Terrain or access constraint - exclude
+30,SOL-039,S4-I,Prairie Gate Corp #55,Pasture / Range,11.83,17.44,0.0,0.7,0.0,255.0,183.1,0.0,1570,57.3,EXCLUDED,0.0,Terrain or access constraint - exclude
+31,SOL-022,S3-B,Prairie Gate Corp #52,Agricultural,10.41,7.56,16.7,75.8,1.74,335.7,274.0,118.1,2370,55.5,EXCLUDED,0.0,Terrain or access constraint - exclude
+32,SOL-037,S4-G,Mesa Verde Farms #24,Scrub / Vacant,10.87,15.21,0.0,0.0,0.0,452.8,282.3,0.0,1550,55.1,EXCLUDED,0.0,Terrain or access constraint - exclude
+33,SOL-019,S2-I,Clearwater Ranch #41,Agricultural,10.7,9.68,0.0,58.8,0.0,252.7,141.4,0.0,2180,54.8,EXCLUDED,0.0,Terrain or access constraint - exclude
+34,SOL-036,S4-F,Suncrest Holdings #58,Agricultural,11.9,10.15,0.0,39.9,0.0,430.0,65.7,0.0,2220,53.8,EXCLUDED,0.0,Terrain or access constraint - exclude
+35,SOL-020,S2-J,Timberline Estates #20,Agricultural,9.85,8.89,11.2,56.4,1.11,541.5,280.2,49.5,2360,52.7,EXCLUDED,0.0,Terrain or access constraint - exclude
+36,SOL-040,S4-J,Redrock Trust #79,Agricultural,10.55,13.2,0.0,6.2,0.0,538.7,151.2,0.0,1960,52.5,EXCLUDED,0.0,Terrain or access constraint - exclude
+37,SOL-058,S6-H,Ironwood Industrial #25,Scrub / Vacant,10.78,11.21,26.1,46.4,2.81,1043.3,630.9,162.1,1330,52.0,EXCLUDED,0.0,Terrain or access constraint - exclude
+38,SOL-046,S5-F,Timberline Estates #10,Agricultural,10.48,19.57,0.0,0.0,0.0,807.6,0.0,0.0,1980,51.7,EXCLUDED,0.0,Terrain or access constraint - exclude
+39,SOL-038,S4-H,Suncrest Holdings #10,Industrial,10.95,15.7,0.0,0.0,0.0,241.4,239.7,0.0,3570,51.0,EXCLUDED,0.0,Terrain or access constraint - exclude
+40,SOL-057,S6-G,Suncrest Holdings #51,Pasture / Range,9.64,9.75,22.9,56.3,2.21,1102.2,263.4,316.2,1820,49.7,EXCLUDED,0.0,Terrain or access constraint - exclude
+41,SOL-044,S5-D,Mesa Verde Farms #98,Agricultural,10.36,6.9,21.6,85.5,2.24,783.2,350.2,277.8,2230,49.6,EXCLUDED,0.0,Terrain or access constraint - exclude
+42,SOL-045,S5-E,Highland Ranch LLC #39,Industrial,11.07,13.32,4.3,20.4,0.47,745.7,0.0,99.6,3340,49.6,EXCLUDED,0.0,Terrain or access constraint - exclude
+43,SOL-055,S6-E,Highland Ranch LLC #89,Scrub / Vacant,10.61,12.93,0.0,22.0,0.0,1151.0,127.4,133.4,1100,49.3,EXCLUDED,0.0,Terrain or access constraint - exclude
+44,SOL-043,S5-C,Plains Energy Land #87,Pasture / Range,11.03,6.75,15.6,100.0,1.72,971.1,733.6,0.0,1510,48.9,EXCLUDED,0.0,Terrain or access constraint - exclude
+45,SOL-032,S4-B,Timberline Estates #89,Pasture / Range,10.95,14.09,0.0,0.1,0.0,718.9,629.7,0.0,1500,47.3,EXCLUDED,0.0,Terrain or access constraint - exclude
+46,SOL-010,S1-J,Timberline Estates #31,Scrub / Vacant,9.96,12.34,0.0,21.5,0.0,800.0,619.6,45.3,1520,46.8,EXCLUDED,0.0,Terrain or access constraint - exclude
+47,SOL-031,S4-A,Cedar Creek Agri #15,Pasture / Range,10.13,11.52,0.0,34.1,0.0,780.2,627.2,0.0,1720,46.0,EXCLUDED,0.0,Terrain or access constraint - exclude
+48,SOL-033,S4-C,Kestrel Realty #27,Agricultural,9.5,12.46,0.0,15.0,0.0,727.9,536.2,0.0,2010,45.7,EXCLUDED,0.0,Terrain or access constraint - exclude
+49,SOL-049,S5-I,Prairie Gate Corp #99,Agricultural,10.94,14.03,0.0,13.8,0.0,647.5,592.1,0.0,2100,45.5,EXCLUDED,0.0,Terrain or access constraint - exclude
+50,SOL-048,S5-H,Prairie Gate Corp #33,Pasture / Range,11.19,18.23,0.0,0.0,0.0,637.7,630.8,139.7,1770,44.8,EXCLUDED,0.0,Terrain or access constraint - exclude
+51,SOL-047,S5-G,Timberline Estates #93,Agricultural,10.56,19.46,0.0,0.0,0.0,754.4,344.2,235.2,1920,44.2,EXCLUDED,0.0,Terrain or access constraint - exclude
+52,SOL-056,S6-F,Mesa Verde Farms #66,Industrial,9.53,11.84,0.0,36.0,0.0,1197.4,0.0,0.0,3770,43.8,EXCLUDED,0.0,Terrain or access constraint - exclude
+53,SOL-053,S6-C,Mesa Verde Farms #74,Pasture / Range,11.21,8.12,15.6,71.3,1.75,1294.5,874.2,0.0,1780,43.0,EXCLUDED,0.0,Terrain or access constraint - exclude
+54,SOL-050,S5-J,Mesa Verde Farms #71,Pasture / Range,9.93,14.74,0.0,0.0,0.0,823.8,568.6,289.0,1310,42.8,EXCLUDED,0.0,Terrain or access constraint - exclude
+55,SOL-054,S6-D,Kestrel Realty #12,Agricultural,11.56,9.7,4.7,54.3,0.54,1165.0,507.2,335.3,2380,36.5,EXCLUDED,0.0,Terrain or access constraint - exclude
+56,SOL-041,S5-A,Mesa Verde Farms #46,Scrub / Vacant,10.76,11.68,0.0,11.6,0.0,1157.3,989.7,274.7,1060,36.3,EXCLUDED,0.0,Terrain or access constraint - exclude
+57,SOL-059,S6-I,Prairie Gate Corp #95,Agricultural,11.4,14.57,0.0,8.0,0.0,1041.3,998.7,0.0,2330,35.7,EXCLUDED,0.0,Terrain or access constraint - exclude
+58,SOL-060,S6-J,Kestrel Realty #95,Pasture / Range,10.93,13.9,0.0,0.4,0.0,1128.7,940.0,270.4,1430,35.0,EXCLUDED,0.0,Terrain or access constraint - exclude
+59,SOL-052,S6-B,Ironwood Industrial #11,Scrub / Vacant,11.32,12.61,0.0,9.7,0.0,1503.7,1245.8,110.1,1100,32.8,EXCLUDED,0.0,Terrain or access constraint - exclude
+60,SOL-051,S6-A,Suncrest Holdings #62,Pasture / Range,11.06,9.43,0.0,84.6,0.0,1535.4,1411.3,485.2,1560,23.7,EXCLUDED,0.0,Terrain or access constraint - exclude
