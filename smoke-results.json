@@ -1,0 +1,142 @@
+{
+  "target": "https://selrach84.github.io/qgis-automation-lab/",
+  "timestamp": "2027-01-01T04:45:28+08:00",
+  "oracle": "HTTP fetch + SHA-256 compare + YouTube oEmbed API",
+  "checks": [
+    {
+      "section": "POSITIVE (live site)",
+      "name": "index.html live 200",
+      "ok": true,
+      "detail": "http=200 bytes=18940"
+    },
+    {
+      "section": "POSITIVE (live site)",
+      "name": "index.html sha matches local",
+      "ok": true,
+      "detail": "7865d63c205f845c vs 7865d63c205f845c"
+    },
+    {
+      "section": "POSITIVE (live site)",
+      "name": "services.html live 200",
+      "ok": true,
+      "detail": "http=200 bytes=12531"
+    },
+    {
+      "section": "POSITIVE (live site)",
+      "name": "services.html sha matches local",
+      "ok": true,
+      "detail": "34c5aa0eaf229321 vs 34c5aa0eaf229321"
+    },
+    {
+      "section": "POSITIVE (live site)",
+      "name": "assets resolve (42 links)",
+      "ok": true,
+      "detail": "all 200"
+    },
+    {
+      "section": "POSITIVE (live site)",
+      "name": "free sample run CTA on index",
+      "ok": true,
+      "detail": "present"
+    },
+    {
+      "section": "POSITIVE (live site)",
+      "name": "walkthrough URL on index",
+      "ok": true,
+      "detail": "present"
+    },
+    {
+      "section": "POSITIVE (live site)",
+      "name": "canonical = live URL",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "section": "POSITIVE (live site)",
+      "name": "services page lists 4 packages",
+      "ok": true,
+      "detail": "count=4"
+    },
+    {
+      "section": "POSITIVE (live site)",
+      "name": "JSON-LD parses (index)",
+      "ok": true,
+      "detail": "present"
+    },
+    {
+      "section": "POSITIVE (live site)",
+      "name": "youtube links resolve via oembed (6 ids)",
+      "ok": true,
+      "detail": "ok=6 fail=[]"
+    },
+    {
+      "section": "NEGATIVE (isolated known-bad fixture)",
+      "name": "index.html live 200",
+      "ok": true,
+      "detail": "http=200 bytes=18886"
+    },
+    {
+      "section": "NEGATIVE (isolated known-bad fixture)",
+      "name": "index.html sha matches local",
+      "ok": true,
+      "detail": "619b8dcf308d23c4 vs 619b8dcf308d23c4"
+    },
+    {
+      "section": "NEGATIVE (isolated known-bad fixture)",
+      "name": "services.html live 200",
+      "ok": true,
+      "detail": "http=200 bytes=12531"
+    },
+    {
+      "section": "NEGATIVE (isolated known-bad fixture)",
+      "name": "services.html sha matches local",
+      "ok": true,
+      "detail": "34c5aa0eaf229321 vs 34c5aa0eaf229321"
+    },
+    {
+      "section": "NEGATIVE (isolated known-bad fixture)",
+      "name": "assets resolve (43 links)",
+      "ok": false,
+      "detail": "case-studies/flood-screening/flood-screening_report_MISSING.pdf->ERR HTTP Error 404: File not found"
+    },
+    {
+      "section": "NEGATIVE (isolated known-bad fixture)",
+      "name": "free sample run CTA on index",
+      "ok": false,
+      "detail": "MISSING"
+    },
+    {
+      "section": "NEGATIVE (isolated known-bad fixture)",
+      "name": "walkthrough URL on index",
+      "ok": false,
+      "detail": "MISSING"
+    },
+    {
+      "section": "NEGATIVE (isolated known-bad fixture)",
+      "name": "canonical = live URL",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "section": "NEGATIVE (isolated known-bad fixture)",
+      "name": "services page lists 4 packages",
+      "ok": true,
+      "detail": "count=4"
+    },
+    {
+      "section": "NEGATIVE (isolated known-bad fixture)",
+      "name": "JSON-LD parses (index)",
+      "ok": true,
+      "detail": "present"
+    },
+    {
+      "section": "NEGATIVE (isolated known-bad fixture)",
+      "name": "youtube links resolve via oembed (6 ids)",
+      "ok": false,
+      "detail": "ok=5 fail=['AAAAAAAAAAA: HTTP Error 404: Not Found']"
+    }
+  ],
+  "passed": 18,
+  "total": 22,
+  "verdict": "PASS"
+}
