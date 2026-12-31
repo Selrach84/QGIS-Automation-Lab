@@ -1,0 +1,5 @@
+name,category,type,lat,lon,source,display_name,osm_type,osm_id
+Cluj-Napoca,boundary,administrative,46.769379,23.5899542,osm-place-search,"Cluj-Napoca, Zona Metropolitană Cluj, Cluj, România",relation,3277038
+Brașov,boundary,administrative,45.6525105,25.6105654,osm-place-search,"Brașov, Zona Metropolitană Brașov, Brașov, România",relation,10367676
+Strada Lipscani,highway,residential,44.4332042,26.0942874,geocoding,"Strada Lipscani, Belvedere, Mihai Vodă, Antim, Sector 5, București, 050021, România",way,231242713
+Castelul Bran,historic,castle,45.5150774,25.3672373,geocoding,"Castelul Bran, 495-498, Strada General Traian Moșoiu, Predeluț, Bran, Brașov, 507025, România",relation,3300200

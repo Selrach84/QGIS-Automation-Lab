@@ -1,0 +1,70 @@
+{
+  "source_video": "https://youtu.be/hnNqSaR9vqo",
+  "source_duration_sec": 782,
+  "total_pipeline_sec": 17.62,
+  "steps": [
+    {
+      "label": "OSM Place Search - Romania boundary polygon (Nominatim)",
+      "cmd": "GET https://nominatim.openstreetmap.org/search?q=Romania&format=jsonv2&polygon_geojson=1",
+      "returncode": 0,
+      "elapsed_sec": 0.18,
+      "stdout": "relation/90689  Rom\u00e2nia  bbox=['43.6188114', '48.2654738', '20.2619955', '30.0454257']"
+    },
+    {
+      "label": "OSM Place Search - point result: Cluj-Napoca, Romania",
+      "cmd": "GET https://nominatim.openstreetmap.org/search?q=Cluj-Napoca,+Romania&format=jsonv2",
+      "returncode": 0,
+      "elapsed_sec": 0.07,
+      "stdout": "46.7693790, 23.5899542  Cluj-Napoca, Zona Metropolitan\u0103 Cluj, Cluj, Rom\u00e2nia"
+    },
+    {
+      "label": "OSM Place Search - point result: Bra\u0219ov, Romania",
+      "cmd": "GET https://nominatim.openstreetmap.org/search?q=Bra\u0219ov,+Romania&format=jsonv2",
+      "returncode": 0,
+      "elapsed_sec": 0.07,
+      "stdout": "45.6525105, 25.6105654  Bra\u0219ov, Zona Metropolitan\u0103 Bra\u0219ov, Bra\u0219ov, Rom\u00e2nia"
+    },
+    {
+      "label": "Geocoding - address lookup: Strada Lipscani, Bucure\u0219ti, Romania",
+      "cmd": "GET https://nominatim.openstreetmap.org/search?q=Strada+Lipscani,+Bucure\u0219ti,+Romania&format=jsonv2",
+      "returncode": 0,
+      "elapsed_sec": 0.07,
+      "stdout": "44.4332042, 26.0942874  Strada Lipscani, Belvedere, Mihai Vod\u0103, Antim, Sector 5, Bucure\u0219ti, 050021, Rom\u00e2nia"
+    },
+    {
+      "label": "Geocoding - address lookup: Castelul Bran, Romania",
+      "cmd": "GET https://nominatim.openstreetmap.org/search?q=Castelul+Bran,+Romania&format=jsonv2",
+      "returncode": 0,
+      "elapsed_sec": 0.07,
+      "stdout": "45.5150774, 25.3672373  Castelul Bran, 495-498, Strada General Traian Mo\u0219oiu, Predelu\u021b, Bran, Bra\u0219ov, 507025, Rom\u00e2nia"
+    },
+    {
+      "label": "Create mask layer - extent minus Romania (native:difference)",
+      "cmd": "qgis-pp-cli run native:difference INPUT=data/extent_box.geojson OVERLAY=data/romania_boundary.geojson OUTPUT=after/mask.gpkg",
+      "returncode": 0,
+      "elapsed_sec": 2.17,
+      "stdout": "OUTPUT               after/mask.gpkg\n"
+    },
+    {
+      "label": "Reproject boundary to Web Mercator (native:reprojectlayer)",
+      "cmd": "qgis-pp-cli run native:reprojectlayer INPUT=data/romania_boundary.geojson TARGET_CRS=EPSG:3857 OUTPUT=after/romania_boundary_3857.gpkg",
+      "returncode": 0,
+      "elapsed_sec": 2.23,
+      "stdout": "OUTPUT               after/romania_boundary_3857.gpkg\n"
+    },
+    {
+      "label": "Create point layer from search results (native:reprojectlayer)",
+      "cmd": "qgis-pp-cli run native:reprojectlayer INPUT=data/geocoded_points.geojson TARGET_CRS=EPSG:3857 OUTPUT=after/geocoded_points.gpkg",
+      "returncode": 0,
+      "elapsed_sec": 2.43,
+      "stdout": "OUTPUT               after/geocoded_points.gpkg\n"
+    },
+    {
+      "label": "Styled map + Print Layout PDF/PNG + QGS project (PyQGIS)",
+      "cmd": "qgis-pp-cli py script render_map.py",
+      "returncode": 0,
+      "elapsed_sec": 4.56,
+      "stdout": "t(\"Helvetica Neue\", 9, QFont.Weight.Bold))\n/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-placesearch-demo/render_map.py:264: DeprecationWarning: QgsLayoutItemLegend.setStyleFont() is deprecated: Since 3.40. Use QgsLegendStyle.setTextFormat() from style() instead.\n  legend.setStyleFont(QgsLegendStyle.SymbolLabel, QFont(\"Helvetica Neue\", 7))\n/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-placesearch-demo/render_map.py:266: DeprecationWarning: QgsLayoutItemLegend.setAutoUpdateModel() is deprecated: Since 4.0. Use setSyncMode() instead.\n  legend.setAutoUpdateModel(False)\n/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-placesearch-demo/render_map.py:289: DeprecationWarning: QgsLayoutItemScaleBar.setFillColor() is deprecated: Since 3.40. Use setFillSymbol() instead.\n  scalebar.setFillColor(QColor(\"#0284c7\"))\n/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-placesearch-demo/render_map.py:290: DeprecationWarning: QgsLayoutItemScaleBar.setFillColor2() is deprecated: Since 3.40. Use setAlternateFillSymbol() instead.\n  scalebar.setFillColor2(QColor(\"#e2e8f0\"))\n/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-placesearch-demo/render_map.py:291: DeprecationWarning: QgsLayoutItemScaleBar.setLineColor() is deprecated: Since 3.40. Use setLineSymbol() instead.\n  scalebar.setLineColor(QColor(\"#0f172a\"))\nERROR 6: The PNG driver does not support update access to existing datasets.\n"
+    }
+  ]
+}

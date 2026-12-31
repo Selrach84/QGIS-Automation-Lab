@@ -1,0 +1,21 @@
+{
+  "qgis_version": "4.4.0-Auckland",
+  "place": "Romania",
+  "boundary_area_km2": 243670.1,
+  "places_found": 4,
+  "pyqgis_render_sec": 2.94,
+  "outputs": {
+    "mask": "/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-placesearch-demo/after/mask.gpkg",
+    "boundary_3857": "/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-placesearch-demo/after/romania_boundary_3857.gpkg",
+    "points": "/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-placesearch-demo/after/geocoded_points.gpkg",
+    "points_table": "/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-placesearch-demo/after/geocoded_points_table.csv",
+    "before_png": "/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-placesearch-demo/after/before_basemap.png",
+    "after_png": "/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-placesearch-demo/after/after_map_raw.png",
+    "layout_png": "/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-placesearch-demo/after/place_search_layout.png",
+    "pdf": "/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-placesearch-demo/after/place_search_report.pdf",
+    "qgs": "/Users/charlesdenzelsegovia/.gemini/antigravity/scratch/qgis-portfolio-placesearch-demo/after/place_search.qgs"
+  },
+  "geocode_cli_sec": 11.85,
+  "total_sec": 17.62,
+  "manual_tutorial_sec": 782
+}

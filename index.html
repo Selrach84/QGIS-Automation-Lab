@@ -94,8 +94,25 @@ code{background:#111f33;border:1px solid #1e3a5f;border-radius:6px;padding:1px 6
 
 <section id="case-studies">
   <h2>Flagship case studies</h2>
-  <p class="lede">Five before/after runs, each recorded from the real CLI workflow with the finished map layout and PDF report shown as proof. Watch the 30–60 second capture, then open the full PDF report linked beside it.</p>
+  <p class="lede">Six before/after runs, each recorded from the real CLI workflow with the finished map layout and PDF report shown as proof. Watch the 30–60 second capture, then open the full PDF report linked beside it.</p>
 
+<article class="case" id="place-search">
+  <h3>OSM Place Search &amp; Geocoding Automation (Romania)</h3>
+  <p class="meta">13-minute QGIS tutorial recreated in 17.6 seconds &nbsp;·&nbsp; <span class="runtime">runtime 17.6 s</span> &nbsp;·&nbsp; rendered natively in QGIS 4.4.0</p>
+  <div class="case-grid">
+    <div>
+      <video controls preload="metadata" poster="case-studies/place-search/thumbnail.png">
+        <source src="case-studies/place-search/place-search_demo.mp4" type="video/mp4">
+      </video>
+    </div>
+    <div>
+      <div class="chips"><span class="chip">Romania boundary polygon from OSM - 243,670 km2</span><span class="chip">4 geocoded places (2 cities + 2 addresses/POI)</span><span class="chip">Mask layer: extent minus Romania</span><span class="chip">17.6 s vs 13:02 manual tutorial = 44x faster</span></div>
+      <strong>Deliverables</strong>
+      <ul class="deliv"><li>Print-ready A4 map report PDF</li><li>Styled QGIS project with 3 basemaps (OSM, OpenTopo, Satellite)</li><li>Boundary, mask and geocoded point GeoPackages</li><li>Geocoded attribute table CSV</li></ul>
+      <div class="files"><a href="case-studies/place-search/place-search_report.pdf">Report PDF</a><a href="case-studies/place-search/before.png">Before PNG</a><a href="case-studies/place-search/geocoded_points_table.csv">CSV</a><a href="case-studies/place-search/geocoded_points.gpkg">GeoPackage</a><a href="case-studies/place-search/after.png">After PNG</a><a href="case-studies/place-search/place-search_demo.mp4">Video MP4</a><a href="case-studies/place-search/metrics.json">metrics.json</a><a href="case-studies/place-search/cli_run_log.json">cli_run_log.json</a></div>
+    </div>
+  </div>
+</article>
 <article class="case" id="flood-screening">
   <h3>Flood-Zone Parcel Screening</h3>
   <p class="meta">114 parcels scored, mapped and exported in 9.6 seconds &nbsp;·&nbsp; <span class="runtime">runtime 9.6 s</span> &nbsp;·&nbsp; rendered natively in QGIS 4.4.0</p>
