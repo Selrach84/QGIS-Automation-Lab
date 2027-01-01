@@ -1,0 +1,21 @@
+{
+  "video": "/Users/charlesdenzelsegovia/Projects/hermes-vox/results/qgis-5cap-702bfde29236/01-Ad.mp4",
+  "title": "5 GIS Jobs, One Command: Vectors, Imagery, QA, Metadata, Formats (QGIS Automation)",
+  "tags": [
+    "qgis automation",
+    "gis automation",
+    "qgis python",
+    "pyqgis",
+    "headless qgis",
+    "gis data quality",
+    "gis metadata",
+    "gis format conversion",
+    "geopackage",
+    "shapefile to geopackage",
+    "raster to vector",
+    "feature extraction imagery",
+    "gis workflow",
+    "geospatial automation"
+  ],
+  "description": "Five GIS jobs that normally eat a week of map desk time, run from one command, headless, on QGIS 4 + PyQGIS.\n\nWHAT THIS 55-SECOND REEL COVERS\n1. Create and edit spatial data (vectors) and attributes, straight into a GeoPackage\n2. Extract features from imagery: raster to vector, thresholds and segmentation models\n3. Check quality against acceptance criteria: duplicates, gaps, slivers, dangles, self-intersections and attribute rules, with a defect register\n4. Create metadata: title, abstract, CRS, lineage and keywords written in the same run\n5. Convert GIS data between formats: GeoPackage, Shapefile, GeoJSON, KML, GPX and GeoParquet\n\nTIMESTAMPS\n0:00 Five GIS jobs, one command\n0:05 1. Create and edit vectors and attributes\n0:11 2. Imagery to features\n0:18 3. QA that proves the data\n0:25 4. Metadata built in\n0:30 5. Any format you need\n0:38 Proof from a real run\n0:45 Headless and repeatable\n0:49 Free sample run\n\nPROOF FROM A REAL RUN\n- 144 GPS poles ingested into a GeoPackage\n- 9 defects found by QA: duplicate poles, dangles, attribute errors, self-intersection, short segment\n- 6 repaired automatically, 3 flagged for review\n- every step written to cli_run_log.json\n\nFAQ\nQ: Can QGIS be automated without opening the desktop app?\nA: Yes. qgis-pp-cli wraps qgis_process and PyQGIS, so reprojection, editing, QA checks, metadata and format conversion all run headless from the command line.\nQ: What GIS tasks can be automated end to end?\nA: Creating and editing vector data with attributes, extracting features from imagery, checking quality against acceptance rules, writing metadata, and converting between GeoPackage, Shapefile, GeoJSON, KML, GPX and GeoParquet.\nQ: What does a QA pass check?\nA: Duplicate geometries, gaps, overlaps, slivers, dangles, self-intersections, short segments and attribute domain errors. Each finding gets a code and is either auto-repaired or flagged for review.\nQ: How do I get a sample run?\nA: Open the case studies on the site below and request a free sample run on one of your own datasets.\n\nLINKS\nCase studies and free sample run: https://selrach84.github.io/QGIS-Automation-Lab/\nServices: https://selrach84.github.io/QGIS-Automation-Lab/services.html\n\n#QGIS #GIS #Geospatial #Automation #PyQGIS #GeoPackage #DataQuality"
+}

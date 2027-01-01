@@ -1,0 +1,32 @@
+# QGIS Automation Lab
+
+> Headless QGIS 4 + PyQGIS geoprocessing pipelines delivered as print-ready map layout PDFs, ranked CSVs and clean GeoPackages. Free sample run on your own dataset.
+
+Site: https://selrach84.github.io/QGIS-Automation-Lab/
+Services: https://selrach84.github.io/QGIS-Automation-Lab/services.html
+YouTube channel: https://www.youtube.com/@QGISAutomationLab
+Contact: csegovia3409702@gmail.com
+Facebook page: https://www.facebook.com/profile.php?id=61598426426454
+
+## What we automate (five capabilities)
+- Create and edit spatial data (vectors) and attributes - into GeoPackage, with attribute repair and CRS handling
+- Extract features from imagery - raster to vector, thresholds and indices, segmentation models (SAM / GeoAI)
+- Check quality against acceptance criteria - duplicates, gaps, overlaps, slivers, dangles, self-intersections, short segments, attribute domain rules, with a QA defect register and auto-repair
+- Create metadata - title, abstract, CRS, lineage, keywords written in the same run
+- Convert GIS data between formats - GeoPackage, Shapefile, GeoJSON, KML, GPX, GeoParquet
+
+## Case studies (each with video, report PDF, before/after maps, metrics and CLI log)
+- Flood-zone parcel screening: https://selrach84.github.io/QGIS-Automation-Lab/case-studies/flood-screening/
+- Solar site suitability: https://selrach84.github.io/QGIS-Automation-Lab/case-studies/solar-suitability/
+- Parcel atlas: https://selrach84.github.io/QGIS-Automation-Lab/case-studies/parcel-atlas/
+- Utility corridor conflicts: https://selrach84.github.io/QGIS-Automation-Lab/case-studies/utility-corridors/
+- Drainage analysis: https://selrach84.github.io/QGIS-Automation-Lab/case-studies/drainage-analysis/
+- Wildfire risk: https://selrach84.github.io/QGIS-Automation-Lab/case-studies/wildfire-risk/
+- Place search and geocoding: https://selrach84.github.io/QGIS-Automation-Lab/case-studies/place-search/
+
+## Videos
+- 5 GIS jobs, one command (Short, 55 s): https://www.youtube.com/shorts/C7rKRx6ydtE
+- 4 major real-world applications of GIS (Short): https://www.youtube.com/shorts/1IeUC-S3MQM
+
+## How it works
+qgis-pp-cli wraps qgis_process and PyQGIS. Every run writes cli_run_log.json, metrics.json and metadata.json next to its outputs, so results are reproducible from the command line.
