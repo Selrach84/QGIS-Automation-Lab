@@ -40,8 +40,8 @@ def main():
             "name": title,
         })
 
-    # 2. VideoObject
-    if not any(n.get("@type") == "VideoObject" and n.get("url", "").find(vid) >= 0 for n in graph):
+    # 2. VideoObject (dedupe on contentUrl — that is the field we write)
+    if not any(n.get("@type") == "VideoObject" and vid in (n.get("contentUrl") or "") for n in graph):
         graph.append({
             "@type": "VideoObject",
             "name": title,
