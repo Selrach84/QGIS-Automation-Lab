@@ -2,193 +2,233 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Sample Services — QGIS Automation Lab</title>
-<meta name="description" content="Four fixed-price QGIS automation services modelled on the 4 major real-world applications of GIS: urban planning & infrastructure, environmental & disaster management, precision agriculture, logistics & supply chain.">
-<style>
-:root{--bg:#0b1220;--panel:#0f1b2d;--panel2:#111f33;--line:#1e3a5f;--cy:#38bdf8;--gr:#34d399;--am:#f59e0b;--rd:#ef4444;--tx:#e2e8f0;--mut:#94a3b8}
-*{box-sizing:border-box}
-body{margin:0;background:#0b1220;color:#e2e8f0;font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
-a{color:#38bdf8}
-.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
-header.hero{background:#0f1b2d;border-bottom:1px solid #1e3a5f;padding:26px 0 30px}
-.brand{display:flex;gap:14px;align-items:center}
-.brand img{width:64px;height:64px;border-radius:14px}
-h1{font-size:32px;margin:0}
-.sub{color:#94a3b8;margin:4px 0 0}
-nav{margin-top:12px;font-size:14px;display:flex;gap:16px;flex-wrap:wrap}
-.badges{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
-.badge{border:1px solid #38bdf8;color:#38bdf8;border-radius:999px;padding:3px 12px;font-size:13px;font-weight:600}
-.badge.g{border-color:#34d399;color:#34d399}
-section{padding:40px 0;border-bottom:1px solid #16283f}
-h2{font-size:26px;margin:0 0 6px}
-.lede{color:#94a3b8;margin:0 0 22px;max-width:860px}
-.svc{background:#0f1b2d;border:1px solid #1e3a5f;border-radius:16px;padding:22px;margin-bottom:20px}
-.svc h3{margin:0 0 4px;font-size:22px}
-.svc .num{color:#38bdf8;font-weight:700}
-.svc p{margin:0 0 10px;color:#cbd5e1}
-.svc ul{margin:6px 0 12px;padding-left:18px;color:#cbd5e1;font-size:14.5px}
-.row{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
-.pill{background:#111f33;border:1px solid #1e3a5f;border-radius:8px;padding:5px 10px;font-size:13.5px;color:#cbd5e1}
-.price{background:#0b1729;border:1px solid #34d399;color:#34d399;border-radius:8px;padding:5px 10px;font-size:14px;font-weight:700}
-.time{background:#0b1729;border:1px solid #f59e0b;color:#f59e0b;border-radius:8px;padding:5px 10px;font-size:14px;font-weight:700}
-.cta{background:linear-gradient(135deg,#0f2a44,#0e1b2e);border:1px solid #38bdf8;border-radius:16px;padding:26px;display:flex;gap:24px;flex-wrap:wrap;align-items:center;justify-content:space-between}
-.cta h2{margin:0 0 6px}
-.cta p{margin:0;color:#cbd5e1;max-width:640px}
-.btn{display:inline-block;background:#38bdf8;color:#08111e;font-weight:700;border-radius:10px;padding:12px 20px;text-decoration:none}
-.proof{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
-.proof a{background:#0b1729;border:1px solid #1e3a5f;border-radius:8px;padding:4px 10px;text-decoration:none;font-size:13.5px}
-footer{padding:26px 0;color:#94a3b8;font-size:14px}
-code{background:#111f33;border:1px solid #1e3a5f;border-radius:6px;padding:1px 6px;font-size:13px;word-break:break-all}
-.sample-contact{display:grid;gap:10px;max-width:100%;text-align:center}
-.sample-contact .whatsapp{display:block;padding:10px 8px;color:#86efcc;border:1px solid #4e9a89;border-radius:10px;font-weight:600;text-decoration:none}
-.whatsapp span{white-space:nowrap}
-.whatsapp:hover,.whatsapp:focus-visible{text-decoration:underline;text-underline-offset:3px}
-.whatsapp:focus-visible{outline:3px solid #fbbf24;outline-offset:3px}
-</style>
-
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GIS Automation Services &amp; Pricing | QGIS Automation Lab</title>
+<meta name="description" content="Compare four QGIS service packages for parcel atlases, flood screening, site suitability and corridor conflicts. See sample prices and request a free run.">
+<meta name="theme-color" content="#081518">
 <link rel="canonical" href="https://selrach84.github.io/QGIS-Automation-Lab/services.html">
+<link rel="icon" href="brand/channel_logo.png">
+<link rel="preload" href="assets/hanken.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/lab.css">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="QGIS Automation Lab">
-<meta property="og:title" content="Sample Services — QGIS Automation Lab">
-<meta property="og:description" content="Four fixed-price QGIS automation services: urban planning & infrastructure, environmental & disaster management, precision agriculture, logistics & supply chain.">
-<meta property="og:image" content="https://selrach84.github.io/QGIS-Automation-Lab/brand/channel_banner.png">
+<meta property="og:url" content="https://selrach84.github.io/QGIS-Automation-Lab/services.html">
+<meta property="og:title" content="GIS Automation Services &amp; Pricing | QGIS Automation Lab">
+<meta property="og:description" content="Compare four QGIS service packages for parcel atlases, flood screening, site suitability and corridor conflicts. See sample prices and request a free run.">
+<meta property="og:image" content="https://selrach84.github.io/QGIS-Automation-Lab/assets/share.png">
+<meta property="og:image:alt" content="QGIS Automation Lab utility corridor map showing the synthetic parcel screening">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Sample Services — QGIS Automation Lab">
-<meta name="twitter:description" content="Four fixed-price QGIS automation services: urban planning & infrastructure, environmental & disaster management, precision agriculture, logistics & supply chain.">
-<meta name="twitter:image" content="https://selrach84.github.io/QGIS-Automation-Lab/brand/channel_banner.png">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "OfferCatalog", "name": "QGIS Automation Lab — sample services", "url": "https://selrach84.github.io/QGIS-Automation-Lab/services.html", "itemListElement": [{"@type": "Offer", "name": "Urban Planning & Infrastructure — Parcel Atlas Pack", "price": "290", "priceCurrency": "USD", "description": "Zoning join, setback envelopes, abutter rings and a multi-page parcel atlas PDF.", "itemOffered": {"@type": "Service", "serviceType": "QGIS parcel atlas automation"}}, {"@type": "Offer", "name": "Environmental & Disaster Management — Flood-Zone Screening Pack", "price": "320", "priceCurrency": "USD", "description": "100-yr and 500-yr flood-zone parcel screening with exposure ranking and print-ready PDF layout.", "itemOffered": {"@type": "Service", "serviceType": "QGIS flood-zone parcel screening"}}, {"@type": "Offer", "name": "Precision Agriculture & Site Suitability — Slope & Access Pack", "price": "280", "priceCurrency": "USD", "description": "DEM slope classes, contours and per-site suitability scoring with a ranked CSV.", "itemOffered": {"@type": "Service", "serviceType": "QGIS solar and terrain site suitability screening"}}, {"@type": "Offer", "name": "Logistics & Supply Chain — Corridor Conflict Pack", "price": "360", "priceCurrency": "USD", "description": "Right-of-way and safety-corridor conflict screening against parcels, utilities and constraint points.", "itemOffered": {"@type": "Service", "serviceType": "QGIS utility corridor conflict screening"}}]}</script>
+<meta name="twitter:title" content="GIS Automation Services &amp; Pricing | QGIS Automation Lab">
+<meta name="twitter:description" content="Compare four QGIS service packages for parcel atlases, flood screening, site suitability and corridor conflicts. See sample prices and request a free run.">
+<meta name="twitter:image" content="https://selrach84.github.io/QGIS-Automation-Lab/assets/share.png">
+<meta name="twitter:image:alt" content="QGIS Automation Lab utility corridor map showing the synthetic parcel screening">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://selrach84.github.io/QGIS-Automation-Lab/#org",
+      "name": "QGIS Automation Lab",
+      "description": "Headless QGIS 4 + PyQGIS geoprocessing pipelines: flood-zone parcel screening, solar site suitability, parcel atlases, utility corridor conflict screening and drainage analysis, delivered as map layout PDFs, CSVs and GeoPackages.",
+      "url": "https://selrach84.github.io/QGIS-Automation-Lab/",
+      "logo": "https://selrach84.github.io/QGIS-Automation-Lab/brand/channel_logo.png",
+      "sameAs": [
+        "https://www.youtube.com/@QGISAutomationLab",
+        "https://www.facebook.com/profile.php?id=61598426426454"
+      ],
+      "email": "csegovai3409702@gmail.com"
+    },
+    {
+      "@type": "OfferCatalog",
+      "name": "QGIS Automation Lab — sample services",
+      "url": "https://selrach84.github.io/QGIS-Automation-Lab/services.html",
+      "itemListElement": [
+        {
+          "@type": "Offer",
+          "name": "Urban Planning & Infrastructure — Parcel Atlas Pack",
+          "price": "290",
+          "priceCurrency": "USD",
+          "description": "Zoning join, setback envelopes, abutter rings and a multi-page parcel atlas PDF. Sample price per district (up to 150 parcels).",
+          "itemOffered": {
+            "@type": "Service",
+            "serviceType": "QGIS parcel atlas automation",
+            "provider": {
+              "@id": "https://selrach84.github.io/QGIS-Automation-Lab/#org"
+            },
+            "name": "Parcel Atlas Pack"
+          },
+          "url": "https://selrach84.github.io/QGIS-Automation-Lab/services.html#svc-1"
+        },
+        {
+          "@type": "Offer",
+          "name": "Environmental & Disaster Management — Flood-Zone Screening Pack",
+          "price": "320",
+          "priceCurrency": "USD",
+          "description": "100-yr and 500-yr flood-zone parcel screening with exposure ranking and print-ready PDF layout. Sample price per district (up to 500 parcels).",
+          "itemOffered": {
+            "@type": "Service",
+            "serviceType": "QGIS flood-zone parcel screening",
+            "provider": {
+              "@id": "https://selrach84.github.io/QGIS-Automation-Lab/#org"
+            },
+            "name": "Flood-Zone Screening Pack"
+          },
+          "url": "https://selrach84.github.io/QGIS-Automation-Lab/services.html#svc-2"
+        },
+        {
+          "@type": "Offer",
+          "name": "Precision Agriculture & Site Suitability — Slope & Access Pack",
+          "price": "280",
+          "priceCurrency": "USD",
+          "description": "DEM slope classes, contours and per-site suitability scoring with a ranked CSV. Sample price per study area (up to 100 sites).",
+          "itemOffered": {
+            "@type": "Service",
+            "serviceType": "QGIS solar and terrain site suitability screening",
+            "provider": {
+              "@id": "https://selrach84.github.io/QGIS-Automation-Lab/#org"
+            },
+            "name": "Slope & Access Pack"
+          },
+          "url": "https://selrach84.github.io/QGIS-Automation-Lab/services.html#svc-3"
+        },
+        {
+          "@type": "Offer",
+          "name": "Logistics & Supply Chain — Corridor Conflict Pack",
+          "price": "360",
+          "priceCurrency": "USD",
+          "description": "Right-of-way and safety-corridor conflict screening against parcels, utilities and constraint points. Sample price per corridor (up to 5 km).",
+          "itemOffered": {
+            "@type": "Service",
+            "serviceType": "QGIS utility corridor conflict screening",
+            "provider": {
+              "@id": "https://selrach84.github.io/QGIS-Automation-Lab/#org"
+            },
+            "name": "Corridor Conflict Pack"
+          },
+          "url": "https://selrach84.github.io/QGIS-Automation-Lab/services.html#svc-4"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "name": "GIS Automation Services & Pricing | QGIS Automation Lab",
+      "url": "https://selrach84.github.io/QGIS-Automation-Lab/services.html",
+      "description": "Compare four QGIS service packages for parcel atlases, flood screening, site suitability and corridor conflicts. See sample prices and request a free run.",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How much does QGIS automation cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sample prices range from $280 for up to 100 sites to $360 for a corridor up to 5 km. The parcel atlas costs $290 for up to 150 parcels and flood screening costs $320 for up to 500. Confirm the scope for a fixed quote in USD."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What can I send for a free sample?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Email one shareable layer such as a corridor line, a parcel layer or an elevation model. Include the question you need answered and the coordinate reference system if you know it. The sample includes a map and CSV report."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I check which parcels a route crosses?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Compare the right-of-way with parcel boundaries. In the synthetic example, a 28 m strip crosses 12 of 90 parcels. The 60 m safety zone touches 24 in total. The CSV lists the overlap in square metres for each parcel."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I edit the results in QGIS?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. A full package includes an editable QGIS project and GeoPackage layers, plus a PDF map, ranked CSV and timed command log. The example runtimes are specific to the sample data."
+          }
+        }
+      ]
+    }
+  ]
+}</script>
+<script src="assets/lab.js" defer></script>
 </head>
 <body>
-<header class="hero">
-  <div class="wrap">
-    <div class="brand">
-      <img src="brand/channel_logo.png" alt="QGIS Automation Lab logo">
-      <div>
-        <h1>Sample Services</h1>
-        <p class="sub">Four fixed-price GIS automation services — modelled on the 4 major real-world applications of GIS, each backed by a working Before/After case study.</p>
-      </div>
-    </div>
-    <nav><a href="index.html">← Portfolio</a> <a href="#svc-1">1 Urban</a> <a href="#svc-2">2 Environment</a> <a href="#svc-3">3 Agriculture</a> <a href="#svc-4">4 Logistics</a> <a href="#free">Free sample run</a> <a href="https://www.youtube.com/shorts/1IeUC-S3MQM" target="_blank" rel="noopener">Watch the Short ↗</a></nav>
-    <div class="badges">
-      <span class="badge">QGIS 4.4 CLI</span>
-      <span class="badge g">PyQGIS</span>
-      <span class="badge">Fixed-price outputs</span>
-      <span class="badge g">Free sample run</span>
-    </div>
-  </div>
-</header>
-
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap mast">
+<a class="brand" href="index.html"><span><img src="brand/channel_logo.png" alt=""></span>QGIS Automation Lab</a>
+<nav id="navigation" aria-label="Main"><a href="index.html" >Overview</a><a href="index.html#case-studies">Case studies</a><a href="services.html" aria-current="page">Services</a><a href="#walkthrough">FAQ</a></nav>
+<a class="outline" href="#free">Free sample <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+<button class="menu" aria-label="Menu" aria-controls="navigation" aria-expanded="false"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M2 7h20M2 17h20"/></svg></button>
+</div></header>
+<main id="main">
+<section class="night service-lead">
 <div class="wrap">
-
-<section>
-  <h2>How a service runs</h2>
-  <p class="lede">You send layers in any common format (GeoJSON, Shapefile, GeoPackage, GeoPackage/DEM GeoTIFF). The headless QGIS 4 + PyQGIS pipeline does the buffering, intersecting, spatial joins, slope/flow analysis and layout export. You get a print-ready map layout PDF, a ranked CSV, a clean GeoPackage and the editable QGIS project — plus the exact CLI command log with timings.</p>
-</section>
-
-<section id="services">
-  <h2>The four sample services</h2>
-  <p class="lede">Sample pricing shown — each package is quoted per dataset size. Every service below is the same pipeline that produced the case study linked beside it.</p>
-
-  <article class="svc" id="svc-1">
-    <h3><span class="num">1 ·</span> Urban Planning &amp; Infrastructure — Parcel Atlas Pack</h3>
-    <p>Zoning join for every parcel, setbacks and abutter rings, and a multi-page atlas with one featured parcel per sheet.</p>
-    <ul>
-      <li>Zoned parcel layer (spatial join to zoning districts) + parcel area/coverage stats</li>
-      <li>Setback envelopes and abutter ring buffers</li>
-      <li>Multi-page A4 landscape atlas PDF — one sheet per featured parcel</li>
-      <li>Map layout PDF, ranked CSV, GeoPackage, editable <code>.qgs</code>, CLI log</li>
-    </ul>
-    <div class="row">
-      <span class="price">Sample price: $290 per district (up to 150 parcels)</span>
-      <span class="time">Sample run: 80 parcels → 15 sheets in 39 s</span>
-    </div>
-    <div class="proof">
-      <a href="case-studies/parcel-atlas/parcel-atlas_report.pdf">Case study PDF (15 pages)</a>
-      <a href="case-studies/parcel-atlas/parcel-atlas_demo.mp4">Case study video</a>
-    </div>
-  </article>
-
-  <article class="svc" id="svc-2">
-    <h3><span class="num">2 ·</span> Environmental &amp; Disaster Management — Flood-Zone Screening Pack</h3>
-    <p>Screens every parcel against 100-yr and 500-yr flood zones and ranks exposure by assessed value.</p>
-    <ul>
-      <li>Flood zone buffers (e.g. 100-yr Zone AE, 500-yr Zone X500)</li>
-      <li>Parcel intersection, risk tiering, exposure totals</li>
-      <li>Print-ready A4 map layout PDF with legend, scale bar and KPI table</li>
-      <li>Ranked CSV risk register, screened GeoPackage, editable <code>.qgs</code>, CLI log</li>
-    </ul>
-    <div class="row">
-      <span class="price">Sample price: $320 per district (up to 500 parcels)</span>
-      <span class="time">Sample run: 114 parcels in 9.6 s</span>
-    </div>
-    <div class="proof">
-      <a href="case-studies/flood-screening/flood-screening_report.pdf">Case study PDF</a>
-      <a href="case-studies/flood-screening/flood-screening_demo.mp4">Case study video</a>
-    </div>
-  </article>
-
-  <article class="svc" id="svc-3">
-    <h3><span class="num">3 ·</span> Precision Agriculture &amp; Site Suitability — Slope &amp; Access Pack</h3>
-    <p>Terrain-aware site ranking: DEM slope classes, contour lines, distances to grid/roads/water and a suitability score per site.</p>
-    <ul>
-      <li>Slope classification, hillshade, contour linework</li>
-      <li>Suitability scoring per parcel or field (terrain, access, proximity)</li>
-      <li>Suitability map layout PDF + ranked suitability CSV</li>
-      <li>Screened GeoPackage, editable <code>.qgs</code>, CLI log</li>
-    </ul>
-    <div class="row">
-      <span class="price">Sample price: $280 per study area (up to 100 sites)</span>
-      <span class="time">Sample run: 60 parcels → 15 Tier-A sites in 33.8 s</span>
-    </div>
-    <div class="proof">
-      <a href="case-studies/solar-suitability/solar-suitability_report.pdf">Case study PDF</a>
-      <a href="case-studies/solar-suitability/solar-suitability_demo.mp4">Case study video</a>
-    </div>
-  </article>
-
-  <article class="svc" id="svc-4">
-    <h3><span class="num">4 ·</span> Logistics &amp; Supply Chain — Corridor Conflict Pack</h3>
-    <p>Screens a proposed corridor against parcels, existing utilities and constraint points; returns crossings, easement area and a conflict register.</p>
-    <ul>
-      <li>Right-of-way and safety-corridor buffers</li>
-      <li>Parcel crossings, easement area, assessed-value exposure</li>
-      <li>Utility crossings + constraint conflicts (trees, culverts, etc.)</li>
-      <li>Corridor map layout PDF, conflict register CSV, GeoPackages, CLI log</li>
-    </ul>
-    <div class="row">
-      <span class="price">Sample price: $360 per corridor (up to 5 km)</span>
-      <span class="time">Sample run: 2.45 km corridor, 90 parcels in 28.9 s</span>
-    </div>
-    <div class="proof">
-      <a href="case-studies/utility-corridors/utility-corridors_report.pdf">Case study PDF</a>
-      <a href="case-studies/utility-corridors/utility-corridors_demo.mp4">Case study video</a>
-    </div>
-  </article>
-
-  <p class="lede">Also available as a bonus hygiene layer: drainage &amp; culvert risk (DEM flow analysis, stream extraction, stream-road crossing risk) — see <a href="case-studies/drainage-analysis/drainage-analysis_report.pdf">case study PDF</a>.</p>
-</section>
-
-<section id="free">
-  <div class="cta">
-    <div>
-      <h2>Free sample run</h2>
-      <p>Send one sample dataset (parcel polygons, DEM or corridor line) and get a screened map layout + CSV report back at no cost. If it is useful, the same pipeline runs on your full project at the fixed price above.</p>
-    </div>
-    <div class="sample-contact">
-      <a class="btn" href="mailto:csegovai3409702@gmail.com?subject=QGIS%20Automation%20Lab%20-%20free%20sample%20run">Request a free sample run</a>
-      <a class="whatsapp" href="https://wa.me/639237388894">WhatsApp <span>+63 9237388894</span></a>
-    </div>
-  </div>
-</section>
-
-<section>
-  <h2>Complete walkthrough</h2>
-  <p class="lede">Open the single-page walkthrough of all case studies:</p>
-  <p><code>https://selrach84.github.io/QGIS-Automation-Lab/</code></p>
-</section>
-
-<footer>QGIS Automation Lab · headless QGIS 4.4.0 + PyQGIS pipelines · contact csegovai3409702@gmail.com</footer>
-</div>
-</body>
-</html>
+<div><h1>GIS services <br><em>and pricing.</em></h1><p>Compare four QGIS automation packages. Prices are examples in USD. We agree on a fixed quote for your dataset before work begins.</p>
+<a class="primary" href="mailto:csegovai3409702@gmail.com?subject=QGIS%20Automation%20Lab%20-%20free%20sample%20run">Request a free sample <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+<nav aria-label="Jump to a package"><a href="#svc-1"><span>Parcel atlas</span><b>$290</b><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v18m-7-7 7 7 7-7"/></svg></a><a href="#svc-2"><span>Flood-zone screening</span><b>$320</b><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v18m-7-7 7 7 7-7"/></svg></a><a href="#svc-3"><span>Slope and access</span><b>$280</b><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v18m-7-7 7 7 7-7"/></svg></a><a href="#svc-4"><span>Corridor conflicts</span><b>$360</b><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v18m-7-7 7 7 7-7"/></svg></a></nav></div></section>
+<section class="wrap section" id="services">
+<div class="intro"><h2>What you get</h2><p>Send GeoJSON, Shapefile, GeoPackage or a GeoTIFF elevation model. Get an A4 map PDF, ranked CSV, GeoPackage, editable QGIS project and timed command log. All four examples use synthetic data.</p></div>
+<article class="service" id="svc-1">
+<div><h3>Parcel Atlas Pack</h3><p>Urban Planning &amp; Infrastructure</p>
+<p class="price"><strong>$290</strong> per district (up to 150 parcels)</p>
+<p>Zoning join for every parcel, setbacks and abutter rings, and a multi-page atlas with one featured parcel per sheet.</p><ul>
+<li>Zoned parcel layer (spatial join to zoning districts) + parcel area/coverage stats</li>
+<li>Setback envelopes and abutter ring buffers</li>
+<li>Multi-page A4 landscape atlas PDF — one sheet per featured parcel</li>
+<li>Map layout PDF, ranked CSV, GeoPackage, editable <code>.qgs</code>, CLI log</li>
+</ul>
+<p class="needs"><strong>For a full run</strong><br>Parcel and zoning boundaries, plus the setback rules you want to test.</p>
+<a class="textlink" href="index.html#parcel-atlas">Explore case study <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></a></div>
+<figure><a href="case-studies/parcel-atlas/parcel-atlas_report.pdf"><img loading="lazy" alt="Zoning districts and buildable envelopes for featured lots — open PDF" src="case-studies/parcel-atlas/after.png"></a>
+<figcaption>Sample run: 80 parcels → 15 sheets in 39.4 s<div><a href="case-studies/parcel-atlas/parcel-atlas_report.pdf">PDF (15 pages)<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="case-studies/parcel-atlas/parcel-atlas_demo.mp4">Video<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div></figcaption></figure></article>
+<article class="service" id="svc-2">
+<div><h3>Flood-Zone Screening Pack</h3><p>Environmental &amp; Disaster Management</p>
+<p class="price"><strong>$320</strong> per district (up to 500 parcels)</p>
+<p>Screens every parcel against 100-yr and 500-yr flood zones and ranks exposure by assessed value.</p><ul>
+<li>Flood zone buffers (e.g. 100-yr Zone AE, 500-yr Zone X500)</li>
+<li>Parcel intersection, risk tiering, exposure totals</li>
+<li>Print-ready A4 map layout PDF with legend, scale bar and KPI table</li>
+<li>Ranked CSV risk register, screened GeoPackage, editable <code>.qgs</code>, CLI log</li>
+</ul>
+<p class="needs"><strong>For a full run</strong><br>Parcel polygons with assessed values and the flood zones to compare.</p>
+<a class="textlink" href="index.html#flood-screening">Explore case study <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></a></div>
+<figure><a href="case-studies/flood-screening/flood-screening_report.pdf"><img loading="lazy" alt="Flood zones overlaid on parcels with the district risk table — open PDF" src="case-studies/flood-screening/after.png"></a>
+<figcaption>Sample run: 114 parcels in 9.6 s<div><a href="case-studies/flood-screening/flood-screening_report.pdf">PDF<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="case-studies/flood-screening/flood-screening_demo.mp4">Video<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div></figcaption></figure></article>
+<article class="service" id="svc-3">
+<div><h3>Slope &amp; Access Pack</h3><p>Precision Agriculture &amp; Site Suitability</p>
+<p class="price"><strong>$280</strong> per study area (up to 100 sites)</p>
+<p>Terrain-aware site ranking: DEM slope classes, contour lines, distances to grid/roads/water and a suitability score per site.</p><ul>
+<li>Slope classification, hillshade, contour linework</li>
+<li>Suitability scoring per parcel or field (terrain, access, proximity)</li>
+<li>Suitability map layout PDF + ranked suitability CSV</li>
+<li>Screened GeoPackage, editable <code>.qgs</code>, CLI log</li>
+</ul>
+<p class="needs"><strong>For a full run</strong><br>Candidate sites, a terrain model and the road, water or grid layers that matter.</p>
+<a class="textlink" href="index.html#solar-suitability">Explore case study <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></a></div>
+<figure><a href="case-studies/solar-suitability/solar-suitability_report.pdf"><img loading="lazy" alt="Suitability report with ranked parcels and access routes — open PDF" src="case-studies/solar-suitability/after.png"></a>
+<figcaption>Sample run: 60 parcels → 15 Tier-A sites in 33.8 s<div><a href="case-studies/solar-suitability/solar-suitability_report.pdf">PDF<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="case-studies/solar-suitability/solar-suitability_demo.mp4">Video<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div></figcaption></figure></article>
+<article class="service" id="svc-4">
+<div><h3>Corridor Conflict Pack</h3><p>Logistics &amp; Supply Chain</p>
+<p class="price"><strong>$360</strong> per corridor (up to 5 km)</p>
+<p>Screens a proposed corridor against parcels, existing utilities and constraint points. Returns crossings, easement area and a conflict register.</p><ul>
+<li>Right-of-way and safety-corridor buffers</li>
+<li>Parcel crossings, easement area, assessed-value exposure</li>
+<li>Utility crossings + constraint conflicts (trees, culverts, etc.)</li>
+<li>Corridor map layout PDF, conflict register CSV, GeoPackages, CLI log</li>
+</ul>
+<p class="needs"><strong>For a full run</strong><br>Your proposed route, right-of-way width, parcel boundaries and known utility lines.</p>
+<a class="textlink" href="index.html#utility-corridors">Explore case study <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></a></div>
+<figure><a href="case-studies/utility-corridors/utility-corridors_report.pdf"><img loading="lazy" alt="Screened corridor with crossings, affected lots and constraints — open PDF" src="case-studies/utility-corridors/after.png"></a>
+<figcaption>Sample run: 2.45 km corridor, 90 parcels in 28.9 s<div><a href="case-studies/utility-corridors/utility-corridors_report.pdf">PDF<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="case-studies/utility-corridors/utility-corridors_demo.mp4">Video<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div></figcaption></figure></article><div class="bonus"><h3>Drainage and culvert risk</h3><p>Add terrain flow analysis, stream extraction and a check for road crossings at risk.</p><a class="textlink" href="case-studies/drainage-analysis/drainage-analysis_report.pdf">View drainage report <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div></section>
+<section id="walkthrough"><div class="wrap section">
+<div><h2>Before you send</h2><p>Start with one question and a sample layer. The results support early planning. They don’t establish legal boundaries or confirm field conditions.</p><a class="textlink" href="index.html#utility-corridors">Check the sample register <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></a></div>
+<div><details><summary>How much does QGIS automation cost?<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></svg></summary><p>Sample prices range from $280 for up to 100 sites to $360 for a corridor up to 5 km. The parcel atlas costs $290 for up to 150 parcels and flood screening costs $320 for up to 500. Confirm the scope for a fixed quote in USD.</p></details><details><summary>What can I send for a free sample?<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></svg></summary><p>Email one shareable layer such as a corridor line, a parcel layer or an elevation model. Include the question you need answered and the coordinate reference system if you know it. The sample includes a map and CSV report.</p></details><details><summary>How do I check which parcels a route crosses?<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></svg></summary><p>Compare the right-of-way with parcel boundaries. In the synthetic example, a 28 m strip crosses 12 of 90 parcels. The 60 m safety zone touches 24 in total. The CSV lists the overlap in square metres for each parcel.</p></details><details><summary>Can I edit the results in QGIS?<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></svg></summary><p>Yes. A full package includes an editable QGIS project and GeoPackage layers, plus a PDF map, ranked CSV and timed command log. The example runtimes are specific to the sample data.</p></details></div></div></section>
+<section class="contact" id="free"><div class="wrap">
+<div><h2>Try your own data.</h2><p>Email one sample layer, such as parcel polygons, a terrain model or a corridor line. You’ll get a screened map and a CSV report at no cost. Share only data you have permission to send.</p></div>
+<div><a class="primary" href="mailto:csegovai3409702@gmail.com?subject=QGIS%20Automation%20Lab%20-%20free%20sample%20run"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M2 5h20v14H2zM2 6l10 8 10-8"/></svg> Request a free sample</a><span>csegovai3409702@gmail.com</span>
+<a class="whatsapp" href="https://wa.me/639237388894"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M21 11.5a9 9 0 0 1-13.1 8L3 21l1.5-5.2A9 9 0 1 1 21 11.5Z"/><path d="M8 10h8m-8 4h5"/></svg>WhatsApp +63 9237388894</a></div>
+</div></section>
+</main>
+<footer><div class="wrap"><strong>QGIS Automation Lab</strong><a href="https://www.youtube.com/@QGISAutomationLab">YouTube <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="https://www.facebook.com/profile.php?id=61598426426454">Facebook <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="index.html#walkthrough">How it works <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="https://www.youtube.com/shorts/1IeUC-S3MQM">Watch the Short <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="index.html">Portfolio <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></a></div></footer>
+</body></html>

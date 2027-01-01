@@ -2,234 +2,441 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>QGIS Automation Lab — automated GIS pipelines</title>
-<meta name="description" content="Headless QGIS 4 + PyQGIS automation: flood-zone parcel screening, solar site suitability, parcel atlases, utility corridor conflicts and drainage analysis — finished map layouts and PDF reports in seconds. Free sample run.">
-<style>
-:root{--bg:#0b1220;--panel:#0f1b2d;--panel2:#111f33;--line:#1e3a5f;--cy:#38bdf8;--gr:#34d399;--am:#f59e0b;--rd:#ef4444;--tx:#e2e8f0;--mut:#94a3b8}
-*{box-sizing:border-box}
-body{margin:0;background:#0b1220;color:#e2e8f0;font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
-a{color:#38bdf8}
-.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
-header.hero{background:#0f1b2d;border-bottom:1px solid #1e3a5f;padding:26px 0 30px}
-.hero-grid{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
-.brand{display:flex;gap:14px;align-items:center}
-.brand img{width:64px;height:64px;border-radius:14px}
-h1{font-size:34px;margin:0;letter-spacing:.2px}
-.sub{color:#94a3b8;margin:4px 0 0}
-.badges{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
-.badge{border:1px solid #38bdf8;color:#38bdf8;border-radius:999px;padding:3px 12px;font-size:13px;font-weight:600}
-.badge.g{border-color:#34d399;color:#34d399}
-.badge.a{border-color:#f59e0b;color:#f59e0b}
-section{padding:44px 0;border-bottom:1px solid #16283f}
-h2{font-size:26px;margin:0 0 6px}
-.lede{color:#94a3b8;margin:0 0 22px;max-width:860px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
-.card{background:#0f1b2d;border:1px solid #1e3a5f;border-radius:14px;padding:18px}
-.card h3{margin:0 0 8px;font-size:18px}
-.card p{margin:0;color:#cbd5e1;font-size:14.5px}
-.case{background:#0f1b2d;border:1px solid #1e3a5f;border-radius:16px;padding:22px;margin-bottom:24px}
-.case h3{margin:0 0 4px;font-size:23px}
-.case .meta{color:#94a3b8;font-size:14px;margin:0 0 14px}
-.case .runtime{color:#34d399;font-weight:700}
-.case-grid{display:grid;grid-template-columns:minmax(280px,420px) 1fr;gap:20px;align-items:start}
-@media(max-width:900px){.case-grid{grid-template-columns:1fr}}
-video{width:100%;border-radius:12px;border:1px solid #1e3a5f;background:#000}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 12px}
-.chip{background:#111f33;border:1px solid #1e3a5f;border-radius:8px;padding:5px 10px;font-size:13px;color:#cbd5e1}
-ul.deliv{margin:6px 0 12px;padding-left:18px;color:#cbd5e1;font-size:14.5px}
-.files{display:flex;flex-wrap:wrap;gap:8px;font-size:13.5px}
-.files a{background:#0b1729;border:1px solid #1e3a5f;border-radius:8px;padding:4px 10px;text-decoration:none}
-.cta{background:linear-gradient(135deg,#0f2a44,#0e1b2e);border:1px solid #38bdf8;border-radius:16px;padding:26px;display:flex;gap:24px;flex-wrap:wrap;align-items:center;justify-content:space-between}
-.cta h2{margin:0 0 6px}
-.cta p{margin:0;color:#cbd5e1;max-width:640px}
-.btn{display:inline-block;background:#38bdf8;color:#08111e;font-weight:700;border-radius:10px;padding:12px 20px;text-decoration:none}
-footer{padding:26px 0;color:#94a3b8;font-size:14px}
-code{background:#111f33;border:1px solid #1e3a5f;border-radius:6px;padding:1px 6px;font-size:13px;word-break:break-all}
-.sample-contact{display:grid;gap:10px;max-width:100%;text-align:center}
-.sample-contact .whatsapp{display:block;padding:10px 8px;color:#86efcc;border:1px solid #4e9a89;border-radius:10px;font-weight:600;text-decoration:none}
-.whatsapp span{white-space:nowrap}
-.whatsapp:hover,.whatsapp:focus-visible{text-decoration:underline;text-underline-offset:3px}
-.whatsapp:focus-visible{outline:3px solid #fbbf24;outline-offset:3px}
-</style>
-
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QGIS Automation Lab | Parcel Screening &amp; GIS Reports</title>
+<meta name="description" content="Explore a utility corridor map and six QGIS automation examples. Inspect parcel conflicts, download PDF maps and CSV reports, or request a free sample run.">
+<meta name="theme-color" content="#081518">
 <link rel="canonical" href="https://selrach84.github.io/QGIS-Automation-Lab/">
+<link rel="icon" href="brand/channel_logo.png">
+<link rel="preload" href="assets/hanken.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/lab.css">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="QGIS Automation Lab">
-<meta property="og:title" content="QGIS Automation Lab — automated GIS pipelines">
-<meta property="og:description" content="Headless QGIS 4 + PyQGIS automation: flood-zone parcel screening, solar site suitability, parcel atlases, utility corridors and drainage analysis — map layout PDFs and CSV reports in seconds. Free sample run.">
-<meta property="og:image" content="https://selrach84.github.io/QGIS-Automation-Lab/brand/channel_banner.png">
+<meta property="og:url" content="https://selrach84.github.io/QGIS-Automation-Lab/">
+<meta property="og:title" content="QGIS Automation Lab | Parcel Screening &amp; GIS Reports">
+<meta property="og:description" content="Explore a utility corridor map and six QGIS automation examples. Inspect parcel conflicts, download PDF maps and CSV reports, or request a free sample run.">
+<meta property="og:image" content="https://selrach84.github.io/QGIS-Automation-Lab/assets/share.png">
+<meta property="og:image:alt" content="QGIS Automation Lab utility corridor map showing the synthetic parcel screening">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="QGIS Automation Lab — automated GIS pipelines">
-<meta name="twitter:description" content="Headless QGIS 4 + PyQGIS automation: flood-zone parcel screening, solar site suitability, parcel atlases, utility corridors and drainage analysis — map layout PDFs and CSV reports in seconds. Free sample run.">
-<meta name="twitter:image" content="https://selrach84.github.io/QGIS-Automation-Lab/brand/channel_banner.png">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://selrach84.github.io/QGIS-Automation-Lab/#org", "name": "QGIS Automation Lab", "description": "Headless QGIS 4 + PyQGIS geoprocessing pipelines: flood-zone parcel screening, solar site suitability, parcel atlases, utility corridor conflict screening and drainage analysis, delivered as map layout PDFs, CSVs and GeoPackages.", "url": "https://selrach84.github.io/QGIS-Automation-Lab/", "logo": "https://selrach84.github.io/QGIS-Automation-Lab/brand/channel_logo.png", "sameAs": ["https://www.youtube.com/@QGISAutomationLab"], "email": "csegovai3409702@gmail.com"}, {"@type": "ItemList", "name": "QGIS Automation Lab case studies", "itemListElement": [{"@type": "ListItem", "position": 1, "url": "https://youtu.be/_kC2b9mzKRo", "name": "Automated Flood-Zone Parcel Screening in 9.6 Seconds (QGIS CLI + PyQGIS)"}, {"@type": "ListItem", "position": 2, "url": "https://youtu.be/kQG3JYkVcwU", "name": "Automated Solar Site Suitability Screening in QGIS 4 (60 parcels, 54.7 MW)"}, {"@type": "ListItem", "position": 3, "url": "https://youtu.be/CXOmXCQgi8o", "name": "Automated Parcel Atlas \u2014 80 parcels to 15 print-ready QGIS sheets"}, {"@type": "ListItem", "position": 4, "url": "https://youtu.be/96OJeGtUNSY", "name": "Automated Utility Corridor Conflict Screening in 28.9 Seconds"}, {"@type": "ListItem", "position": 5, "url": "https://youtu.be/1faQTlHiho4", "name": "Automated Drainage Analysis \u2014 watershed, streams and culvert risk"}, {"@type": "ListItem", "position": 6, "url": "https://www.youtube.com/shorts/1IeUC-S3MQM", "name": "4 Major Real-World Applications of GIS \u2014 automated in seconds"}, {"@type": "ListItem", "position": 7, "url": "https://www.youtube.com/shorts/C7rKRx6ydtE", "name": "5 GIS Jobs One Command: Vectors, Imagery, QA, Metadata, Formats (QGIS Automation)"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can QGIS geoprocessing run without opening the desktop app?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. qgis-pp-cli wraps qgis_process and PyQGIS, so buffering, intersecting, spatial joins, slope and flow analysis and print-layout export all run headless from one command line."}}, {"@type": "Question", "name": "How fast is an automated QGIS parcel screening?", "acceptedAnswer": {"@type": "Answer", "text": "In the QGIS Automation Lab demos, 114 parcels were flood-screened in 9.6 seconds, 60 parcels were scored for solar suitability in 33.8 seconds, 80 parcels became a 15-page parcel atlas in 39 seconds, and a 2.45 km corridor was conflict-screened in 28.9 seconds \u2014 versus roughly 4-6 hours of manual desktop GIS work."}}, {"@type": "Question", "name": "What deliverables does a QGIS Automation Lab run produce?", "acceptedAnswer": {"@type": "Answer", "text": "A print-ready A4 map layout PDF, a ranked CSV report, a clean GeoPackage, an editable QGIS project (.qgs), a 1920x1080 map PNG and the exact CLI command log with timings."}}, {"@type": "Question", "name": "Is there a free sample run?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Send one sample dataset (parcel polygons, DEM or corridor line) and get a screened map layout plus CSV report back at no cost. Fixed-price packages start at a sample price of $280 per study area."}}, {"@type": "Question", "name": "Which GIS tasks can QGIS Automation Lab automate end to end?", "acceptedAnswer": {"@type": "Answer", "text": "Five: creating and editing spatial data (vectors) and attributes; extracting features from imagery (raster to vector, thresholds, segmentation models); checking quality against acceptance criteria (duplicates, gaps, slivers, dangles, self-intersections, attribute rules); creating metadata (title, abstract, CRS, lineage, keywords); and converting GIS data between GeoPackage, Shapefile, GeoJSON, KML, GPX and GeoParquet."}}]}, {"@type": "VideoObject", "name": "5 GIS Jobs One Command: Vectors, Imagery, QA, Metadata, Formats (QGIS Automation)", "description": "Five GIS jobs one command: create and edit vector data and attributes, extract features from imagery, check quality against acceptance criteria, write metadata, and convert between GIS formats.", "thumbnailUrl": ["https://i.ytimg.com/vi/C7rKRx6ydtE/maxresdefault.jpg"], "uploadDate": "2027-01-01T05:37:00+08:00", "contentUrl": "https://www.youtube.com/shorts/C7rKRx6ydtE", "embedUrl": "https://www.youtube.com/embed/C7rKRx6ydtE", "publisher": {"@id": "https://selrach84.github.io/QGIS-Automation-Lab/#org"}, "isPartOf": {"@id": "https://selrach84.github.io/QGIS-Automation-Lab/#org"}}]}</script>
+<meta name="twitter:title" content="QGIS Automation Lab | Parcel Screening &amp; GIS Reports">
+<meta name="twitter:description" content="Explore a utility corridor map and six QGIS automation examples. Inspect parcel conflicts, download PDF maps and CSV reports, or request a free sample run.">
+<meta name="twitter:image" content="https://selrach84.github.io/QGIS-Automation-Lab/assets/share.png">
+<meta name="twitter:image:alt" content="QGIS Automation Lab utility corridor map showing the synthetic parcel screening">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://selrach84.github.io/QGIS-Automation-Lab/#org",
+      "name": "QGIS Automation Lab",
+      "description": "Headless QGIS 4 + PyQGIS geoprocessing pipelines: flood-zone parcel screening, solar site suitability, parcel atlases, utility corridor conflict screening and drainage analysis, delivered as map layout PDFs, CSVs and GeoPackages.",
+      "url": "https://selrach84.github.io/QGIS-Automation-Lab/",
+      "logo": "https://selrach84.github.io/QGIS-Automation-Lab/brand/channel_logo.png",
+      "sameAs": [
+        "https://www.youtube.com/@QGISAutomationLab",
+        "https://www.facebook.com/profile.php?id=61598426426454"
+      ],
+      "email": "csegovai3409702@gmail.com"
+    },
+    {
+      "@type": "ItemList",
+      "name": "QGIS Automation Lab case studies",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "url": "https://youtu.be/_kC2b9mzKRo",
+          "name": "Automated Flood-Zone Parcel Screening in 9.6 Seconds (QGIS CLI + PyQGIS)"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "url": "https://youtu.be/kQG3JYkVcwU",
+          "name": "Automated Solar Site Suitability Screening in QGIS 4 (60 parcels, 54.7 MW)"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "url": "https://youtu.be/CXOmXCQgi8o",
+          "name": "Automated Parcel Atlas — 80 parcels to 15 print-ready QGIS sheets"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "url": "https://youtu.be/96OJeGtUNSY",
+          "name": "Automated Utility Corridor Conflict Screening in 28.9 Seconds"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "url": "https://youtu.be/1faQTlHiho4",
+          "name": "Automated Drainage Analysis — watershed, streams and culvert risk"
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "url": "https://www.youtube.com/shorts/1IeUC-S3MQM",
+          "name": "4 Major Real-World Applications of GIS — automated in seconds"
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "url": "https://www.youtube.com/shorts/C7rKRx6ydtE",
+          "name": "5 GIS Jobs One Command: Vectors, Imagery, QA, Metadata, Formats (QGIS Automation)"
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "url": "https://youtu.be/Ow09KA5pxGg",
+          "name": "Romania place search and geocoding in QGIS"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can QGIS geoprocessing run without opening the desktop app?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. qgis-pp-cli wraps qgis_process and PyQGIS, so buffering, intersecting, spatial joins, slope and flow analysis and print-layout export all run headless from one command line."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How fast is an automated QGIS parcel screening?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The lab screened 114 parcels for flood risk in 9.6 seconds and checked a 2.45 km utility corridor in 28.9 seconds. These are measured example runtimes. Processing time depends on the dataset."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What deliverables does a QGIS Automation Lab run produce?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Full packages include a print-ready A4 map, ranked CSV, GeoPackage, editable QGIS project and timed command log. Each case study links to its available files."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there a free sample run?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Send one sample dataset (parcel polygons, DEM or corridor line) and get a screened map layout plus CSV report back at no cost. Fixed-price packages start at a sample price of $280 per study area."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which GIS tasks can QGIS Automation Lab automate end to end?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The lab automates vector editing, feature extraction from imagery, geometry and attribute checks, metadata creation and conversion between GIS formats."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "VideoObject",
+      "name": "5 GIS Jobs One Command: Vectors, Imagery, QA, Metadata, Formats (QGIS Automation)",
+      "description": "Five GIS jobs one command: create and edit vector data and attributes, extract features from imagery, check quality against acceptance criteria, write metadata, and convert between GIS formats.",
+      "thumbnailUrl": [
+        "https://i.ytimg.com/vi/C7rKRx6ydtE/maxresdefault.jpg"
+      ],
+      "uploadDate": "2027-01-01T05:37:00+08:00",
+      "contentUrl": "https://www.youtube.com/shorts/C7rKRx6ydtE",
+      "embedUrl": "https://www.youtube.com/embed/C7rKRx6ydtE",
+      "publisher": {
+        "@id": "https://selrach84.github.io/QGIS-Automation-Lab/#org"
+      },
+      "isPartOf": {
+        "@type": "WebPage",
+        "url": "https://selrach84.github.io/QGIS-Automation-Lab/"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "name": "QGIS Automation Lab | Parcel Screening & GIS Reports",
+      "description": "Explore a utility corridor map and six QGIS automation examples. Inspect parcel conflicts, download PDF maps and CSV reports, or request a free sample run.",
+      "url": "https://selrach84.github.io/QGIS-Automation-Lab/",
+      "publisher": {
+        "@id": "https://selrach84.github.io/QGIS-Automation-Lab/#org"
+      }
+    }
+  ]
+}</script>
+<script src="assets/lab.js" defer></script>
 </head>
 <body>
-<header class="hero">
-  <div class="wrap hero-grid">
-    <div class="brand">
-      <img src="brand/channel_logo.png" alt="QGIS Automation Lab logo">
-      <div>
-        <h1>QGIS Automation Lab</h1>
-        <p class="sub">Turn hours of manual GIS into 10-second automated reports — real qgis-pp-cli + PyQGIS runs on free public-style data.</p>
-        <p class="sub"><a href="services.html">Sample services (4 fixed-price packages) →</a> &nbsp;·&nbsp; <a href="https://www.youtube.com/shorts/1IeUC-S3MQM">Watch the Short ↗</a></p>
-      </div>
-    </div>
-    <div class="badges">
-      <span class="badge">QGIS 4.4 CLI</span>
-      <span class="badge g">PyQGIS</span>
-      <span class="badge a">Batch PDF &amp; CSV</span>
-      <span class="badge g">Before / After proof</span>
-    </div>
-  </div>
-</header>
-
-<div class="wrap">
-
-<section id="what">
-  <h2>What this lab does</h2>
-  <p class="lede">One niche: repeatable, headless QGIS geoprocessing that turns raw parcel, DEM and utility layers into client-ready outputs — ranked CSVs, print-ready A4 map layouts, GeoPackages and editable QGIS projects — without clicking through the desktop GUI.</p>
-  <div class="grid">
-    <div class="card"><h3>Fixed-price outputs</h3><p>One map layout PDF + ranked CSV register + clean GeoPackage + editable QGIS project. Scope agreed up front, price fixed per package, delivered as files.</p></div>
-    <div class="card"><h3>Before / After evidence</h3><p>Every case study starts from raw free public-style layers (parcels, DEM, utilities, roads) and ends with a finished, print-ready map and metrics computed by the pipeline itself.</p></div>
-    <div class="card"><h3>Speed over raw code</h3><p>The CLI does the work: buffers, intersects, spatial joins, slope and flow analysis, layout export. Every run is timed and the command log ships with the deliverable.</p></div>
-  </div>
-</section>
-
-<section id="case-studies">
-  <h2>Flagship case studies</h2>
-  <p class="lede">Six before/after runs, each recorded from the real CLI workflow with the finished map layout and PDF report shown as proof. Watch the 30–60 second capture, then open the full PDF report linked beside it.</p>
-
-<article class="case" id="place-search">
-  <h3>OSM Place Search &amp; Geocoding Automation (Romania)</h3>
-  <p class="meta">13-minute QGIS tutorial recreated in 17.6 seconds &nbsp;·&nbsp; <span class="runtime">runtime 17.6 s</span> &nbsp;·&nbsp; rendered natively in QGIS 4.4.0</p>
-  <div class="case-grid">
-    <div>
-      <video controls preload="metadata" poster="case-studies/place-search/thumbnail.png">
-        <source src="case-studies/place-search/place-search_demo.mp4" type="video/mp4">
-      </video>
-    </div>
-    <div>
-      <div class="chips"><span class="chip">Romania boundary polygon from OSM - 243,670 km2</span><span class="chip">4 geocoded places (2 cities + 2 addresses/POI)</span><span class="chip">Mask layer: extent minus Romania</span><span class="chip">17.6 s vs 13:02 manual tutorial = 44x faster</span></div>
-      <strong>Deliverables</strong>
-      <ul class="deliv"><li>Print-ready A4 map report PDF</li><li>Styled QGIS project with 3 basemaps (OSM, OpenTopo, Satellite)</li><li>Boundary, mask and geocoded point GeoPackages</li><li>Geocoded attribute table CSV</li></ul>
-      <div class="files"><a href="case-studies/place-search/place-search_report.pdf">Report PDF</a><a href="case-studies/place-search/before.png">Before PNG</a><a href="case-studies/place-search/geocoded_points_table.csv">CSV</a><a href="case-studies/place-search/geocoded_points.gpkg">GeoPackage</a><a href="case-studies/place-search/after.png">After PNG</a><a href="case-studies/place-search/place-search_demo.mp4">Video MP4</a><a href="case-studies/place-search/metrics.json">metrics.json</a><a href="case-studies/place-search/cli_run_log.json">cli_run_log.json</a></div>
-    </div>
-  </div>
-</article>
-<article class="case" id="flood-screening">
-  <h3>Flood-Zone Parcel Screening</h3>
-  <p class="meta">114 parcels scored, mapped and exported in 9.6 seconds &nbsp;·&nbsp; <span class="runtime">runtime 9.6 s</span> &nbsp;·&nbsp; rendered natively in QGIS 4.4.0</p>
-  <div class="case-grid">
-    <div>
-      <video controls preload="metadata" poster="case-studies/flood-screening/thumbnail.png">
-        <source src="case-studies/flood-screening/flood-screening_demo.mp4" type="video/mp4">
-      </video>
-    </div>
-    <div>
-      <div class="chips"><span class="chip">114 parcels screened</span><span class="chip">46 high risk (Zone AE) - $32.57M exposed</span><span class="chip">41 moderate (Zone X500) - $22.84M</span><span class="chip">District exposure $69.47M</span></div>
-      <strong>Deliverables</strong>
-      <ul class="deliv"><li>Print-ready A4 map layout PDF</li><li>Ranked CSV risk register</li><li>Styled GeoPackage + editable QGIS project</li><li>High-res PNG map</li></ul>
-      <div class="files"><a href="case-studies/flood-screening/flood-screening_report.pdf">Report PDF</a><a href="case-studies/flood-screening/before.png">Before PNG</a><a href="case-studies/flood-screening/parcel_risk_report.csv">CSV</a><a href="case-studies/flood-screening/parcels_screened.gpkg">GeoPackage</a><a href="case-studies/flood-screening/after.png">After PNG</a><a href="case-studies/flood-screening/flood-screening_demo.mp4">Video MP4</a><a href="case-studies/flood-screening/metrics.json">metrics.json</a><a href="case-studies/flood-screening/cli_run_log.json">cli_run_log.json</a></div>
-    </div>
-  </div>
-</article>
-<article class="case" id="solar-suitability">
-  <h3>Solar Site Suitability Screening</h3>
-  <p class="meta">60 candidate parcels -&gt; 15 Tier-A sites (54.7 MW) in 33.8 seconds &nbsp;·&nbsp; <span class="runtime">runtime 33.8 s</span> &nbsp;·&nbsp; rendered natively in QGIS 4.4.0</p>
-  <div class="case-grid">
-    <div>
-      <video controls preload="metadata" poster="case-studies/solar-suitability/thumbnail.png">
-        <source src="case-studies/solar-suitability/solar-suitability_demo.mp4" type="video/mp4">
-      </video>
-    </div>
-    <div>
-      <div class="chips"><span class="chip">60 parcels screened</span><span class="chip">15 suitable (Tier A) - 156.2 ha usable</span><span class="chip">54.7 MW capacity estimate @ 0.35 MW/ha</span><span class="chip">Avg Tier-A slope 1.9 deg</span></div>
-      <strong>Deliverables</strong>
-      <ul class="deliv"><li>Suitability map layout PDF</li><li>Ranked suitability CSV</li><li>Screened parcels GeoPackage</li><li>Slope / buffer layers</li></ul>
-      <div class="files"><a href="case-studies/solar-suitability/solar-suitability_report.pdf">Report PDF</a><a href="case-studies/solar-suitability/before.png">Before PNG</a><a href="case-studies/solar-suitability/parcel_suitability_ranked.csv">CSV</a><a href="case-studies/solar-suitability/after.png">After PNG</a><a href="case-studies/solar-suitability/solar-suitability_demo.mp4">Video MP4</a><a href="case-studies/solar-suitability/metrics.json">metrics.json</a><a href="case-studies/solar-suitability/cli_run_log.json">cli_run_log.json</a></div>
-    </div>
-  </div>
-</article>
-<article class="case" id="parcel-atlas">
-  <h3>Parcel Atlas</h3>
-  <p class="meta">80 parcels -&gt; 15 print-ready atlas sheets in 39.4 seconds &nbsp;·&nbsp; <span class="runtime">runtime 39.4 s</span> &nbsp;·&nbsp; rendered natively in QGIS 4.4.0</p>
-  <div class="case-grid">
-    <div>
-      <video controls preload="metadata" poster="case-studies/parcel-atlas/thumbnail.png">
-        <source src="case-studies/parcel-atlas/parcel-atlas_demo.mp4" type="video/mp4">
-      </video>
-    </div>
-    <div>
-      <div class="chips"><span class="chip">80 parcels zoned across 4 districts</span><span class="chip">15 featured atlas sheets (15 PDF pages)</span><span class="chip">Total lot area 371,721 sqm</span><span class="chip">76.1% avg buildable retention</span></div>
-      <strong>Deliverables</strong>
-      <ul class="deliv"><li>15-page atlas PDF (one featured parcel per sheet)</li><li>Zoning + setback + abutter ring GeoPackages</li><li>Coverage layer + editable QGIS project</li></ul>
-      <div class="files"><a href="case-studies/parcel-atlas/parcel-atlas_report.pdf">Report PDF</a><a href="case-studies/parcel-atlas/before.png">Before PNG</a><a href="case-studies/parcel-atlas/after.png">After PNG</a><a href="case-studies/parcel-atlas/parcel-atlas_demo.mp4">Video MP4</a><a href="case-studies/parcel-atlas/metrics.json">metrics.json</a><a href="case-studies/parcel-atlas/cli_run_log.json">cli_run_log.json</a></div>
-    </div>
-  </div>
-</article>
-<article class="case" id="utility-corridors">
-  <h3>Utility Corridor Conflict Screening</h3>
-  <p class="meta">2.45 km corridor, 90 parcels, 11 utility crossings in 28.9 seconds &nbsp;·&nbsp; <span class="runtime">runtime 28.9 s</span> &nbsp;·&nbsp; rendered natively in QGIS 4.4.0</p>
-  <div class="case-grid">
-    <div>
-      <video controls preload="metadata" poster="case-studies/utility-corridors/thumbnail.png">
-        <source src="case-studies/utility-corridors/utility-corridors_demo.mp4" type="video/mp4">
-      </video>
-    </div>
-    <div>
-      <div class="chips"><span class="chip">12 parcels crossed by the 28 m ROW ($9.57M assessed)</span><span class="chip">24 parcels touched by the 60 m safety corridor ($22.65M)</span><span class="chip">11 utility crossings (Sewer 4, Power 4, Gas 3)</span><span class="chip">14 constraint conflicts (9 trees, 5 culverts), 6 inside the ROW</span></div>
-      <strong>Deliverables</strong>
-      <ul class="deliv"><li>Corridor conflict map layout PDF</li><li>Per-parcel conflict register CSV</li><li>Crossing + impact GeoPackages</li><li>Editable QGIS project</li></ul>
-      <div class="files"><a href="case-studies/utility-corridors/utility-corridors_report.pdf">Report PDF</a><a href="case-studies/utility-corridors/before.png">Before PNG</a><a href="case-studies/utility-corridors/corridor_conflict_register.csv">CSV</a><a href="case-studies/utility-corridors/after.png">After PNG</a><a href="case-studies/utility-corridors/utility-corridors_demo.mp4">Video MP4</a><a href="case-studies/utility-corridors/metrics.json">metrics.json</a><a href="case-studies/utility-corridors/cli_run_log.json">cli_run_log.json</a></div>
-    </div>
-  </div>
-</article>
-<article class="case" id="drainage-analysis">
-  <h3>Drainage &amp; Culvert Risk Analysis</h3>
-  <p class="meta">18.2 km2 watershed, 38 km of streams, 16 road crossings in 28.2 seconds &nbsp;·&nbsp; <span class="runtime">runtime 28.2 s</span> &nbsp;·&nbsp; rendered natively in QGIS 4.4.0</p>
-  <div class="case-grid">
-    <div>
-      <video controls preload="metadata" poster="case-studies/drainage-analysis/thumbnail.png">
-        <source src="case-studies/drainage-analysis/drainage_demo.mp4" type="video/mp4">
-      </video>
-    </div>
-    <div>
-      <div class="chips"><span class="chip">Watershed 18.19 km2 (116,430 DEM cells)</span><span class="chip">Drainage length 38.02 km (2,501 stream cells)</span><span class="chip">26.0% of watershed steeper than 15 deg</span><span class="chip">16 stream-road crossings, 7 flagged at-risk</span></div>
-      <strong>Deliverables</strong>
-      <ul class="deliv"><li>Drainage layout PDF (before/after, legend, KPI table)</li><li>Streams + watershed polygon GeoPackages</li><li>Stream-road crossing layer</li><li>Editable QGIS project</li></ul>
-      <div class="files"><a href="case-studies/drainage-analysis/drainage-analysis_report.pdf">Report PDF</a><a href="case-studies/drainage-analysis/before.png">Before PNG</a><a href="case-studies/drainage-analysis/after.png">After PNG</a><a href="case-studies/drainage-analysis/drainage_demo.mp4">Video MP4</a><a href="case-studies/drainage-analysis/metrics.json">metrics.json</a><a href="case-studies/drainage-analysis/cli_run_log.json">cli_run_log.json</a></div>
-    </div>
-  </div>
-</article>
-</section>
-
-<section id="sample-run">
-  <div class="cta">
-    <div>
-      <h2>Free sample run</h2>
-      <p>Send one sample dataset (parcel polygons / DEM / corridor line) and get a screened map layout + CSV report back at no cost. If it is useful, the same pipeline runs on your full project at a fixed price.</p>
-    </div>
-    <div class="sample-contact">
-      <a class="btn" href="mailto:csegovai3409702@gmail.com?subject=QGIS%20Automation%20Lab%20-%20free%20sample%20run">Request a free sample run</a>
-      <a class="whatsapp" href="https://wa.me/639237388894">WhatsApp <span>+63 9237388894</span></a>
-    </div>
-  </div>
-</section>
-
-<section id="walkthrough">
-  <h2>Complete walkthrough</h2>
-  <p class="lede">This page is the complete walkthrough — one link to share:</p>
-  <p><code>https://selrach84.github.io/QGIS-Automation-Lab/</code></p>
-  <p class="lede">Each case study folder holds its video, thumbnail, report PDF, before/after maps, metrics and the exact CLI command log (see <code>cli_run_log.json</code> in each folder).</p>
-</section>
-
-<footer>
-  <div class="wrap" style="padding:0">
-    QGIS Automation Lab · headless QGIS 4.4.0 + PyQGIS pipelines · contact csegovai3409702@gmail.com
-  </div>
-</footer>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap mast">
+<a class="brand" href="index.html"><span><img src="brand/channel_logo.png" alt=""></span>QGIS Automation Lab</a>
+<nav id="navigation" aria-label="Main"><a href="index.html" aria-current="page">Overview</a><a href="#case-studies">Case studies</a><a href="services.html" >Services</a><a href="#walkthrough">FAQ</a></nav>
+<a class="outline" href="#sample-run">Free sample <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+<button class="menu" aria-label="Menu" aria-controls="navigation" aria-expanded="false"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M2 7h20M2 17h20"/></svg></button>
+</div></header>
+<main id="main">
+<section class="night" id="what">
+<div class="wrap stage">
+<div class="pitch">
+<h1>GIS reports, <br><em>automated.</em></h1>
+<p>Turn raw parcels, terrain and utility lines into print-ready maps and ranked CSV reports with QGIS and PyQGIS.</p>
+<div class="actions"><a class="primary" href="mailto:csegovai3409702@gmail.com?subject=QGIS%20Automation%20Lab%20-%20free%20sample%20run">Request a free sample <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a class="textlink" href="#case-studies">Case studies <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v18m-7-7 7 7 7-7"/></svg></a></div>
 </div>
-</body>
-</html>
+<figure class="atlas" aria-label="Interactive utility corridor screening">
+<div class="drawing">
+<svg class="plan" viewBox="0 0 1000 700" role="img" aria-label="Synthetic 2.45 km corridor. The 28 m right-of-way crosses 12 of 90 parcels. Eleven utility crossings." xmlns="http://www.w3.org/2000/svg">
+<defs><pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(32)"><path stroke="#9ef2ef" stroke-width="2.4" d="M0 0V7"/></pattern>
+<g id="alignment"><polyline points="104.08,609.35 117.3,591.11 130.44,572.74 143.61,554.41 156.9,536.3 170.38,518.54 184.14,501.26 198.23,484.59 212.69,468.6 227.57,453.35 242.88,438.88 258.62,425.19 274.78,412.27 291.35,400.07 308.28,388.53 325.54,377.58 343.08,367.13 360.84,357.09 378.77,347.35 396.83,337.84 414.96,328.45 433.12,319.13 451.29,309.81 469.43,300.46 487.54,291.06 505.63,281.6 523.7,272.11 541.77,262.63 559.88,253.21 578.07,243.93 596.37,234.87 614.85,226.12 633.54,217.75 652.51,209.87 671.77,202.54 691.38,195.83 711.36,189.78 731.72,184.42 752.45,179.75 773.57,175.75 795.02,172.37 816.78,169.53 838.78,167.14 860.96,165.07 883.25,163.19 905.55,161.34 927.79,159.36 949.85,157.08 971.66,154.33"/>
+</g></defs>
+<g class="roads"><polyline points="106.49,613.71 119.71,595.46 132.85,577.09 146.03,558.77 159.31,540.65 172.8,522.89 186.55,505.62 200.64,488.94 215.1,472.95 229.98,457.71 245.29,443.23 261.03,429.55 277.2,416.62 293.76,404.42 310.7,392.89 327.96,381.94 345.5,371.49 363.25,361.44 381.19,351.71 399.24,342.19 417.37,332.81 435.53,323.49 453.7,314.17 471.84,304.82 489.96,295.41 508.05,285.95 526.11,276.46 544.19,266.98 562.3,257.56 580.48,248.29 598.79,239.23 617.27,230.47 635.96,222.11 654.92,214.23 674.19,206.9 693.79,200.19 713.77,194.14 734.13,188.78 754.87,184.11 775.98,180.1 797.44,176.72 819.19,173.89 841.19,171.49 863.38,169.42 885.66,167.54 907.97,165.69 930.2,163.71 952.26,161.44 974.07,158.69"/>
+<polyline points="212.27,714.75 39.45,355.04"/>
+<polyline points="319.52,655.31 146.7,295.59"/>
+<polyline points="442.24,587.28 269.42,227.56"/>
+<polyline points="575.53,513.4 402.71,153.68"/>
+<polyline points="699.91,444.45 527.09,84.74"/>
+<polyline points="831.3,371.62 658.48,11.91"/>
+<polyline points="947.18,307.39 774.35,-52.32"/>
+<polyline points="152.37,696.46 165.58,678.22 178.73,659.85 191.9,641.53 205.19,623.41 218.67,605.65 232.43,588.38 246.51,571.7 260.98,555.71 275.86,540.46 291.16,525.99 306.9,512.3 323.07,499.38 339.64,487.18 356.57,475.64 373.83,464.69 391.37,454.24 409.13,444.2 427.06,434.46 445.12,424.95 463.24,415.56 481.41,406.25 499.57,396.93 517.72,387.58 535.83,378.17 553.92,368.71 571.99,359.22 590.06,349.74 608.17,340.32 626.35,331.04 644.66,321.98 663.14,313.23 681.83,304.87 700.79,296.98 720.06,289.65 739.67,282.94 759.64,276.89 780.0,271.53 800.74,266.86 821.85,262.86 843.31,259.48 865.06,256.64 887.07,254.25 909.25,252.18 931.54,250.3 953.84,248.45 976.07,246.47 998.14,244.19 1019.94,241.44"/>
+<polyline points="55.79,522.24 69.01,504.0 82.15,485.63 95.33,467.3 108.61,449.18 122.1,431.42 135.85,414.15 149.94,397.48 164.4,381.49 179.28,366.24 194.59,351.77 210.33,338.08 226.5,325.16 243.06,312.95 260.0,301.42 277.26,290.47 294.79,280.02 312.55,269.98 330.49,260.24 348.54,250.72 366.67,241.34 384.83,232.02 403.0,222.7 421.14,213.35 439.26,203.95 457.34,194.48 475.41,185.0 493.49,175.51 511.6,166.1 529.78,156.82 548.09,147.76 566.57,139.0 585.26,130.64 604.22,122.76 623.49,115.43 643.09,108.72 663.07,102.67 683.43,97.31 704.17,92.64 725.28,88.64 746.74,85.26 768.49,82.42 790.49,80.02 812.68,77.96 834.96,76.08 857.27,74.23 879.5,72.25 901.56,69.97 923.37,67.22"/>
+</g>
+<g class="lots"><polygon id="COR-073" class="hit" data-area="1156.9" data-safety="3427.1" data-type="Commercial" points="759.37,175.63 817.06,166.73 814.06,139.15 754.21,148.38 759.37,175.63"/>
+<polygon id="COR-004" class="hit" data-area="1065.0" data-safety="3382.5" data-type="Residential" points="116.02,597.51 151.18,548.7 175.28,566.38 140.22,615.04 116.02,597.51"/>
+<polygon id="COR-031" class="hit" data-area="897.6" data-safety="3187.4" data-type="Mixed Use" points="341.87,363.91 393.86,335.56 380.44,310.09 327.7,338.85 341.87,363.91"/>
+<polygon id="COR-061" class="hit" data-area="848.7" data-safety="3081.0" data-type="Mixed Use" points="633.56,213.77 687.34,193.33 677.56,164.78 621.97,185.9 633.56,213.77"/>
+<polygon id="COR-013" class="hit" data-area="763.6" data-safety="3048.3" data-type="Civic / Park" points="189.5,488.58 229.61,445.78 209.53,424.54 167.16,469.72 189.5,488.58"/>
+<polygon id="COR-001" class="hit" data-area="736.6" data-safety="3058.3" data-type="Industrial" points="110.79,593.71 145.97,544.88 123.01,528.04 87.73,577.01 110.79,593.71"/>
+<polygon id="COR-034" class="hit" data-area="540.3" data-safety="2809.1" data-type="Industrial" points="345.53,370.38 397.33,342.14 410.09,366.36 359.01,394.21 345.53,370.38"/>
+<polygon id="COR-064" class="hit" data-area="499.7" data-safety="2686.7" data-type="Residential" points="636.47,220.77 689.79,200.5 698.62,226.29 646.93,245.94 636.47,220.77"/>
+<polygon id="COR-043" class="hit" data-area="574.3" data-safety="2884.5" data-type="Mixed Use" points="457.53,301.96 510.72,274.28 497.05,248.25 444.07,275.83 457.53,301.96"/>
+<polygon id="COR-052" class="hit" data-area="495.0" data-safety="2749.8" data-type="Industrial" points="519.54,279.14 571.47,252.12 584.08,276.84 532.44,303.71 519.54,279.14"/>
+<polygon id="COR-022" class="hit" data-area="422.2" data-safety="2625.7" data-type="Commercial" points="240.46,446.62 284.9,409.74 301.09,431.73 259.22,466.46 240.46,446.62"/>
+<polygon id="COR-082" class="hit" data-area="357.1" data-safety="2583.7" data-type="Residential" points="825.19,173.25 882.79,167.85 885.27,197.14 828.37,202.47 825.19,173.25"/>
+<polygon id="COR-067" class="edge" data-area="0.0" data-safety="2147.8" data-type="Industrial" points="694.48,188.09 750.31,173.56 744.3,146.86 686.55,161.9 694.48,188.09"/>
+<polygon id="COR-085" class="edge" data-area="0.0" data-safety="1623.0" data-type="Commercial" points="889.32,155.11 947.67,149.72 944.81,122.07 887.03,127.41 889.32,155.11"/>
+<polygon id="COR-055" class="edge" data-area="0.0" data-safety="1648.4" data-type="Commercial" points="572.11,238.09 625.42,212.72 613.99,187.17 559.39,213.15 572.11,238.09"/>
+<polygon id="COR-016" class="edge" data-area="0.0" data-safety="1619.5" data-type="Civic / Park" points="198.01,495.77 237.28,453.88 257.79,475.58 220.82,515.04 198.01,495.77"/>
+<polygon id="COR-037" class="edge" data-area="0.0" data-safety="1605.0" data-type="Commercial" points="397.56,328.69 450.05,301.69 437.06,276.48 384.52,303.5 397.56,328.69"/>
+<polygon id="COR-028" class="edge" data-area="0.0" data-safety="1348.7" data-type="Industrial" points="293.17,408.72 342.74,376.7 356.48,399.75 309.09,430.33 293.17,408.72"/>
+<polygon id="COR-058" class="edge" data-area="0.0" data-safety="1358.5" data-type="Commercial" points="579.42,252.41 631.99,227.4 644.3,254.91 593.12,279.26 579.42,252.41"/>
+<polygon id="COR-025" class="edge" data-area="0.0" data-safety="1427.9" data-type="Industrial" points="283.14,395.1 334.08,362.16 318.65,336.27 265.27,370.83 283.14,395.1"/>
+<polygon id="COR-076" class="edge" data-area="0.0" data-safety="1217.2" data-type="Mixed Use" points="761.46,186.64 818.27,177.86 821.5,207.51 767.01,215.94 761.46,186.64"/>
+<polygon id="COR-007" class="edge" data-area="0.0" data-safety="1297.8" data-type="Residential" points="144.82,537.37 182.15,489.5 159.82,470.64 121.24,520.08 144.82,537.37"/>
+<polygon id="COR-046" class="edge" data-area="0.0" data-safety="716.2" data-type="Commercial" points="464.2,314.9 517.49,287.16 529.94,310.87 476.47,338.7 464.2,314.9"/>
+<polygon id="COR-088" class="edge" data-area="0.0" data-safety="751.3" data-type="Residential" points="890.81,172.98 949.51,167.56 952.5,196.45 893.21,201.94 890.81,172.98"/>
+<polygon id="COR-002" class="clear" data-area="0.0" data-safety="0.0" data-type="Residential" points="78.8,570.54 114.11,521.52 90.75,504.39 55.34,553.55 78.8,570.54"/>
+<polygon id="COR-003" class="clear" data-area="0.0" data-safety="0.0" data-type="Commercial" points="49.82,549.55 85.26,500.36 63.84,484.65 28.31,533.96 49.82,549.55"/>
+<polygon id="COR-005" class="clear" data-area="0.0" data-safety="0.0" data-type="Residential" points="147.92,620.62 182.94,572.0 208.04,590.4 173.13,638.87 147.92,620.62"/>
+<polygon id="COR-006" class="clear" data-area="0.0" data-safety="0.0" data-type="Commercial" points="178.47,642.75 213.36,594.31 236.95,611.61 202.16,659.92 178.47,642.75"/>
+<polygon id="COR-008" class="clear" data-area="0.0" data-safety="0.0" data-type="Industrial" points="117.82,517.57 156.58,467.9 135.4,450.01 95.46,501.17 117.82,517.57"/>
+<polygon id="COR-009" class="clear" data-area="0.0" data-safety="0.0" data-type="Residential" points="88.23,495.86 128.54,444.21 106.11,425.27 64.55,478.5 88.23,495.86"/>
+<polygon id="COR-010" class="clear" data-area="0.0" data-safety="0.0" data-type="Civic / Park" points="165.75,552.72 201.98,506.25 223.88,524.75 188.86,569.68 165.75,552.72"/>
+<polygon id="COR-011" class="clear" data-area="0.0" data-safety="0.0" data-type="Commercial" points="185.71,567.36 220.89,522.23 242.18,540.21 208.18,583.85 185.71,567.36"/>
+<polygon id="COR-012" class="clear" data-area="0.0" data-safety="0.0" data-type="Commercial" points="216.8,590.17 250.35,547.11 271.86,565.29 239.52,606.83 216.8,590.17"/>
+<polygon id="COR-014" class="clear" data-area="0.0" data-safety="0.0" data-type="Residential" points="160.28,463.9 203.34,417.99 181.96,395.38 136.51,443.82 160.28,463.9"/>
+<polygon id="COR-015" class="clear" data-area="0.0" data-safety="0.0" data-type="Commercial" points="131.11,439.26 177.1,390.24 157.82,369.85 109.67,421.15 131.11,439.26"/>
+<polygon id="COR-017" class="clear" data-area="0.0" data-safety="0.0" data-type="Residential" points="226.61,519.93 263.0,481.09 282.48,501.7 248.28,538.23 226.61,519.93"/>
+<polygon id="COR-018" class="clear" data-area="0.0" data-safety="0.0" data-type="Industrial" points="253.36,542.52 287.05,506.53 307.63,528.29 276.24,561.85 253.36,542.52"/>
+<polygon id="COR-019" class="clear" data-area="0.0" data-safety="0.0" data-type="Residential" points="226.31,431.66 272.69,393.16 255.8,370.22 206.75,410.96 226.31,431.66"/>
+<polygon id="COR-020" class="clear" data-area="0.0" data-safety="0.0" data-type="Industrial" points="207.12,411.35 256.12,370.66 238.44,346.66 186.64,389.69 207.12,411.35"/>
+<polygon id="COR-021" class="clear" data-area="0.0" data-safety="0.0" data-type="Commercial" points="184.29,387.21 236.41,343.9 218.63,319.76 163.69,365.42 184.29,387.21"/>
+<polygon id="COR-023" class="clear" data-area="0.0" data-safety="0.0" data-type="Commercial" points="267.58,475.3 308.31,441.53 325.96,465.5 288.03,496.93 267.58,475.3"/>
+<polygon id="COR-024" class="clear" data-area="0.0" data-safety="0.0" data-type="Residential" points="292.96,502.15 330.21,471.27 348.07,495.52 313.65,524.02 292.96,502.15"/>
+<polygon id="COR-026" class="clear" data-area="0.0" data-safety="0.0" data-type="Mixed Use" points="262.64,367.26 316.38,332.47 300.57,305.94 244.32,342.39 262.64,367.26"/>
+<polygon id="COR-027" class="clear" data-area="0.0" data-safety="0.0" data-type="Residential" points="241.61,338.71 298.23,302.01 283.09,276.6 224.08,314.89 241.61,338.71"/>
+<polygon id="COR-029" class="clear" data-area="0.0" data-safety="0.0" data-type="Residential" points="313.77,436.69 360.53,406.54 375.18,431.12 330.74,459.73 313.77,436.69"/>
+<polygon id="COR-030" class="clear" data-area="0.0" data-safety="0.0" data-type="Mixed Use" points="336.51,467.57 380.16,439.48 394.85,464.12 353.52,490.67 336.51,467.57"/>
+<polygon id="COR-032" class="clear" data-area="0.0" data-safety="0.0" data-type="Commercial" points="323.13,330.76 376.11,301.87 361.73,274.59 307.95,303.93 323.13,330.76"/>
+<polygon id="COR-033" class="clear" data-area="0.0" data-safety="0.0" data-type="Residential" points="303.77,296.54 357.78,267.09 344.28,241.48 289.52,271.34 303.77,296.54"/>
+<polygon id="COR-035" class="clear" data-area="0.0" data-safety="0.0" data-type="Commercial" points="364.92,404.66 415.69,376.97 428.78,401.82 378.74,429.11 364.92,404.66"/>
+<polygon id="COR-036" class="clear" data-area="0.0" data-safety="0.0" data-type="Commercial" points="382.17,435.16 432.02,407.97 445.0,432.61 395.87,459.4 382.17,435.16"/>
+<polygon id="COR-038" class="clear" data-area="0.0" data-safety="0.0" data-type="Civic / Park" points="380.83,296.36 433.37,269.34 420.43,244.22 367.84,271.27 380.83,296.36"/>
+<polygon id="COR-039" class="clear" data-area="0.0" data-safety="0.0" data-type="Industrial" points="364.88,265.55 417.48,238.49 403.97,212.28 351.32,239.37 364.88,265.55"/>
+<polygon id="COR-040" class="clear" data-area="0.0" data-safety="0.0" data-type="Mixed Use" points="408.89,350.58 461.34,323.6 474.1,348.38 421.7,375.33 408.89,350.58"/>
+<polygon id="COR-041" class="clear" data-area="0.0" data-safety="0.0" data-type="Mixed Use" points="421.02,374.01 473.42,347.06 486.45,372.33 434.09,399.27 421.02,374.01"/>
+<polygon id="COR-042" class="clear" data-area="0.0" data-safety="0.0" data-type="Commercial" points="437.7,406.23 490.04,379.31 503.36,405.14 451.06,432.04 437.7,406.23"/>
+<polygon id="COR-044" class="clear" data-area="0.0" data-safety="0.0" data-type="Industrial" points="439.83,267.6 492.75,240.05 479.53,214.89 426.81,242.34 439.83,267.6"/>
+<polygon id="COR-045" class="clear" data-area="0.0" data-safety="0.0" data-type="Residential" points="423.57,236.05 476.24,208.62 463.78,184.9 411.29,212.23 423.57,236.05"/>
+<polygon id="COR-047" class="clear" data-area="0.0" data-safety="0.0" data-type="Industrial" points="479.12,343.84 532.63,315.99 547.08,343.51 493.36,371.47 479.12,343.84"/>
+<polygon id="COR-048" class="clear" data-area="0.0" data-safety="0.0" data-type="Commercial" points="495.97,376.55 549.73,348.56 563.32,374.44 509.36,402.53 495.97,376.55"/>
+<polygon id="COR-049" class="clear" data-area="0.0" data-safety="0.0" data-type="Commercial" points="510.44,261.81 562.57,234.68 549.35,208.77 496.91,236.06 510.44,261.81"/>
+<polygon id="COR-050" class="clear" data-area="0.0" data-safety="0.0" data-type="Commercial" points="496.76,235.75 549.19,208.47 536.32,183.23 483.58,210.67 496.76,235.75"/>
+<polygon id="COR-051" class="clear" data-area="0.0" data-safety="0.0" data-type="Residential" points="479.96,203.78 532.78,176.29 520.23,151.69 467.12,179.33 479.96,203.78"/>
+<polygon id="COR-053" class="clear" data-area="0.0" data-safety="0.0" data-type="Commercial" points="537.54,313.41 589.06,286.59 602.73,313.4 551.52,340.04 537.54,313.41"/>
+<polygon id="COR-054" class="clear" data-area="0.0" data-safety="0.0" data-type="Residential" points="553.68,344.14 604.83,317.52 617.51,342.35 566.64,368.83 553.68,344.14"/>
+<polygon id="COR-056" class="clear" data-area="0.0" data-safety="0.0" data-type="Mixed Use" points="556.88,208.23 611.73,182.12 600.5,157.02 544.38,183.74 556.88,208.23"/>
+<polygon id="COR-057" class="clear" data-area="0.0" data-safety="0.0" data-type="Commercial" points="538.95,173.09 595.62,146.12 583.57,119.19 525.54,146.82 538.95,173.09"/>
+<polygon id="COR-059" class="clear" data-area="0.0" data-safety="0.0" data-type="Civic / Park" points="595.24,283.41 646.2,259.16 658.38,286.38 608.79,309.97 595.24,283.41"/>
+<polygon id="COR-060" class="clear" data-area="0.0" data-safety="0.0" data-type="Residential" points="611.99,316.23 661.25,292.8 673.25,319.61 625.34,342.4 611.99,316.23"/>
+<polygon id="COR-062" class="clear" data-area="0.0" data-safety="0.0" data-type="Mixed Use" points="618.23,176.9 674.4,155.55 665.1,128.37 607.2,150.36 618.23,176.9"/>
+<polygon id="COR-063" class="clear" data-area="0.0" data-safety="0.0" data-type="Residential" points="603.97,142.59 662.37,120.4 653.31,93.94 593.24,116.77 603.97,142.59"/>
+<polygon id="COR-065" class="clear" data-area="0.0" data-safety="0.0" data-type="Mixed Use" points="651.88,257.84 702.79,238.48 712.67,267.34 663.59,286.01 651.88,257.84"/>
+<polygon id="COR-066" class="clear" data-area="0.0" data-safety="0.0" data-type="Mixed Use" points="664.73,288.76 713.63,270.17 722.69,296.61 675.46,314.58 664.73,288.76"/>
+<polygon id="COR-068" class="clear" data-area="0.0" data-safety="0.0" data-type="Civic / Park" points="683.43,151.6 741.93,136.37 735.6,108.26 675.08,124.02 683.43,151.6"/>
+<polygon id="COR-069" class="clear" data-area="0.0" data-safety="0.0" data-type="Commercial" points="673.81,119.82 734.64,103.97 728.38,76.2 665.56,92.58 673.81,119.82"/>
+<polygon id="COR-070" class="clear" data-area="0.0" data-safety="0.0" data-type="Residential" points="700.62,208.36 754.97,194.22 760.84,220.28 708.36,233.93 700.62,208.36"/>
+<polygon id="COR-071" class="clear" data-area="0.0" data-safety="0.0" data-type="Commercial" points="708.51,234.42 760.95,220.78 767.2,248.54 716.75,261.66 708.51,234.42"/>
+<polygon id="COR-072" class="clear" data-area="0.0" data-safety="0.0" data-type="Residential" points="718.75,268.24 768.72,255.25 775.05,283.37 727.1,295.82 718.75,268.24"/>
+<polygon id="COR-074" class="clear" data-area="0.0" data-safety="0.0" data-type="Mixed Use" points="751.8,135.66 812.66,126.28 809.41,96.44 746.21,106.17 751.8,135.66"/>
+<polygon id="COR-075" class="clear" data-area="0.0" data-safety="0.0" data-type="Residential" points="745.28,101.27 808.87,91.48 805.79,63.1 739.96,73.22 745.28,101.27"/>
+<polygon id="COR-077" class="clear" data-area="0.0" data-safety="0.0" data-type="Industrial" points="767.96,220.94 822.04,212.57 825.15,241.09 773.31,249.13 767.96,220.94"/>
+<polygon id="COR-078" class="clear" data-area="0.0" data-safety="0.0" data-type="Residential" points="774.91,257.56 826.07,249.62 829.23,278.57 780.33,286.16 774.91,257.56"/>
+<polygon id="COR-079" class="clear" data-area="0.0" data-safety="0.0" data-type="Residential" points="823.17,154.73 881.23,149.29 878.84,120.98 820.1,126.49 823.17,154.73"/>
+<polygon id="COR-080" class="clear" data-area="0.0" data-safety="0.0" data-type="Residential" points="820.14,126.9 878.87,121.39 876.41,92.21 816.98,97.79 820.14,126.9"/>
+<polygon id="COR-081" class="clear" data-area="0.0" data-safety="0.0" data-type="Commercial" points="815.95,88.4 875.62,82.8 873.26,54.83 812.92,60.49 815.95,88.4"/>
+<polygon id="COR-083" class="clear" data-area="0.0" data-safety="0.0" data-type="Residential" points="829.18,209.98 885.9,204.66 888.34,233.6 832.32,238.85 829.18,209.98"/>
+<polygon id="COR-084" class="clear" data-area="0.0" data-safety="0.0" data-type="Commercial" points="833.19,246.76 889.01,241.54 891.28,268.44 836.11,273.6 833.19,246.76"/>
+<polygon id="COR-086" class="clear" data-area="0.0" data-safety="0.0" data-type="Residential" points="886.39,119.73 944.02,114.4 940.96,84.8 883.93,90.08 886.39,119.73"/>
+<polygon id="COR-087" class="clear" data-area="0.0" data-safety="0.0" data-type="Mixed Use" points="883.43,84.01 940.34,78.75 937.57,51.98 881.2,57.19 883.43,84.01"/>
+<polygon id="COR-089" class="clear" data-area="0.0" data-safety="0.0" data-type="Mixed Use" points="893.42,204.53 952.77,199.04 955.93,229.72 895.97,235.26 893.42,204.53"/>
+<polygon id="COR-090" class="clear" data-area="0.0" data-safety="0.0" data-type="Residential" points="896.41,240.6 956.49,235.05 959.34,262.71 898.71,268.31 896.41,240.6"/>
+</g>
+<g class="utilities"><polyline points="257.68,600.41 45.66,486.45"/>
+<polyline points="286.48,588.07 118.35,371.84"/>
+<polyline points="358.55,490.82 178.87,343.43"/>
+<polyline points="400.87,495.66 288.38,236.85"/>
+<polyline points="499.81,420.08 332.68,235.5"/>
+<polyline points="527.81,410.87 467.24,160.8"/>
+<polyline points="641.93,343.57 515.41,143.7"/>
+<polyline points="732.13,319.06 592.05,93.4"/>
+<polyline points="757.61,302.54 741.83,58.19"/>
+<polyline points="816.24,304.34 843.87,31.83"/>
+<polyline points="928.02,272.58 873.8,50.86"/>
+<polyline points="164.55,550.09 178.03,532.33 191.78,515.06 205.87,498.38 220.33,482.39 235.21,467.14 250.52,452.67 266.26,438.98 282.43,426.06 299.0,413.86 315.93,402.32 333.19,391.38 350.73,380.92 368.49,370.88 386.42,361.14 404.48,351.63 422.6,342.25 440.77,332.93 458.93,323.61"/>
+<polyline points="356.01,348.38 373.94,338.64 392.0,329.12 410.13,319.74 428.29,310.42 446.46,301.1 464.6,291.75 482.72,282.35 500.8,272.89 518.87,263.4 536.94,253.92 555.05,244.5 573.24,235.22 591.55,226.16 610.02,217.41 628.72,209.04 647.68,201.16 666.94,193.83"/>
+<polyline points="498.81,311.38 516.9,301.92 534.97,292.44 553.04,282.95 571.15,273.54 589.33,264.26 607.64,255.2 626.12,246.44 644.81,238.08 663.77,230.2 683.04,222.87 702.65,216.16 722.62,210.11 742.98,204.75 763.72,200.08 784.83,196.08 806.29,192.69 828.04,189.86 850.05,187.46 872.23,185.39"/>
+</g>
+<use class="buffer" href="#alignment"/>
+<use class="row" href="#alignment"/>
+<use class="route" href="#alignment"/>
+<g class="crossings"><circle cx="151.67" cy="543.43" r="7.3" data-type="Sewer"/>
+<circle cx="202.42" cy="479.96" r="7.3" data-type="Gas"/>
+<circle cx="268.71" cy="417.12" r="7.3" data-type="Power"/>
+<circle cx="344.63" cy="366.26" r="7.3" data-type="Power"/>
+<circle cx="416.24" cy="327.79" r="7.3" data-type="Sewer"/>
+<circle cx="497.52" cy="285.84" r="7.3" data-type="Gas"/>
+<circle cx="578.67" cy="243.63" r="7.3" data-type="Power"/>
+<circle cx="662.09" cy="206.23" r="7.3" data-type="Gas"/>
+<circle cx="749.72" cy="180.37" r="7.3" data-type="Sewer"/>
+<circle cx="830.06" cy="168.08" r="7.3" data-type="Power"/>
+<circle cx="900.91" cy="161.72" r="7.3" data-type="Sewer"/>
+</g>
+<path class="leader"/>
+<circle class="pin" r="6"/>
+</svg>
+<div class="inspect" aria-label="Parcel inspector" role="group">
+<div><button aria-label="Previous parcel"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></button><label><select aria-label="Select parcel by impact. The result shows its overlap with the right-of-way or safety zone."><optgroup label="Right-of-way · 12"><option>COR-073</option><option>COR-004</option><option>COR-031</option><option>COR-061</option><option>COR-013</option><option>COR-001</option><option>COR-034</option><option>COR-064</option><option>COR-043</option><option>COR-052</option><option>COR-022</option><option>COR-082</option></optgroup><optgroup label="Safety only · 12"><option>COR-067</option><option>COR-085</option><option>COR-055</option><option>COR-016</option><option>COR-037</option><option>COR-028</option><option>COR-058</option><option>COR-025</option><option>COR-076</option><option>COR-007</option><option>COR-046</option><option>COR-088</option></optgroup><optgroup label="Unaffected · 66"><option>COR-002</option><option>COR-003</option><option>COR-005</option><option>COR-006</option><option>COR-008</option><option>COR-009</option><option>COR-010</option><option>COR-011</option><option>COR-012</option><option>COR-014</option><option>COR-015</option><option>COR-017</option><option>COR-018</option><option>COR-019</option><option>COR-020</option><option>COR-021</option><option>COR-023</option><option>COR-024</option><option>COR-026</option><option>COR-027</option><option>COR-029</option><option>COR-030</option><option>COR-032</option><option>COR-033</option><option>COR-035</option><option>COR-036</option><option>COR-038</option><option>COR-039</option><option>COR-040</option><option>COR-041</option><option>COR-042</option><option>COR-044</option><option>COR-045</option><option>COR-047</option><option>COR-048</option><option>COR-049</option><option>COR-050</option><option>COR-051</option><option>COR-053</option><option>COR-054</option><option>COR-056</option><option>COR-057</option><option>COR-059</option><option>COR-060</option><option>COR-062</option><option>COR-063</option><option>COR-065</option><option>COR-066</option><option>COR-068</option><option>COR-069</option><option>COR-070</option><option>COR-071</option><option>COR-072</option><option>COR-074</option><option>COR-075</option><option>COR-077</option><option>COR-078</option><option>COR-079</option><option>COR-080</option><option>COR-081</option><option>COR-083</option><option>COR-084</option><option>COR-086</option><option>COR-087</option><option>COR-089</option><option>COR-090</option></optgroup></select></label><button aria-label="Next parcel"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button></div>
+<output aria-live="polite"></output>
+</div>
+</div>
+<p class="hint">Synthetic corridor · Select a parcel</p>
+<div class="compass" aria-hidden="true"><b>N</b><svg viewBox="0 0 30 36"><path fill="#fff" d="M15 0L3 32l12-8 12 8Z"/><path fill="#72958b" d="M15 0v24l12 8Z"/></svg></div>
+<div class="switch map-switch"><button aria-pressed="false">Input layers</button><button aria-pressed="true"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="m2 7 10-5 10 5-10 5ZM2 12l10 5 10-5M2 17l10 5 10-5"/></svg> Results</button></div>
+<figcaption><span>Route</span><span>Crossed</span><span>Safety only</span><span>Utility crossing</span></figcaption>
+</figure></div>
+<div class="readings"><div class="wrap">
+<div><h2>Utility corridor</h2><small>Synthetic sample</small></div>
+<div><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 15V9a5 5 0 0 1 10 0v6a3 3 0 0 0 6 0V7M1 18a3 3 0 1 0 6 0 3 3 0 1 0-6 0M17 4a3 3 0 1 0 6 0 3 3 0 1 0-6 0"/></svg><span><strong>2.45 km</strong>Route length</span></div>
+<div><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="m2 8 9-6 11 5-4 15-12-2ZM4 14l16-1M13 3l-2 17"/></svg><span><strong>12 <i>/ 90</i></strong>Parcels crossed</span></div>
+<div><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M2 21l7-7m6-6 7-7M2 2l7 7m6 6 7 7M8 12a4 4 0 1 0 8 0 4 4 0 1 0-8 0"/></svg><span><strong>11</strong>Utility crossings</span></div>
+<a class="textlink" href="#utility-corridors">View study <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></a>
+</div></div>
+</section>
+<section class="wrap section" id="case-studies">
+<div class="intro"><h2>Case studies</h2><p>Compare raw layers with finished QGIS maps. The first five runs use synthetic data. The Romania example uses OpenStreetMap. Times are measured per example.</p></div>
+<details class="case" id="utility-corridors" open>
+<summary><span>01</span><h3>Utility corridor conflicts</h3><time datetime="PT28.9S">28.9 s</time><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></svg></summary>
+<div class="spread">
+<div class="proof">
+<div class="switch"><button aria-pressed="false">Before</button><button aria-pressed="true">After</button><button aria-pressed="false"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3v18l14-9Z"/></svg> Video</button></div>
+<a hidden href="case-studies/utility-corridors/before.png"><img loading="lazy" src="case-studies/utility-corridors/before.png" width="1920" height="1080" alt="Proposed line, roads, utilities and parcel boundaries"></a>
+<a href="case-studies/utility-corridors/after.png"><img loading="lazy" src="case-studies/utility-corridors/after.png" width="1920" height="1080" alt="Screened corridor with crossings, affected lots and constraints"></a>
+<video hidden controls playsinline preload="none" aria-label="Utility corridor conflicts demonstration" poster="case-studies/utility-corridors/thumbnail.png" src="case-studies/utility-corridors/utility-corridors_demo.mp4"></video>
+</div>
+<div class="findings"><h4>Which parcels does the right-of-way cross?</h4><p>The 28 m right-of-way crosses 12 of 90 parcels ($9.57M assessed). The 60 m safety zone touches 24 in total ($22.65M). The 11 utility crossings include four sewer, four power and three gas lines. Six of 14 constraints fall inside the right-of-way.</p>
+<p class="method">The synthetic register shows 574.3 m² of easement on COR-043. Constraints include nine trees and five culverts. The map uses illustrative relief. Use the screening for planning only.</p>
+<h4>Run outputs</h4><ul class="deliv"><li>Corridor conflict map layout PDF</li><li>Per-parcel conflict register CSV</li><li>Crossing + impact GeoPackages</li><li>Editable QGIS project</li></ul>
+<a class="watch" href="https://youtu.be/96OJeGtUNSY">Watch on YouTube <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><div class="files"><a href="case-studies/utility-corridors/utility-corridors_report.pdf">Report PDF<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="case-studies/utility-corridors/before.png">Before PNG<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="case-studies/utility-corridors/corridor_conflict_register.csv">CSV<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="case-studies/utility-corridors/after.png">After PNG<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="case-studies/utility-corridors/utility-corridors_demo.mp4">Video MP4<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="case-studies/utility-corridors/metrics.json">metrics.json<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="case-studies/utility-corridors/cli_run_log.json">cli_run_log.json<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+<a class="textlink" href="services.html#svc-4">See package and inputs <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></a></div></div></details>
+<details class="case" id="flood-screening" >
+<summary><span>02</span><h3>Flood-zone parcel screening</h3><time datetime="PT9.6S">9.6 s</time><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></svg></summary>
+<div class="spread">
+<div class="proof">
+<div class="switch"><button aria-pressed="false">Before</button><button aria-pressed="true">After</button><button aria-pressed="false"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3v18l14-9Z"/></svg> Video</button></div>
+<a hidden href="case-studies/flood-screening/before.png"><img loading="lazy" src="case-studies/flood-screening/before.png" width="1920" height="1080" alt="Parcel outlines and waterways"></a>
+<a href="case-studies/flood-screening/after.png"><img loading="lazy" src="case-studies/flood-screening/after.png" width="2338" height="1653" alt="Flood zones overlaid on parcels with the district risk table"></a>
+<video hidden controls playsinline preload="none" aria-label="Flood-zone parcel screening demonstration" poster="case-studies/flood-screening/thumbnail.png" src="case-studies/flood-screening/flood-screening_demo.mp4"></video>
+</div>
+<div class="findings"><h4>Which parcels carry the most flood exposure?</h4><p>Of 114 parcels, 46 fall in the high-risk tier (Zone AE, $32.57M) and 41 in the moderate tier (Zone X500, $22.84M). The full district has $69.47M in assessed value.</p>
+
+<h4>Run outputs</h4><ul class="deliv"><li>Print-ready A4 map layout PDF</li><li>Ranked CSV risk register</li><li>Styled GeoPackage + editable QGIS project</li><li>High-res PNG map</li></ul>
+<a class="watch" href="https://youtu.be/_kC2b9mzKRo">Watch on YouTube <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><div class="files"><a href="case-studies/flood-screening/flood-screening_report.pdf">Report PDF<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="case-studies/flood-screening/before.png">Before PNG<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="case-studies/flood-screening/parcel_risk_report.csv">CSV<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="case-studies/flood-screening/parcels_screened.gpkg">GeoPackage<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="case-studies/flood-screening/after.png">After PNG<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="case-studies/flood-screening/flood-screening_demo.mp4">Video MP4<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="case-studies/flood-screening/metrics.json">metrics.json<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="case-studies/flood-screening/cli_run_log.json">cli_run_log.json<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+<a class="textlink" href="services.html#svc-2">See package and inputs <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></a></div></div></details>
+<details class="case" id="solar-suitability" >
+<summary><span>03</span><h3>Solar site suitability</h3><time datetime="PT33.8S">33.8 s</time><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></svg></summary>
+<div class="spread">
+<div class="proof">
+<div class="switch"><button aria-pressed="false">Before</button><button aria-pressed="true">After</button><button aria-pressed="false"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3v18l14-9Z"/></svg> Video</button></div>
+<a hidden href="case-studies/solar-suitability/before.png"><img loading="lazy" src="case-studies/solar-suitability/before.png" width="1920" height="1080" alt="Candidate parcels and access lines"></a>
+<a href="case-studies/solar-suitability/after.png"><img loading="lazy" src="case-studies/solar-suitability/after.png" width="2338" height="1653" alt="Suitability report with ranked parcels and access routes"></a>
+<video hidden controls playsinline preload="none" aria-label="Solar site suitability demonstration" poster="case-studies/solar-suitability/thumbnail.png" src="case-studies/solar-suitability/solar-suitability_demo.mp4"></video>
+</div>
+<div class="findings"><h4>Which sites are worth a closer look?</h4><p>Of 60 candidates, 15 Tier A parcels offer 156.2 usable hectares at an average slope of 1.9°. At 0.35 MW per hectare, their estimated capacity is 54.7 MW.</p>
+
+<h4>Run outputs</h4><ul class="deliv"><li>Suitability map layout PDF</li><li>Ranked suitability CSV</li><li>Screened parcels GeoPackage</li><li>Slope / buffer layers</li></ul>
+<a class="watch" href="https://youtu.be/kQG3JYkVcwU">Watch on YouTube <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><div class="files"><a href="case-studies/solar-suitability/solar-suitability_report.pdf">Report PDF<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="case-studies/solar-suitability/before.png">Before PNG<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="case-studies/solar-suitability/parcel_suitability_ranked.csv">CSV<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="case-studies/solar-suitability/after.png">After PNG<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="case-studies/solar-suitability/solar-suitability_demo.mp4">Video MP4<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="case-studies/solar-suitability/metrics.json">metrics.json<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="case-studies/solar-suitability/cli_run_log.json">cli_run_log.json<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+<a class="textlink" href="services.html#svc-3">See package and inputs <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></a></div></div></details>
+<details class="case" id="parcel-atlas" >
+<summary><span>04</span><h3>Parcel atlas</h3><time datetime="PT39.4S">39.4 s</time><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></svg></summary>
+<div class="spread">
+<div class="proof">
+<div class="switch"><button aria-pressed="false">Before</button><button aria-pressed="true">After</button><button aria-pressed="false"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3v18l14-9Z"/></svg> Video</button></div>
+<a hidden href="case-studies/parcel-atlas/before.png"><img loading="lazy" src="case-studies/parcel-atlas/before.png" width="1920" height="1080" alt="Parcel outlines and building footprints"></a>
+<a href="case-studies/parcel-atlas/after.png"><img loading="lazy" src="case-studies/parcel-atlas/after.png" width="1920" height="1080" alt="Zoning districts and buildable envelopes for featured lots"></a>
+<video hidden controls playsinline preload="none" aria-label="Parcel atlas demonstration" poster="case-studies/parcel-atlas/thumbnail.png" src="case-studies/parcel-atlas/parcel-atlas_demo.mp4"></video>
+</div>
+<div class="findings"><h4>How much land remains after setbacks?</h4><p>The zoning join covers 80 parcels across four districts and 371,721.5 m² of lots. The atlas features 15 parcels, one per sheet. On average, 76.1% of each featured lot remains buildable after setbacks.</p>
+
+<h4>Run outputs</h4><ul class="deliv"><li>15-page atlas PDF (one featured parcel per sheet)</li><li>Zoning + setback + abutter ring GeoPackages</li><li>Coverage layer + editable QGIS project</li></ul>
+<a class="watch" href="https://youtu.be/CXOmXCQgi8o">Watch on YouTube <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><div class="files"><a href="case-studies/parcel-atlas/parcel-atlas_report.pdf">Report PDF<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="case-studies/parcel-atlas/before.png">Before PNG<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="case-studies/parcel-atlas/after.png">After PNG<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="case-studies/parcel-atlas/parcel-atlas_demo.mp4">Video MP4<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="case-studies/parcel-atlas/metrics.json">metrics.json<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="case-studies/parcel-atlas/cli_run_log.json">cli_run_log.json<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+<a class="textlink" href="services.html#svc-1">See package and inputs <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></a></div></div></details>
+<details class="case" id="drainage-analysis" >
+<summary><span>05</span><h3>Drainage and culvert risk</h3><time datetime="PT28.2S">28.2 s</time><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></svg></summary>
+<div class="spread">
+<div class="proof">
+<div class="switch"><button aria-pressed="false">Before</button><button aria-pressed="true">After</button><button aria-pressed="false"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3v18l14-9Z"/></svg> Video</button></div>
+<a hidden href="case-studies/drainage-analysis/before.png"><img loading="lazy" src="case-studies/drainage-analysis/before.png" width="1920" height="1080" alt="Shaded terrain with road alignments"></a>
+<a href="case-studies/drainage-analysis/after.png"><img loading="lazy" src="case-studies/drainage-analysis/after.png" width="1920" height="1080" alt="Stream network and flagged road crossings"></a>
+<video hidden controls playsinline preload="none" aria-label="Drainage and culvert risk demonstration" poster="case-studies/drainage-analysis/thumbnail.png" src="case-studies/drainage-analysis/drainage_demo.mp4"></video>
+</div>
+<div class="findings"><h4>Where do streams put roads at risk?</h4><p>A terrain model with 116,430 watershed cells yields 38.02 km of streams in an 18.19 km² watershed. Slopes exceed 15° on 26% of the area. Seven of 16 road crossings meet both risk thresholds, at least 1 km² upstream and at least 10° road slope.</p>
+
+<h4>Run outputs</h4><ul class="deliv"><li>Drainage layout PDF (before/after, legend, KPI table)</li><li>Streams + watershed polygon GeoPackages</li><li>Stream-road crossing layer</li><li>Editable QGIS project</li></ul>
+<a class="watch" href="https://youtu.be/1faQTlHiho4">Watch on YouTube <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><div class="files"><a href="case-studies/drainage-analysis/drainage-analysis_report.pdf">Report PDF<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="case-studies/drainage-analysis/before.png">Before PNG<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="case-studies/drainage-analysis/after.png">After PNG<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="case-studies/drainage-analysis/drainage_demo.mp4">Video MP4<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="case-studies/drainage-analysis/metrics.json">metrics.json<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="case-studies/drainage-analysis/cli_run_log.json">cli_run_log.json<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+</div></div></details>
+<details class="case" id="place-search" >
+<summary><span>06</span><h3>Romania place search</h3><time datetime="PT17.6S">17.6 s</time><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></svg></summary>
+<div class="spread">
+<div class="proof">
+<div class="switch"><button aria-pressed="false">Before</button><button aria-pressed="true">After</button><button aria-pressed="false"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3v18l14-9Z"/></svg> Video</button></div>
+<a hidden href="case-studies/place-search/before.png"><img loading="lazy" src="case-studies/place-search/before.png" width="1920" height="1080" alt="OpenStreetMap basemap of Romania and its neighbours"></a>
+<a href="case-studies/place-search/after.png"><img loading="lazy" src="case-studies/place-search/after.png" width="2338" height="1653" alt="Masked Romania boundary and four geocoded locations"></a>
+<video hidden controls playsinline preload="none" aria-label="Romania place search demonstration" poster="case-studies/place-search/thumbnail.png" src="case-studies/place-search/place-search_demo.mp4"></video>
+</div>
+<div class="findings"><h4>Where are the four locations inside Romania?</h4><p>The OpenStreetMap search returns two cities and two addresses or points of interest. A mask isolates the 243,670 km² Romania boundary. The QGIS run took 17.6 seconds. The original manual tutorial lasts 13 minutes and 2 seconds.</p>
+
+<h4>Run outputs</h4><ul class="deliv"><li>Print-ready A4 map report PDF</li><li>Styled QGIS project with 3 basemaps (OSM, OpenTopo, Satellite)</li><li>Boundary, mask and geocoded point GeoPackages</li><li>Geocoded attribute table CSV</li></ul>
+<a class="watch" href="https://youtu.be/Ow09KA5pxGg">Watch on YouTube <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><div class="files"><a href="case-studies/place-search/place-search_report.pdf">Report PDF<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="case-studies/place-search/before.png">Before PNG<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="case-studies/place-search/geocoded_points_table.csv">CSV<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="case-studies/place-search/geocoded_points.gpkg">GeoPackage<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="case-studies/place-search/after.png">After PNG<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="case-studies/place-search/place-search_demo.mp4">Video MP4<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="case-studies/place-search/metrics.json">metrics.json<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="case-studies/place-search/cli_run_log.json">cli_run_log.json<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+</div></div></details></section>
+<section id="walkthrough"><div class="wrap section">
+<div><h2>How it works</h2><p>QGIS 4.4 and PyQGIS process the layers in batches. Inspect the command log with each example or watch the <a href="https://www.youtube.com/shorts/C7rKRx6ydtE">five GIS tasks walkthrough</a>.</p><a class="textlink" href="services.html">Services and pricing <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></a></div>
+<div><details><summary>Can QGIS geoprocessing run without opening the desktop app?<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></svg></summary><p>Yes. qgis-pp-cli wraps qgis_process and PyQGIS, so buffering, intersecting, spatial joins, slope and flow analysis and print-layout export all run headless from one command line.</p></details><details><summary>How fast is an automated QGIS parcel screening?<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></svg></summary><p>The lab screened 114 parcels for flood risk in 9.6 seconds and checked a 2.45 km utility corridor in 28.9 seconds. These are measured example runtimes. Processing time depends on the dataset.</p></details><details><summary>What deliverables does a QGIS Automation Lab run produce?<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></svg></summary><p>Full packages include a print-ready A4 map, ranked CSV, GeoPackage, editable QGIS project and timed command log. Each case study links to its available files.</p></details><details><summary>Is there a free sample run?<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></svg></summary><p>Yes. Send one sample dataset (parcel polygons, DEM or corridor line) and get a screened map layout plus CSV report back at no cost. Fixed-price packages start at a sample price of $280 per study area.</p></details><details><summary>Which GIS tasks can QGIS Automation Lab automate end to end?<svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></svg></summary><p>The lab automates vector editing, feature extraction from imagery, geometry and attribute checks, metadata creation and conversion between GIS formats.</p></details></div></div></section>
+<section class="contact" id="sample-run"><div class="wrap">
+<div><h2>Try your own data.</h2><p>Email one sample layer, such as parcel polygons, a terrain model or a corridor line. You’ll get a screened map and a CSV report at no cost. Share only data you have permission to send.</p></div>
+<div><a class="primary" href="mailto:csegovai3409702@gmail.com?subject=QGIS%20Automation%20Lab%20-%20free%20sample%20run"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M2 5h20v14H2zM2 6l10 8 10-8"/></svg> Request a free sample</a><span>csegovai3409702@gmail.com</span>
+<a class="whatsapp" href="https://wa.me/639237388894"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M21 11.5a9 9 0 0 1-13.1 8L3 21l1.5-5.2A9 9 0 1 1 21 11.5Z"/><path d="M8 10h8m-8 4h5"/></svg>WhatsApp +63 9237388894</a></div>
+</div></section>
+</main>
+<footer><div class="wrap"><strong>QGIS Automation Lab</strong><a href="https://www.youtube.com/@QGISAutomationLab">YouTube <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="https://www.facebook.com/profile.php?id=61598426426454">Facebook <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="index.html#walkthrough">How it works <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="https://www.youtube.com/shorts/1IeUC-S3MQM">Watch the Short <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="services.html">Services <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></a></div></footer>
+</body></html>

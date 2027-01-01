@@ -5,7 +5,7 @@
 Site: https://selrach84.github.io/QGIS-Automation-Lab/
 Services: https://selrach84.github.io/QGIS-Automation-Lab/services.html
 YouTube channel: https://www.youtube.com/@QGISAutomationLab
-Contact: csegovia3409702@gmail.com
+Contact: csegovai3409702@gmail.com
 Facebook page: https://www.facebook.com/profile.php?id=61598426426454
 
 ## What we automate (five capabilities)
@@ -16,13 +16,18 @@ Facebook page: https://www.facebook.com/profile.php?id=61598426426454
 - Convert GIS data between formats - GeoPackage, Shapefile, GeoJSON, KML, GPX, GeoParquet
 
 ## Case studies (each with video, report PDF, before/after maps, metrics and CLI log)
-- Flood-zone parcel screening: https://selrach84.github.io/QGIS-Automation-Lab/case-studies/flood-screening/
-- Solar site suitability: https://selrach84.github.io/QGIS-Automation-Lab/case-studies/solar-suitability/
-- Parcel atlas: https://selrach84.github.io/QGIS-Automation-Lab/case-studies/parcel-atlas/
-- Utility corridor conflicts: https://selrach84.github.io/QGIS-Automation-Lab/case-studies/utility-corridors/
-- Drainage analysis: https://selrach84.github.io/QGIS-Automation-Lab/case-studies/drainage-analysis/
-- Wildfire risk: https://selrach84.github.io/QGIS-Automation-Lab/case-studies/wildfire-risk/
-- Place search and geocoding: https://selrach84.github.io/QGIS-Automation-Lab/case-studies/place-search/
+- Flood-zone parcel screening: https://selrach84.github.io/QGIS-Automation-Lab/#flood-screening
+- Solar site suitability: https://selrach84.github.io/QGIS-Automation-Lab/#solar-suitability
+- Parcel atlas: https://selrach84.github.io/QGIS-Automation-Lab/#parcel-atlas
+- Utility corridor conflicts: https://selrach84.github.io/QGIS-Automation-Lab/#utility-corridors
+- Drainage analysis: https://selrach84.github.io/QGIS-Automation-Lab/#drainage-analysis
+- Additional wildfire example: https://selrach84.github.io/QGIS-Automation-Lab/case-studies/wildfire-risk/wildfire-risk_report.pdf
+- Place search and geocoding: https://selrach84.github.io/QGIS-Automation-Lab/#place-search
+
+## Sample limits and sources
+The corridor, flood, solar, drainage and atlas runs use synthetic data. Romania uses OpenStreetMap. This is planning evidence, not a survey. The 28 m right-of-way crosses 12 of 90 parcels. There are 11 utility crossings.
+- Register: https://selrach84.github.io/QGIS-Automation-Lab/case-studies/utility-corridors/corridor_conflict_register.csv
+- Metrics: https://selrach84.github.io/QGIS-Automation-Lab/case-studies/utility-corridors/metrics.json
 
 ## Videos
 - 5 GIS jobs, one command (Short, 55 s): https://www.youtube.com/shorts/C7rKRx6ydtE
