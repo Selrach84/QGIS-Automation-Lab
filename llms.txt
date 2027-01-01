@@ -5,7 +5,7 @@
 Site: https://selrach84.github.io/QGIS-Automation-Lab/
 Services: https://selrach84.github.io/QGIS-Automation-Lab/services.html
 YouTube channel: https://www.youtube.com/@QGISAutomationLab
-Contact: csegovai3409702@gmail.com
+Contact: csegovia3409702@gmail.com
 Facebook page: https://www.facebook.com/profile.php?id=61598426426454
 
 ## What we automate (five capabilities)
